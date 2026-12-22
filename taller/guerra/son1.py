@@ -1,0 +1,6 @@
+put(fx,moneda,at('marcos')+.45,.05);put(fx,mecha,at('empezó')-.05,.05)
+for a,w in((27,'uno'),(31.9,'dos'),(36.3,'tres')): put(fx,golpe,at(w,a)-.12,.3)
+put(fx,moneda,at('oro')+.4,.06);put(fx,golpe,at('fábricas')-.45,.2)
+for i in range(3): put(fx,prensa,at('billetes',53)+.45+i*.13,.2);put(fx,prensa,at('billetes',55)+.45+i*.1,.22)
+put(fx,soplo(.5),at('valen')+.4,.12);put(fx,soplo(.6),at('bloques')+.45,.1)
+put(fx,sello,at('mentira')-.1,.45)

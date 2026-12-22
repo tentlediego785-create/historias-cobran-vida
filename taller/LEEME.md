@@ -10,3 +10,12 @@ Guía para hacer cada capítulo (vertical 1080×1920, 30 cuadros por segundo, m�
 6. La descripción lleva: historia de ficción, voz hecha con IA y el crédito de la música (`musica/CREDITOS.tsv`).
 
 Tipografía Montserrat (licencia SIL OFL). Música de Kevin MacLeod (CC BY 4.0).
+
+## Estilo nuevo (el que quiere el usuario desde el 22-12-2026, para TikTok y YouTube): carpeta `guerra/`
+
+Muñecos de cabeza redonda en escenarios con profundidad, cámara siempre en movimiento, cambios de escena con barrido borroso y subtítulos blancos de 1 o 2 palabras. Es código propio; de la plantilla Curiosidades Animadas no se copia nada, porque su versión gratis solo permite sus 5 ideas.
+
+1. `voz.py N` hace la voz (Brian) del capítulo N de `guiones/segunda-guerra.md`.
+2. Copiar `mapa.js` a `segunda-guerra-capN/obra/`. Escribir `escN.js` (ver `esc1.js`): una escena cada 1,5–3 s, con lugares nuevos.
+3. `armar.sh N` saca la hoja de muestra. En la carpeta `obra`: `audio3.py sonN.py` (música propia y volumen), `node render.js` y `bash unir.sh`.
+4. `mont.ttf` está en `taller/`. Sin sangre, sin símbolos nazis; las mentiras se marcan como mentiras. Datos comprobados, con sus enlaces en la descripción.

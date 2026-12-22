@@ -1,0 +1,6 @@
+const{chromium}=require('playwright'),{spawn}=require('child_process'),N=4,FPS=30;(async()=>{const b=await chromium.launch();const t0=Date.now();
+const pg=async()=>{const p=await b.newPage();await p.goto('file://'+process.cwd()+'/index.html');await p.evaluate(()=>document.fonts.load('900 90px Mont'));return p};
+const p0=await pg();const T=Math.ceil(await p0.evaluate(()=>FIN)*FPS);await p0.close();console.log('cuadros',T);
+const solo=process.argv[2];await Promise.all([...Array(N)].map(async(_,w)=>{if(solo&&solo!=w)return;const a=Math.floor(T*w/N),z=Math.floor(T*(w+1)/N),p=await pg();const f=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-r',FPS,'-i','-','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-threads','1',`parte${w}.mp4`],{stdio:['pipe','inherit','inherit']});
+for(let i=a;i<z;i+=6){const l=await p.evaluate(([i,e])=>{const r=[];for(;i<e;i++){cuadroEn(i/30);r.push(c.toDataURL('image/jpeg',.94).slice(23))}return r},[i,Math.min(z,i+6)]);for(const q of l)if(!f.stdin.write(Buffer.from(q,'base64')))await new Promise(r=>f.stdin.once('drain',r))}
+f.stdin.end();await new Promise(r=>f.on('close',r))}));await b.close();console.log('seg',(Date.now()-t0)/1000)})()
