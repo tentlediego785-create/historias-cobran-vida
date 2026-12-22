@@ -17,3 +17,9 @@ Sígueme para más historias.
 ¡Se robaron la Mona Lisa! Y hasta interrogaron a Picasso. París, mil novecientos once. El cuadro desaparece del museo. ¡Y tardan un día en darse cuenta! La gente hace fila solo para ver la pared vacía. ¿Y el ladrón? Era un hombre que había trabajado en el museo. La escondió en su cuarto, en un baúl, ¡más de dos años! Hasta que intentó venderla, y lo atraparon. Hoy, es el cuadro más famoso del mundo.
 
 Sígueme para más historias.
+
+## maraton
+
+Este corredor llegó primero. ¡Porque se subió a un coche! San Luis, mil novecientos cuatro. Es la maratón de los Juegos Olímpicos. Hace muchísimo calor. A un corredor, lo persiguen unos perros. Otro, un cartero cubano, come unas manzanas malas. Le duele la panza, y se echa una siesta. ¡Y aun así, llega cuarto! ¿Y el del coche? Casi le dan la medalla. Pero alguien lo descubrió. ¡Descalificado!
+
+Sígueme para más historias.
