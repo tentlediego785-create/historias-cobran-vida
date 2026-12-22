@@ -9,3 +9,12 @@ Preparar: `python3 -m venv v && v/bin/pip install bpy pillow numpy` (Python 3.13
 5. `montar.py capN salida.mp4` con `capN_letreros.json`; con segundos al final saca solo una hoja de muestra.
 
 `frutas.py`: personajes. `escena.py`: luces y decorados (boda, puerta, refri). Voces, música y efectos: ElevenLabs (hechos con IA; decirlo en la descripción).
+
+## Estilo nuevo (desde el 22-12-2026): IA generativa en Buzzy
+
+El usuario pidió este aspecto para las próximas frutinovelas: cabeza de fruta, cuerpo de persona, ropa real y luz de cine. Muestras en `estilo_ia/` (Seedream 5.5, 1k, 9:16, 5 créditos cada una). `fresa.png` sirve de imagen de referencia para que el personaje no cambie.
+
+- Imágenes: Seedream 5.5 (5 créditos) o Nano Banana Pro 2k (28).
+- Vídeo: MiniMax-H3 2k, 13 créditos por segundo, hasta 15 s por toma; acepta imágenes y audios de referencia. Un minuto: 780.
+- Las voces, la música y la mezcla de este taller se siguen usando.
+- El API de imagen y vídeo de ElevenLabs pide plan Pro.
