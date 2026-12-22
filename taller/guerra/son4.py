@@ -1,0 +1,5 @@
+put(fx,golpe,at('guerra')+.45,.4);put(fx,golpe,at('checoslovaquia')-.3,.25)
+put(fx,soplo(.6),at('tiembla')+.4,.12);put(fx,golpe,at('decidir')+.55,.35)
+put(fx,sello,at('pide')+.4,.25);put(fx,golpe,at('meses',54)+.5,.2)
+put(fx,golpe,at('rompe')+.45,.35);put(fx,golpe,at('parar')+.45,.3)
+put(fx,golpe,at('defenderemos')+.75,.25);put(fx,golpe,at('enemigos')+.65,.35)
