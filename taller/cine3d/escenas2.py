@@ -72,12 +72,12 @@ def e11(T):
     for i,x in enumerate((-1.2,.2,1.1)):h=gente(['ale','cap','ale'][i],i,'brazos' if i!=1 else 'pie');en(s,h,x,(-1)**i*.4,3.72,-pi/2)
     b=botella()
     for i in range(8):
-        o=b if i==0 else copia(b);t0=.1+i*.36;p0=V((-13+1.4*(i%4),4.4,5.5));p1=V((-.8+.5*(i%4)+2*t0,sep-.4,4.6));D=1.05;fz=lambda t,t0=t0,p0=p0,p1=p1:p0.lerp(p1,(t-t0)/D)+V((0,0,13*((t-t0)/D)*(1-(t-t0)/D)*.8));anim(o,lambda t,t0=t0,fz=fz,i=i:(fz(t) if t0<=t<t0+D else V((0,0,-60)),(9*t+i,5*t,i),2.2),T)
+        o=b if i==0 else copia(b);t0=.1+i*.36;p0=V((-13+1.4*(i%4),4.4,5.5));p1=V((-.8+.5*(i%4)+2*t0,sep-.4,4.6));D=1.05;fz=lambda t,t0=t0,p0=p0,p1=p1:p0.lerp(p1,(t-t0)/D)+V((0,0,13*((t-t0)/D)*(1-(t-t0)/D)*.8));anim(o,lambda t,t0=t0,fz=fz,i=i:(fz(t) if t0<=t<t0+D else V((0,0,-60)),(5*t+i,2*t,i),4.2),T)
     reflector(None,None,T,30000,.07,60,lambda t:(V((4+1.2*t,3,11)),V((2*t,sep,3.4))));camara(lambda t:((-20.5+.9*t,6.1,5.9),(-6+.6*t,7.6,4.35)),T,30,.35)
 def e12(T):
     noche(T,-.2,1.,1.75);contraluz(4,1.0,.5);s=submarino();anim(s,vaiven(.2),T);b=botella();r=random.Random(3)
     for i in range(12):
-        o=b if i==0 else copia(b);p0=V((8+r.uniform(-1,3),-9+r.uniform(-1,1),4.6+r.random()));p1=V((r.uniform(-1,2),r.uniform(-1.3,0),r.uniform(2.6,5)));t0=-.5+i*.24;D=1.5;fz=lambda t,t0=t0,p0=p0,p1=p1:p0.lerp(p1,(t-t0)/D)+V((0,0,3.2*((t-t0)/D)*(1-(t-t0)/D)));anim(o,lambda t,t0=t0,fz=fz,i=i:(fz(t) if t0<=t<t0+D else V((0,0,-60)),(5*t+i,3*t+i*2,i)),T)
+        o=b if i==0 else copia(b);p0=V((8+r.uniform(-1,3),-9+r.uniform(-1,1),4.6+r.random()));p1=V((r.uniform(-1,2),r.uniform(-1.3,0),r.uniform(2.6,5)));t0=-.5+i*.24;D=1.5;fz=lambda t,t0=t0,p0=p0,p1=p1:p0.lerp(p1,(t-t0)/D)+V((0,0,3.2*((t-t0)/D)*(1-(t-t0)/D)));anim(o,lambda t,t0=t0,fz=fz,i=i:(fz(t) if t0<=t<t0+D else V((0,0,-60)),(1.9*t+i,.8*t+i*.3,i),2.1),T)
     for i,x in enumerate((-1,.3,1.2)):h=gente(['ale','cap','ale'][i],i,'brazos');en(s,h,x,(-1)**i*.3,3.72,-pi/2+.6)
     l=bpy.data.lights.new('l','SPOT');l.energy=9000;l.spot_size=.5;l.color=(.9,.95,1);o=link(bpy.data.objects.new('l',l));o.location=(16,-22,12);o.rotation_euler=(V((1,0,4))-o.location).to_track_quat('-Z','Y').to_euler();camara(lambda t:((9.3-.35*t,-9.6+.35*t,5.3),(1,-.6,4.5)),T,42,.25,7.5,2.2)
 def e13(T):
