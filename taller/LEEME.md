@@ -19,3 +19,15 @@ Muñecos de cabeza redonda en escenarios con profundidad, cámara siempre en mov
 2. Copiar `mapa.js` a `segunda-guerra-capN/obra/`. Escribir `escN.js` (ver `esc1.js`): una escena cada 1,5–3 s, con lugares nuevos.
 3. `armar.sh N` saca la hoja de muestra. En la carpeta `obra`: `audio3.py sonN.py` (música propia y volumen), `node render.js` y `bash unir.sh`.
 4. `mont.ttf` está en `taller/`. Sin sangre, sin símbolos nazis; las mentiras se marcan como mentiras. Datos comprobados, con sus enlaces en la descripción.
+
+## Estilo 3D de película (pedido por el usuario el 22-12-2026): carpeta `cine3d/`
+
+Barcos, aviones, mar, nubes y personas en 3D realista, hechos por código con Blender (módulo `bpy`). El usuario mandó como muestra una grabación de un documental animado en 3D; se imita el género, no se usa material de otros canales.
+
+1. Preparar: `uv venv b3 --python 3.13 && uv pip install -p b3/bin/python bpy numba pillow` y `export CIELOS=/ruta/cielos`. Cielos (una vez): `b3/bin/python cielos.py $CIELOS 5120`.
+2. Guion en `guiones/cortos.md`; voz con `cortos/voz.py N CARPETA`.
+3. `lib3d.py` (cámara, mar, humo, B-25, portaaviones, gente, edificios) y `lib3d2.py` (noche, submarino, corbeta, hidroavión, interior, bajo el agua). `escenasN.py CARPETA escenas [m]` dibuja; con `m` saca una muestra rápida de un cuadro. `CORTES` tiene el segundo en que empieza cada escena.
+4. `audio.py N` (dentro de la carpeta de la voz) hace la mezcla con ambiente. `montar.py N VOZ CUADROS SALIDA.mp4` pasa de 15 a 30 cuadros por segundo, agrega color, títulos y subtítulos.
+5. Si se repite una escena, borrar su `cNN.mp4` en la carpeta de cuadros. No editar `lib3d.py` mientras se dibuja. Un video tarda más de una hora con 4 núcleos.
+
+`cortos/` tiene la versión en dibujo animado de los mismos dos temas (`armar.sh N CARPETA video`).
