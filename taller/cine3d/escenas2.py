@@ -90,7 +90,7 @@ def e14(T):
     for i in range(12):h=gente('hal' if i==1 else 'art',i,'pie');en(c,h,-13.5+i*1.15,-3.95,3.5,-pi/2+random.uniform(-.25,.25))
     l=bpy.data.lights.new('l','SPOT');l.energy=5200;l.spot_size=.9;l.color=(1,.86,.66);o=link(bpy.data.objects.new('l',l));o.location=(-14,-15,10);o.rotation_euler=(V((-8,-4,4))-o.location).to_track_quat('-Z','Y').to_euler();camara(lambda t:((-18.2+2.1*t,-7.9,5.0),(-10.5+1.9*t,-3.9,4.55)),T,33,.12)
 def e15(T):
-    noche(T,-.2,.9,1.8);contraluz(4,2.3,.45);s=submarino();anim(s,vaiven(),T);h=gente('hal',.3,'pie');en(s,h,11.4,-.5,r=-.5);h=gente('art',1.2,'pie');en(s,h,10.8,.75,r=-.35);l=bpy.data.lights.new('l','SPOT');l.energy=2600;l.spot_size=.5;l.color=(1,.9,.76);o=link(bpy.data.objects.new('l',l));o.location=(24,-8,7);o.rotation_euler=(V((11,0,2.5))-o.location).to_track_quat('-Z','Y').to_euler();camara(lambda t:((16.2-.35*t,-2.4+.2*t,2.75),(11,.1,2.5)),T,38,.1,5,2.5)
+    noche(T,-.2,.9,1.8);contraluz(4,2.3,.45);s=submarino();anim(s,vaiven(),T);h=gente('hal',.3,'pie');en(s,h,11.4,-.5,r=-.5);h=gente('art',1.2,'pie');en(s,h,12.0,.62,r=-.35);l=bpy.data.lights.new('l','SPOT');l.energy=2600;l.spot_size=.5;l.color=(1,.9,.76);o=link(bpy.data.objects.new('l',l));o.location=(24,-8,7);o.rotation_euler=(V((11,0,2.5))-o.location).to_track_quat('-Z','Y').to_euler();camara(lambda t:((16.2-.35*t,-2.4+.2*t,2.75),(11,.1,2.5)),T,38,.1,5,2.5)
 def e16(T):
     noche(T,-.2,.9,1.8);contraluz(4,2.3,.45);s=submarino();anim(s,vaiven(.2),T);t0=.75;h=gente('hal',.9,'brazos');h.parent=s
     for f in range(-1,int(T*G.fps)+3):

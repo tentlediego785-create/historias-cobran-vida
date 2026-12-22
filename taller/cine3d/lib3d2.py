@@ -87,7 +87,7 @@ def gente(tipo,fase=0,pose='pie'):
         for s in(-1,1):[q.tube(u,v,.024,o,.024,10) for u,v in(((l*.45+.155,s*.10,1.36),(l*.6+.06,s*.105,1.515)),((l*.6+.06,s*.105,1.515),(l*.6-.05,s*.105,1.515)),((l*.6-.05,s*.105,1.515),(l*.45-.15,s*.10,1.36)))]
     if tipo=='hal2':q.loft([[(x+.010*math.sin(i*1.9+f),y+.010*math.cos(i*2.3),z-(.03*math.cos(i*4*pi/N) if e==3 else 0)) for i,(x,y,z) in enumerate(an(w,h))] for e,(w,h,f) in enumerate(((1.0,.98,0),(1.08,.90,0),(1.13,.80,1),(1.17,.70,1)))],tela('camisa',(.42,.41,.37)),False)
     if tipo=='hal':
-        c=calzones();c.parent=p;c.location=(0,0,.9);c.scale=(1.06,1.06,1.05)
+        c=calzones();c.parent=p;c.location=(0,0,.835);c.scale=(1.06,1.06,1.05)
     if tipo=='cap':q.loft([[(.0+r*math.cos(c*pi/8),r*math.sin(c*pi/8),1.66+h) for c in range(16)] for r,h in((.11,.06),(.17,.13),(.05,.17))],mat('blanco',(.62,.62,.58),.6))
     if q.v:
         c=q.obj();c.parent=p
