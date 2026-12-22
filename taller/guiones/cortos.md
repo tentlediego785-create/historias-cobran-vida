@@ -23,3 +23,9 @@ Sígueme para más historias.
 Este corredor llegó primero. ¡Porque se subió a un coche! San Luis, mil novecientos cuatro. Es la maratón de los Juegos Olímpicos. Hace muchísimo calor. A un corredor, lo persiguen unos perros. Otro, un cartero cubano, come unas manzanas malas. Le duele la panza, y se echa una siesta. ¡Y aun así, llega cuarto! ¿Y el del coche? Casi le dan la medalla. Pero alguien lo descubrió. ¡Descalificado!
 
 Sígueme para más historias.
+
+## espagueti
+
+¡Los espaguetis crecen en los árboles! Eso dijo la tele. ¡Y mucha gente lo creyó! Inglaterra, mil novecientos cincuenta y siete. En un programa muy serio, una familia recoge espaguetis de las ramas. Luego, los secan al sol. Al día siguiente, cientos de personas llaman. ¡Algunos quieren plantar su propio árbol! ¿Y qué les responden? Mete un espagueti en una lata de tomate, y espera. ¡Todo era una broma! Era el día de los inocentes.
+
+Sígueme para más historias.
