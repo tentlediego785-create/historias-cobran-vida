@@ -10,6 +10,7 @@ def clip(i):
     k=CO[i][0];n=ini[i+1]-ini[i];o=f'{FR}/c{k}.mp4'
     if os.path.exists(o):return o
     mi='minterpolate=fps=30:mi_mode=blend' if k in LLU else 'minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none'
+    if k in TI.get('_claras',[]):mi='eq=gamma=1.75:saturation=1.05,'+mi
     fl=f"{mi},scale={W}:{H}:flags=lanczos,unsharp=5:5:.55:5:5:0,curves=m='0/0 .25/.225 .75/.79 1/1',colorbalance=rs=-.03:bs=.045:rh=.035:bh=-.035,split[a][b];[b]scale=270:480,curves=m='0/0 .62/0 1/1',gblur=9,scale={W}:{H}[g];[a][g]blend=all_mode=screen:all_opacity=.42,vignette=PI/5.2,noise=alls=5:allf=t,tpad=stop_mode=clone:stop=30"
     subprocess.run(['ffmpeg','-v','error','-y','-framerate','15','-i',f'{FR}/{k}/%04d.jpg','-filter_complex',fl,'-frames:v',str(n),'-c:v','libx264','-preset','ultrafast','-crf','10','-pix_fmt','yuv420p','-threads','2',o],check=True);return o
 solo=sys.argv[5:];idx=[i for i in range(len(CO)) if not solo or CO[i][0] in solo]
