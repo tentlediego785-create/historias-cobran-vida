@@ -1,0 +1,8 @@
+bomba=lp(rg.normal(size=len(T(1.2))),420)*np.exp(-T(1.2)*4)*3+tono(52,1.2,5);motor=lambda d:lp(sum(((f*T(d))%1)*2-1 for f in(82,84.5,123)),700)*np.sin(np.pi*T(d)/d)
+for i in range(4): put(fx,bomba,at('japón')+.15+i*.42,.16)
+put(fx,golpe,at('no',19.6),.3);put(fx,golpe,at('no',2.9),.25);put(fx,moneda,at('entonces')+.4,.06)
+for i in range(3): put(fx,tono(620,.3,6)+tono(830,.3,6),at('hay',27.8)+i*.3,.05)
+for i in range(10): put(fx,tono(1800,.04,90),at('diez')+.1+i*.11,.14)
+put(fx,motor(3.0),at('acelera')-.1,.12);put(fx,motor(2.2),at('vuelan')-.2,.08);put(fx,soplo(.7),at('vuela',42),.14)
+put(fx,bomba,at('sueltan')+.55,.14);put(fx,bomba,at('sueltan')+.85,.14);put(fx,bomba,at('pero',54.3)+.1,.12)
+put(fx,moneda,at('medalla'),.07)
