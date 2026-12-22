@@ -1,0 +1,5 @@
+put(fx,golpe,at('apagar')+.35,.3);put(fx,soplo(1.0),at('arde')+.45,.12)
+put(fx,sello,at('derechos')+.75,.25);put(fx,golpe,at('libertad')+.75,.4)
+put(fx,golpe,at('permitido')-.25,.25);put(fx,golpe,at('cargos')+.45,.25)
+put(fx,golpe,at('niños')+.65,.15);put(fx,golpe,at('miedo')+.5,.2)
+put(fx,sello,at('prohibía')+.62,.3);put(fx,golpe,at('detiene',84)+.6,.2)
