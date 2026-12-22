@@ -19,3 +19,8 @@ Muñecos de cabeza redonda en escenarios con profundidad, cámara siempre en mov
 2. Copiar `mapa.js` a `segunda-guerra-capN/obra/`. Escribir `escN.js` (ver `esc1.js`): una escena cada 1,5–3 s, con lugares nuevos.
 3. `armar.sh N` saca la hoja de muestra. En la carpeta `obra`: `audio3.py sonN.py` (música propia y volumen), `node render.js` y `bash unir.sh`.
 4. `mont.ttf` está en `taller/`. Sin sangre, sin símbolos nazis; las mentiras se marcan como mentiras. Datos comprobados, con sus enlaces en la descripción.
+
+## Cortos (20 a 30 segundos)
+
+El 22 de diciembre de 2026 el usuario pidió videos cortos para conseguir seguidores. El texto va en `guiones/cortos.md`.
+Pasos, con NOMBRE = el título del corto: `voz_corto.py NOMBRE`, un `mapa.js` con `const MAPA={};`, `prep2.py`, escribir `lugares_NOMBRE.js`, `esc_NOMBRE.js` y `son_NOMBRE.py`, `armar_corto.sh NOMBRE`, `audio3.py son_NOMBRE.py`, `render.js` y `unir.sh`.
