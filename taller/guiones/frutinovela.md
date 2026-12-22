@@ -1,0 +1,11 @@
+# Pasión Madura (frutinovela, capítulos de 1 minuto)
+
+Pedido por el usuario el 22-12-2026. Humor de telenovela, apto para todos. El texto exacto de cada capítulo está en `frutinovela/capN.json`.
+
+Personajes: Fresa (novia), Plátano (novio), Doña Piña (suegra), Mango (mejor amigo), Padre Coco (cura), Manzana (la desconocida).
+
+1. **La boda** (hecho). Doña Piña detiene la boda: vio a Fresa con Mango en el refrigerador. Y Plátano no es su hijo. Llega una desconocida: «Yo soy tu madre».
+2. **La desconocida** (idea). Manzana cuenta que cambiaron a Plátano de racimo al nacer. Fresa jura que solo fue por hielo… pero Mango tiene su velo.
+3. **El refrigerador** (idea). Se ve lo que pasó esa noche: Mango preparaba una sorpresa. Alguien cerró la puerta por fuera.
+4. **La licuadora** (idea). Secuestran a Fresa. El culpable deja una pista: una corona de hojas.
+5. **La segunda boda** (idea). Se sabe la verdad de Doña Piña y hay boda… con otro final sorpresa.

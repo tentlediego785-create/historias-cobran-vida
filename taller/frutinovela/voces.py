@@ -1,0 +1,26 @@
+# voces.py capN : una voz por frase; guarda obra/capN/*.mp3 y tiempos.json (inicio, fin y letras de cada frase)
+import json,base64,urllib.request,sys,os,subprocess
+from concurrent.futures import ThreadPoolExecutor
+N=sys.argv[1];A=os.path.dirname(os.path.abspath(__file__));O=sys.argv[2];os.makedirs(O,exist_ok=True)
+V=dict(narrador='nPczCjzI2devNBz1zQrb',coco='pqHfZKP75CvOlQylNhV4',fresa='cgSgspJ2msm6clMCkdW9',pina='pFZP5JQG7iQjIQuC4Bku',platano='TX3LPaxmHKxFdv7VOQHJ',mango='N2lVS1w4EtoT3dr4eOWO',manzana='XrExE9yKIg1WjnnlVkGX')
+L=json.load(open(f'{A}/{N}.json'))
+def voz(i):
+    q,t,_=L[i];f=f'{O}/v{i:02}'
+    if not os.path.exists(f+'.json'):
+        r=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{V[q]}/with-timestamps?output_format=mp3_44100_192',data=json.dumps(dict(text=t,model_id='eleven_v4',language_code='es',seed=77,voice_settings=dict(stability=.5,similarity_boost=.85))).encode(),headers={'xi-api-key':'x','Content-Type':'application/json'})
+        j=json.load(urllib.request.urlopen(r,timeout=100));open(f+'.mp3','wb').write(base64.b64decode(j['audio_base64']));json.dump(j['alignment'],open(f+'.json','w'))
+    return json.load(open(f+'.json'))
+with ThreadPoolExecutor(3) as p: R=list(p.map(voz,range(len(L))))
+t=.4;S=[]
+for i,(q,x,p) in enumerate(L):
+    a=R[i];d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'{O}/v{i:02}.mp3']))
+    # quita las marcas [..] y el silencio del principio
+    c=[];br=0
+    for ch,s,e in zip(a['characters'],a['character_start_times_seconds'],a['character_end_times_seconds']):
+        if ch=='[':br=1
+        if not br:c.append([ch,s,e])
+        if ch==']':br=0
+    while c and c[0][0].isspace():c.pop(0)
+    z=max(0,c[0][1]-.05);fin=min(d,c[-1][2]+.12)
+    S.append(dict(q=q,ini=t,fin=t+fin-z,corte=z,letras=[[h,round(t+s-z,3),round(t+e-z,3)] for h,s,e in c]));print(i,q,round(t,2),round(t+fin-z,2));t+=fin-z+p
+json.dump(dict(dur=t+.6,frases=S),open(f'{O}/tiempos.json','w'),ensure_ascii=False);print('total',t+.6)
