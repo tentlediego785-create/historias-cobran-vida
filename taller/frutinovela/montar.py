@@ -43,7 +43,9 @@ def pop(t,a,d=.22):
     k=max(0,min(1,(t-a)/d));return 1+2.7*(k-1)**3+1.7*(k-1)**2
 def cuadro(n):
     t=n/FPS;i=next((i for i,p in enumerate(C.PLANOS) if t<p['t1']),len(C.PLANOS)-1);p=C.PLANOS[i];k=(t-p['t0'])/(p['t1']-p['t0']);z=p['zoom'](k);dx=.0035*math.sin(t*1.3)+.002*math.sin(t*2.9);dy=.003*math.sin(t*1.7+1);F=fondo(i)
-    im=F.transform((W,H),Image.AFFINE,(1/z,0,F.width/2+(-W/2+dx*H)/z,0,1/z,F.height/2+(-H/2-dy*H)/z),Image.BICUBIC).convert('RGBA');im.alpha_composite(Image.open(f'{O}/c/{n:05}.png').convert('RGBA'))
+    im=F.transform((W,H),Image.AFFINE,(1/z,0,F.width/2+(-W/2+dx*H)/z,0,1/z,F.height/2+(-H/2-dy*H)/z),Image.BICUBIC)
+    if p.get('oscuro'):r=max(0,1-(t-p['t0'])/.5,.7*(1-abs(t-p['t0']-1.5)/.12));im=Image.merge('RGB',[c.point(lambda v,q=q:int(v*(q+(1-q)*r))) for c,q in zip(im.split(),(.30,.34,.62))])  # tormenta
+    im=im.convert('RGBA');im.alpha_composite(Image.open(f'{O}/c/{n:05}.png').convert('RGBA'))
     sh=max([0]+[(1-(t-a)/.4) for a in TIT['golpes'] if 0<=t-a<.4])
     if sh:ox,oy=int(sh*16*math.sin(t*95)),int(sh*22*math.sin(t*78+1));im=im.transform((W,H),Image.AFFINE,(.97,0,W*.015+ox,0,.97,H*.015+oy),Image.BICUBIC)
     a=np.asarray(im.convert('RGB'),np.float32)
