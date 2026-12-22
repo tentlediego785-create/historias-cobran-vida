@@ -1,0 +1,5 @@
+put(fx,golpe,at('acabó')+.45,.35);put(fx,sello,at('dar')+.55,.3)
+put(fx,golpe,at('años',18)+.62-.0,.12);put(fx,golpe,at('prisión')+.5,.3)
+put(fx,soplo(.4),at('plan')+.35,.1);put(fx,soplo(.8),at('mar')+.35,.12)
+put(fx,golpe,at('trabajo',41)+.55,.25);put(fx,sello,at('mentiras')-.1,.35)
+put(fx,golpe,at('siete')+.65,.2);put(fx,golpe,at('no',80.9)-.12,.45)
