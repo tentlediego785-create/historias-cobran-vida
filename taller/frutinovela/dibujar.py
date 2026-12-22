@@ -1,6 +1,7 @@
 # dibujar.py cap modo : modo "fondos" (una imagen por plano), "k/n" (cuadros, reparto entre n procesos) o "muestra"
 import sys,os,time,importlib;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from escena import *
+from escena import _l
 C=importlib.import_module(sys.argv[1]);O=os.environ['OBRA'];FPS=24;M=1.12;modo=sys.argv[2];os.makedirs(O+'/c',exist_ok=True);solo=[int(a) for a in sys.argv[3:]]
 VOC=dict(a=(1,1),á=(1,1),e=(.6,1.1),é=(.65,1.1),i=(.35,1.18),í=(.38,1.18),o=(.8,.68),ó=(.85,.68),u=(.45,.52),ú=(.45,.52),m=(0,.95),b=(0,.95),p=(0,.95),f=(.12,1),v=(.08,1));
 def boca(q,t):
@@ -10,7 +11,7 @@ def boca(q,t):
         for f in C.F:
             if f['q']==q and f['ini']-.05<u<f['fin']+.05:
                 for l,a,b in f['letras']:
-                    if a<=u<b:x=VOC.get(l.lower(),(.28,1) if l.isalpha() else (0,1));break
+                    if a<=u<b:x=VOC.get(l.lower(),(.28,1) if l.isalpha() else ((.2,1) if l==' ' and b-a<.13 else (0,1)));break
         A+=x[0]*w;W+=x[1]*w
     return A,W
 def habla(q,t):return any(f['q']==q and f['ini']<t<f['fin'] for f in C.F)
@@ -38,7 +39,7 @@ def pose(p,t,s):
         x=r.get(n)
         if x:r[n]=(x[0]+.03*v*math.sin(t*3.7+g),x[1],x[2]+.05*v*math.sin(t*4.9+g+h))
     b=(t+h*.37)%2.7
-    if b<.17 and r.get('lid',.12)<.8:k=1-abs(b-.085)/.085;r['lid']=r.get('lid',.12)*(1-k)+1.02*k;r['lidb']=r.get('lidb',.1)*(1-k)+.45*k
+    if b<.17 and r.get('lid',.12)<.8 and r.get('ceja',0)<1.2:k=1-abs(b-.085)/.085;r['lid']=r.get('lid',.12)*(1-k)+1.02*k;r['lidb']=r.get('lidb',.1)*(1-k)+.45*k
     return r
 s=preparar(int(os.environ.get('MF','12')) if modo=='fondos' else int(os.environ.get('MU','5')));cam=s.camera;cam.data.sensor_fit='VERTICAL';cam.data.sensor_height=36
 def camara(pl,z,dx=0,dy=0):
