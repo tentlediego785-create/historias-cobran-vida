@@ -1,5 +1,6 @@
 # escenas1.py CARPETA escena[,escena] [muestra] : «Los aviones que no podían volver»
 from lib3d import *
+from cuerpo import persona
 import time
 from PIL import Image,ImageDraw,ImageFont
 VEL=11
@@ -131,7 +132,7 @@ def e03(T):
     cielo('dia',.2,1,4.5,exp=.05);mar(T,.35,5,col=(.012,.075,.09),espuma=0,corto=.6);a=acorazado();a.location=(0,0,0);copia(a,(215,8,0));copia(a,(-215,-4,0));copia(a,(60,48,0))
     terreno(lambda x,y:max(-3,(y-420)*.22)*(1+.7*noise.noise(V((x*.0016,y*.0016,1))))-2,(-3000,3500,380,3200),120,mat('isla',(.05,.09,.03),.95,0,.5,.01,2));camara(lambda t:((150-9*t,-118,20+1.2*t),(60-5*t,10,17)),T,38,.08)
 def e04(T):
-    cielo('tarde',1.,.75,3,niebla=5000,exp=.15);mar(T,.5,7,col=(.015,.04,.05),espuma=.3);G.s.cycles.samples=10;a=acorazado();a.rotation_euler=(.07,.02,0);b=copia(a,(218,14,-1),(-.05,-.02,0))
+    cielo('tarde',1.,.75,3,niebla=5000,exp=.15);mar(T,.5,7,col=(.015,.04,.05),espuma=.3);G.s.cycles.samples=6;a=acorazado();a.rotation_euler=(.07,.02,0);b=copia(a,(218,14,-1),(-.05,-.02,0))
     camara(lambda t:((128-6*t,-105+3*t,12),(36,0,30)),T,33,.5);columna(T,(4,0,18),170,24,20,vel=.15,fuego=20,viento=(-.3,.1));columna(T,(212,10,14),190,26,14,vel=.13,fuego=8,viento=(-.3,.1))
     for t0,p,r in((.25,(52,0,13),24),(.95,(-38,-4,10),20),(1.5,(80,-8,6),16)):explosion(T,t0,p,r)
     q=M();O=mat('zero',(.34,.36,.33),.4)
@@ -264,11 +265,12 @@ def e32(T):
     cielo('tarde',-.12,1,3.2,exp=.2);b=b25();c=copia(b);F=lambda t:V((66*t,0,0));anim(b,lambda t:(F(t),(-.10-.07*t,-.03,0)),T);anim(c,lambda t:(F(t)+V((-28,26,4)),(-.06,-.03,0)),T);camara(lambda t:(F(t)+V((17,-19+1.2*t,3.)),F(t)+V((-1.5,1.5,1.2))),T,36,.15)
 CORTES=[('01',0),('02',2),('03',4.35),('04',7.23),('05',9.23),('06',13.4),('07',18.15),('08',20.75),('09',22.43),('10',24.43),('11',27.85),('12',29.35),('13',32.83),('14',34.95),('15',36.98),('16',38.66),('17',41.15),('18',43.33),('19',45.35),('20',47.39),('21',49.79),('22',51.11),('23',53.),('24',54.35),('25',56.71),('26',58.5),('27',60.83),('28',63.07),('29',68.43),('30',72.67),('31',76.75),('32',78.85)];FIN=80.94
 if __name__=='__main__':
-    d,q=sys.argv[1:3];mu=len(sys.argv)>3
+    d,q=sys.argv[1:3];mu=len(sys.argv)>3;gr_=mu and sys.argv[3][0]=='g'
+    if gr_:sys.argv[3]=sys.argv[3][1:] # g.5 : un cuadro a tamaño real
     for k in(q.split(',') if q!='todo' else [c[0] for c in CORTES]):
         i=[c[0] for c in CORTES].index(k);T=(CORTES[i+1][1] if i+1<len(CORTES) else FIN)-CORTES[i][1];t=time.time()
         try:
-            escena(270 if mu else 540,480 if mu else 960,8 if mu else 12,15);globals()['e'+k](T)
+            escena(*((270,480,8) if mu and not gr_ else (1080,1920,8)),15);globals()['e'+k](T)
             if mu:
                 f=int(T*G.fps*(float(sys.argv[3]) if sys.argv[3]!='m' else .6));render(f'{d}/{k}',T,[f]);os.replace(f'{d}/{k}/{f:04d}.jpg',f'{d}/m{k}.jpg')
             else:render(f'{d}/{k}',T)

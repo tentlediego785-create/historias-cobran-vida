@@ -1,6 +1,7 @@
 # modelos del corto 2: submarino, corbeta, hidroavión, botellas, calzoncillos, gente con chaleco
 from lib3d import *
 import lib3d as B
+from cuerpo import persona,tela
 TI=[None]
 _puff0=B.puff
 def puff(T,fn,tipo='humo',col=(.05,.05,.055),fuerza=1,k=None): # de noche la espuma va más oscura y azul
@@ -73,19 +74,18 @@ def botella():
     v=mat('vbot',(.05,.20,.13),.08,0,.1,1,coat=1);q=M();q.loft([[(r*math.cos(a*pi/8),r*math.sin(a*pi/8),z) for a in range(16)] for r,z in((.028,0),(.031,.02),(.029,.06),(.031,.11),(.02,.16),(.012,.2),(.014,.215))],v);q.loft([[(.0318*math.cos(a*pi/8),.0318*math.sin(a*pi/8),z) for a in range(16)] for z in(.085,.115)],mat('etiq',(.6,.05,.04),.6),False);q.tube((0,0,.212),(0,0,.224),.016,mat('metal',(.35,.35,.36),.35,.9));return q.obj('bot')
 def gente(tipo,fase=0,pose='pie'):
     """hal (con calzones), hal2 (sin), art, marino, ale (submarinista), cap"""
-    base={'hal':1,'hal2':1,'art':0,'marino':0,'ale':4,'cap':4}[tipo];p=persona(base,fase,pose);me=p.data;sk=mat('piel',(.42,.26,.18),.6)
+    base={'hal':1,'hal2':1,'art':0,'marino':0,'ale':4,'cap':4}[tipo];p=persona(base,fase,pose,civil=tipo[:3]=='hal');me=p.data;sk=mat('piel',(.42,.26,.18),.6)
     if tipo in('hal','hal2'):
         me.materials[[i for i,x in enumerate(me.materials) if x.name.startswith('pant')][0]]=sk
         for i,x in enumerate(me.materials):
-            if x.name.startswith('ropa'):me.materials[i]=mat('camisa',(.42,.41,.37),.85)
-            if x.name.startswith('cuero'):me.materials[i]=mat('pelo2',(.05,.028,.014),.7)
-    if tipo=='ale':me.materials[[i for i,x in enumerate(me.materials) if x.name.startswith('ropa')][0]]=mat('gris_al',(.10,.11,.115),.8)
+            if x.name.startswith('ropa'):me.materials[i]=tela('camisa',(.42,.41,.37))
+    if tipo=='ale':me.materials[[i for i,x in enumerate(me.materials) if x.name.startswith('ropa')][0]]=tela('gris_al',(.10,.11,.115))
     q=M();l=.12 if pose=='corre' else 0;N=20;an=lambda w,h,rx=.135,ry=.2:[(l*(h-.9)+rx*w*math.cos(c*2*pi/N),ry*w*math.sin(c*2*pi/N),h) for c in range(N)]
     if tipo in('hal','hal2','art'):
-        o=mat('chal',(.62,.27,.03),.75,0,.2,5)
+        o=tela('chal',(.62,.27,.03),1.5)
         for h in(1.0,1.12,1.24,1.36):q.loft([an(1.02,h-.055),an(1.17,h-.03),an(1.17,h+.03),an(1.02,h+.055)],o,False)
-        for s in(-1,1):q.tube((l*.5+.02,s*.12,1.38),(l*.5+.02,s*.09,1.53),.045,o)
-    if tipo=='hal2':q.loft([an(1.05,.98),an(1.15,.86),an(1.32,.66)],mat('camisa',(.42,.41,.37),.85),False)
+        for s in(-1,1):[q.tube(u,v,.024,o,.024,10) for u,v in(((l*.45+.155,s*.10,1.36),(l*.6+.06,s*.105,1.515)),((l*.6+.06,s*.105,1.515),(l*.6-.05,s*.105,1.515)),((l*.6-.05,s*.105,1.515),(l*.45-.15,s*.10,1.36)))]
+    if tipo=='hal2':q.loft([[(x+.010*math.sin(i*1.9+f),y+.010*math.cos(i*2.3),z-(.03*math.cos(i*4*pi/N) if e==3 else 0)) for i,(x,y,z) in enumerate(an(w,h))] for e,(w,h,f) in enumerate(((1.0,.98,0),(1.08,.90,0),(1.13,.80,1),(1.17,.70,1)))],tela('camisa',(.42,.41,.37)),False)
     if tipo=='hal':
         c=calzones();c.parent=p;c.location=(0,0,.9);c.scale=(1.06,1.06,1.05)
     if tipo=='cap':q.loft([[(.0+r*math.cos(c*pi/8),r*math.sin(c*pi/8),1.66+h) for c in range(16)] for r,h in((.11,.06),(.17,.13),(.05,.17))],mat('blanco',(.62,.62,.58),.6))

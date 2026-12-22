@@ -167,11 +167,12 @@ def e31(T):
     cielo('tarde',.12,1,3.2,exp=.15,niebla=7000);mar(T,.9,9,espuma=.6,col=(.015,.05,.07));c,f,d=corb_mov(T,0,0,8);proa(T,f,d,14,4,6);camara(lambda t:((-46+9*t,-27,7.5),(12+8*t,2,8)),T,36,.15)
 CORTES=[('01',0),('02',2.83),('03',6.11),('04',8.99),('05',11.31),('06',14.51),('07',17.79),('08',20.11),('09',22.75),('10',25.39),('11',27.95),('12',31.2),('13',33.71),('14',37.39),('15',41.5),('16',43.63),('17',46.67),('18',48.51),('19',50.91),('20',54.35),('21',55.79),('22',58.91),('23',61.39),('24',64.11),('25',66.35),('26',68.75),('27',71.55),('28',75.23),('29',77.31),('30',79.07),('31',82.23)];FIN=84.3
 if __name__=='__main__':
-    d,q=sys.argv[1:3];mu=len(sys.argv)>3
+    d,q=sys.argv[1:3];mu=len(sys.argv)>3;gr_=mu and sys.argv[3][0]=='g'
+    if gr_:sys.argv[3]=sys.argv[3][1:] # g.5 : un cuadro a tamaño real
     for k in(q.split(',') if q!='todo' else [c[0] for c in CORTES]):
         i=[c[0] for c in CORTES].index(k);T=(CORTES[i+1][1] if i+1<len(CORTES) else FIN)-CORTES[i][1];t=time.time()
         try:
-            escena(270 if mu else 540,480 if mu else 960,8 if mu else 12,15);TI[0]=None;globals()['e'+k](T)
+            escena(*((270,480,8) if mu and not gr_ else (1080,1920,8)),15);TI[0]=None;globals()['e'+k](T)
             if mu:f=int(T*G.fps*(float(sys.argv[3]) if sys.argv[3]!='m' else .6));render(f'{d}/{k}',T,[f]);os.replace(f'{d}/{k}/{f:04d}.jpg',f'{d}/m{k}.jpg')
             else:render(f'{d}/{k}',T)
             print('ok',k,round(T,2),round(time.time()-t,1),flush=True)
