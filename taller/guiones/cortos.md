@@ -11,3 +11,9 @@ Sígueme para más historias.
 Este soldado era un oso. Un oso de verdad. Segunda Guerra Mundial. En Irán, unos soldados polacos adoptan a un osito huérfano. Lo llaman Wojtek. Pero al barco para Italia no pueden subir mascotas. ¿La solución? ¡Lo apuntan como soldado! Con su propio número. Y cuentan que, en plena batalla, cargaba cajas de munición. ¡Lo ascendieron a cabo! Después de la guerra, vivió en un zoológico de Escocia.
 
 Sígueme para más historias.
+
+## mona
+
+¡Se robaron la Mona Lisa! Y hasta interrogaron a Picasso. París, mil novecientos once. El cuadro desaparece del museo. ¡Y tardan un día en darse cuenta! La gente hace fila solo para ver la pared vacía. ¿Y el ladrón? Era un hombre que había trabajado en el museo. La escondió en su cuarto, en un baúl, ¡más de dos años! Hasta que intentó venderla, y lo atraparon. Hoy, es el cuadro más famoso del mundo.
+
+Sígueme para más historias.
