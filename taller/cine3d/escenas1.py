@@ -187,7 +187,7 @@ def e14(T):
 def e15(T):
     gr(.1,3,T=T);p,f=porta_en_marcha(T,0,0,1.6);b=b25(True);b.parent=p;b.location=(38,0,20.1);roc_proa(T,f,26,12,24);camara(lambda t:(f(t)+V((10+2*t,1.,26.5)),f(t)+V((130,0,13+4*math.sin(t*.9)))),T,28,.3)
 def e16(T):
-    gr(.5,4.4,T=T);p=portaaviones(10);P=lambda t:(V((VEL*t,0,1+4.5*math.sin(t*1.15+.4))),(.03*math.sin(t*.9),-.062*math.cos(t*1.15+.1),0));anim(p,P,T);e=estela(260,18,-105);e.parent=p;rocio(T,(112,0,1),34,15,34,mueve=lambda t:V((VEL*t,0,0)),vel=.8);camara(lambda t:((212+VEL*t,-46,9+1.6*math.sin(t*1.3)),(92+VEL*t,0,17)),T,36,.4)
+    gr(.5,4.4,T=T);p=portaaviones(10);P=lambda t:(V((VEL*t,0,1+4.5*math.sin(t*1.15+.4))),(.03*math.sin(t*.9),-.062*math.cos(t*1.15+.1),0));anim(p,P,T);e=estela(260,18,-105);e.parent=p;ola_proa(T,lambda t:V((VEL*t,0,0)),(1,0,0),117,11.5,70,8.5,n=80);camara(lambda t:((212+VEL*t,-46,9+1.6*math.sin(t*1.3)),(92+VEL*t,0,17)),T,36,.4)
 def e17(T):
     gr(.1,2.6,T=T);p,f=porta_en_marcha(T,0,0,.8);b=b25(True);z=lambda t:max(0,t-.95);X=lambda t:f(t).x+10+20*t+20*t*t
     fb=lambda t:(V((X(t),0,20.1+f(t).z*(t<.95)+f(.95).z*(t>=.95)+6.5*z(t)+1.5*z(t)**2)),(.05*math.sin(t*4)*min(1,z(t)*3),-.02-.16*min(1,z(t)*2.5),0));anim(b,fb,T);roc_proa(T,f,16,10,16)
