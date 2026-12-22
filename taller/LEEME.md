@@ -28,6 +28,7 @@ Barcos, aviones, mar, nubes y personas en 3D realista, hechos por código con Bl
 2. Guion en `guiones/cortos.md`; voz con `cortos/voz.py N CARPETA`.
 3. `lib3d.py` (cámara, mar, humo, B-25, portaaviones, gente, edificios) y `lib3d2.py` (noche, submarino, corbeta, hidroavión, interior, bajo el agua). `escenasN.py CARPETA escenas [m]` dibuja; con `m` saca una muestra rápida de un cuadro. `CORTES` tiene el segundo en que empieza cada escena.
 4. `audio.py N` (dentro de la carpeta de la voz) hace la mezcla con ambiente. `montar.py N VOZ CUADROS SALIDA.mp4` pasa de 15 a 30 cuadros por segundo, agrega color, títulos y subtítulos.
-5. Si se repite una escena, borrar su `cNN.mp4` en la carpeta de cuadros. No editar `lib3d.py` mientras se dibuja. Un video tarda más de una hora con 4 núcleos.
+5. Si se repite una escena, borrar su `cNN.mp4` en la carpeta de cuadros. No editar `lib3d.py` mientras se dibuja.
+6. Calidad final: Full HD real (1080x1920), cielos de 8192 px (`CIELOS`) y personas de `cuerpo.py` (cara, manos, botas y ropa con pliegues). Con `g.5` se saca un cuadro a tamaño final. Un video tarda entre 6 y 7 horas con 4 núcleos (4 escenas a la vez).
 
 `cortos/` tiene la versión en dibujo animado de los mismos dos temas (`armar.sh N CARPETA video`).
