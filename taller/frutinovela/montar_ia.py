@@ -9,17 +9,22 @@ def boca(q,t):
     a=w=0
     for d,k in((-.05,.2),(-.02,.3),(.02,.3),(.05,.2)):
         x=(0,1);u=t+d+.03
-        for f in C.F:
+        for nf,f in enumerate(C.F):
             if f['q']==q and f['ini']-.05<u<f['fin']+.05:
                 L=f['letras']
                 for i,(l,s,e) in enumerate(L):
                     if s<=u<e:
                         l=l.lower();x=VOC.get(l,(.28,1) if l.isalpha() else ((.2,1) if l==' ' and e-s<.13 else (0,1))) or (x if i==0 else VOC.get(L[i+1][0].lower()) or (.3,1));break
+                sv=suena(nf,t+d)
+                if x[0]<.12 and sv>.3:x=(min(.75,sv*.8),1)  # sigue sonando la vocal
         a+=x[0]*k;w+=x[1]*k
     return a,w
-def energia():
-    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',O+'/mezcla.wav','-ac','1','-ar','2400','-f','f32le','-'],capture_output=True).stdout,np.float32)
-    return x
+_V={}
+def suena(i,u):
+    if not _V:
+        for j,f in enumerate(C.F):
+            x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{O}/v{j:02}.mp3','-ac','1','-ar','8000','-f','f32le','-'],capture_output=True).stdout,np.float32);n=len(x)//160;_V[j]=np.sqrt((x[:n*160].reshape(n,160)**2).mean(1))
+    f=C.F[i];k=int((u-f['ini']+f['corte'])*50);v=_V[i];return float(v[max(0,k-1):k+2].mean()/(np.percentile(v,92)+1e-6)) if 0<=k<len(v) else 0
 def habla(q,t):return any(f['q']==q and f['ini']-.05<t<f['fin'] for f in C.F)
 def parpado(sem,t):
     k=0

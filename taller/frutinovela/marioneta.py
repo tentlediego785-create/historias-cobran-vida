@@ -26,6 +26,12 @@ def carga(n,d):
 def ss(x):x=np.clip(x,0,1);return x*x*(3-2*x)
 def cur(P,x):
     p=np.array(P,np.float32);return np.interp(x,p[:,0],p[:,1]).astype(np.float32)
+_S={}
+def lisa(P,x):  # curva del parpado sin picos
+    k=tuple(P)
+    if k not in _S:
+        a,b=P[0][0],P[-1][0];n=(b-a)*2+1;g=np.linspace(a,b,n);y=np.interp(g,[p[0] for p in P],[p[1] for p in P]);s=max(3,n*.055);r=int(s*3);w=np.exp(-(np.arange(-r,r+1)/s)**2/2);w/=w.sum();e=np.concatenate([2*y[0]-y[r:0:-1],y,2*y[-1]-y[-2:-r-2:-1]]);_S[k]=(g,np.convolve(e,w,'valid'))
+    g,y=_S[k];return np.interp(x,g,y).astype(np.float32)
 def dibuja(n,d,W,H,cam,g):
     """cam=(x,y del dibujo en el centro, escala, giro); g=gestos: ab boca abierta 0-1, an anchura, tri tristeza de la boca, par parpado 0-1, cej (subida), ang (angulo: + triste, - furioso), gir,dx,dy cabeza, mir (mirada), lag (tiempo de lagrimas o None)"""
     im,ar,w,h=carga(n,d);r=R[n];G=lambda k,z=0:g.get(k,z);cx,cy,e,gi=cam
@@ -39,13 +45,13 @@ def dibuja(n,d,W,H,cam,g):
         sg=-1 if i==0 else 1;k=rx/265;m=np.exp(-((x-bx)/(75*k))**2-((y-by)/np.where(y>by,r.get('cb',34)*k,34*k))**2);y=y+m*(G('cej')*11*k+sg*-G('ang')*(x-bx)*.32)
     # ojos
     for i,(A,B) in enumerate(r['ojos']):
-        x0,x1=A[0][0],A[-1][0];cxo=(x0+x1)/2;ro=(x1-x0)/2;t=cur(A,x);b=cur(B,x);an=b-t;b0=G('par') if i==0 or 'par2' not in g else g['par2'];al=r.get('al',34)*rx/265;pe=13*rx/265;f=1-ss((np.abs(x-cxo)-ro)/(ro*r.get('pf',.38)))
+        x0,x1=A[0][0],A[-1][0];cxo=(x0+x1)/2;ro=(x1-x0)/2;t=lisa(A,x);b=lisa(B,x);an=np.maximum(b-t,0);b0=G('par') if i==0 or 'par2' not in g else g['par2'];al=r.get('al',34)*rx/265;pe=13*rx/265;f=1-ss((np.abs(x-cxo)-ro)/(ro*r.get('pf',.38)))
         yo=(min(v[1] for v in A)+max(v[1] for v in B))/2;ho=max(v[1] for v in B)-yo
         ab_=G('abr')
         if ab_>0:  # ojos como platos
-            wd=ab_*an*f;l=t-wd;up=t-al-wd*1.3;y=np.where((y>=l)&(y<=b),b-(b-y)*an/np.maximum(an+wd,1e-3),np.where((y>up)&(y<l),up+(y-up)*(t-up)/np.maximum(l-up,1e-3),y))
+            wd=ab_*2*ho*np.sqrt(np.clip(1-((x-cxo)/(ro*1.04))**2,0,1));l=t-wd;up=t-al-wd*1.3;y=np.where((y>=l)&(y<=b),b-(b-y)*an/np.maximum(an+wd,1e-3),np.where((y>up)&(y<l),up+(y-up)*(t-up)/np.maximum(l-up,1e-3),y))
         if b0>0:
-            l=t+(an+1)*b0*f;up=t-al;lp=l-pe;k=(y>up)&(y<l);y=np.where(k,np.where(y>lp,y-(l-t),up+(y-up)*(al-pe)/np.maximum(lp-up,1e-3)),y)
+            l=t+(an+7*rx/265)*b0*f;up=t-al;lp=l-pe;k=(y>up)&(y<l);y=np.where(k,np.where(y>lp,y-(l-t),up+(y-up)*(al-pe)/np.maximum(lp-up,1e-3)),y)
         mi=G('mir')*ro*.2
         if mi:k=np.clip(1-((x-cxo)/ro)**2-((y-yo)/ho)**2,0,1)**.7*(y>=t)*(y<=b);x=x-mi*k
     # boca
