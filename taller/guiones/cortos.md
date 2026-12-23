@@ -16,7 +16,7 @@ Sígueme para más historias.
 
 ## Descripciones para publicar
 
-### Los aviones que no podían volver (videos 08 y 10)
+### Los aviones que no podían volver (videos 08, 10 y 12; el 12 es el de mejor calidad)
 
 El 18 de abril de 1942, dieciséis bombarderos despegaron de un portaaviones sabiendo que no podían volver a él. Recreación animada de hechos reales; voz hecha con IA, música y animación propias. La cifra de víctimas en China es discutida: las fuentes van de 10.000 a 250.000.
 
@@ -24,7 +24,7 @@ Fuentes: history.navy.mil (Halsey-Doolittle Raid) · https://en.wikipedia.org/wi
 
 #historia #segundaguerramundial #historiareal
 
-### El marinero que perdió los calzoncillos (videos 09 y 11)
+### El marinero que perdió los calzoncillos (videos 09, 11 y 13; el 13 es el de mejor calidad)
 
 Agosto de 1942, mar Caribe: dos marineros canadienses abordan un submarino alemán, y uno se queda sin calzoncillos. Recreación animada de hechos reales; voz hecha con IA, música y animación propias. El detalle del elástico lo cuenta la revista Legion.
 
