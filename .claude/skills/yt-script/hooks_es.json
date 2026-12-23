@@ -1,0 +1,26 @@
+{
+ "note": "Patrones en español de las 21 fórmulas de hooks.json, por id. Se comparan con el texto en minúsculas y SIN tildes (la ñ pasa a n), así que se escriben sin tildes.",
+ "match": {
+  "the-statistic": ["\\b\\d+([.,]\\d+)?\\s?(%|por ciento\\b)", "\\b\\d+ de cada \\d+\\b", "\\b\\d{1,3}([.,]\\d{3})+\\b", "\\b\\d+ (mil|millones)\\b"],
+  "someone-elses-result": ["\\b(este|esta) (canal|tipo|chico|chica|hombre|mujer|creador|creadora|cuenta)\\b", "\\bpaso de .+ a\\b", "\\ben (un|una|dos|tres|\\d+) (semana|mes|ano)(e?s)?\\b"],
+  "the-mistake": ["\\b(estas|sigues) (haciendo|cometiendo)\\b", "\\bel (error|motivo) (que|por el que) (todos|todo el mundo|casi todos|nadie|la mayoria)\\b", "\\b(deja|dejad|dejen) de\\b"],
+  "contrarian-flip": ["\\b(todos|todo el mundo) (dicen?|creen?|piensan?|te dicen?)\\b", "\\b(es|es una|son) (mentira|falso|falsa)\\b", "\\bestan? equivocad[oa]s?\\b", "\\bnadie (te )?(cuenta|dice|conto|dijo|habla de)\\b"],
+  "the-reveal": ["\\b(te|os|les) voy a (ensenar|mostrar)\\b", "\\b(aqui|ahi) (esta|tienes)\\b", "\\ben pantalla\\b"],
+  "the-superlative": ["\\b(el|la|los|las) (mejor|peor|mejores|peores|unic[oa]s?)\\b", "\\b(el|la|los|las) (\\w+ ){1,3}mas \\w+ (de|del|que)\\b", "\\bnumero uno\\b"],
+  "the-clock": ["\\ben (los proximos |las proximas |menos de )?\\d+ (segundos?|minutos?|horas?)\\b", "\\bal final de(l| este) video\\b", "\\bmenos de \\d+\\b"],
+  "i-tried-it": ["\\b(probe|intente|pase|deje que)\\b", "\\bdurante \\d+ (dias|semanas|meses)\\b", "\\bpara que (tu )?no tengas que\\b"],
+  "the-question": ["^\\W*(por que|como|que|cuando|cual|cuales|quien|quienes|donde|cuanto|cuantos|cuanta|cuantas|sabias|puedes|deberias)\\b", "\\?\\s*$"],
+  "the-before-after": ["\\bantes\\b.*\\b(ahora|despues)\\b", "\\b(este|esta|esto) era\\b.*\\b(este|esta|esto) es\\b", "\\bsolia(n|s)?\\b"],
+  "the-teardown": ["\\b(analice|analizamos|analisis|analizar)\\b", "\\b(desmonte|desmontamos|desmontar|destripe|destripamos)\\b", "\\bpaso a paso\\b"],
+  "the-stack": ["\\b\\w+ (mas|\\+) \\w+ (te da|te dan|es igual a|son)\\b", "\\b(combina|combinar|combine|combinado)\\b", "\\bjuntos\\b"],
+  "the-warning": ["\\bno (subas|publiques|hagas|empieces|compres|toques|abras|cometas|vuelvas)\\b", "\\bantes de (que|\\w+[aei]r(te|lo|la)?)\\b", "\\b(para|cuidado|ojo)\\b(?= (con|de|ya|ahora)\\b)"],
+  "the-list": ["^\\W*(\\d+|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez) (cosas|errores|formas|maneras|trucos|razones|historias|datos|veces|secretos|guerras|inventos)\\b", "\\b(aqui van|estos son|estas son) (los |las )?(\\d+|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez)\\b"],
+  "the-receipt": ["\\b(este|esta|esto) es (el|la|mi)\\b", "\\bcaptura\\b", "\\b(la|las|una) pruebas?\\b"],
+  "the-insider": ["\\b(nadie|casi nadie|la mayoria no|muy pocos) (lo |la )?(sabe|conoce|abre|usa|saben|conocen|usan)\\b", "\\b(ocult|escondid)[oa]s?\\b", "\\benterrad[oa]s?\\b"],
+  "the-impossible": ["\\bsin\\b", "\\b(nunca|jamas)\\b", "\\ben un[ao]? sol[oa]\\b", "\\bcero\\b"],
+  "the-comparison": ["\\bvs\\b", "\\bversus\\b", "\\b(cual|quien) (es|gana|gano)\\b", "\\bmism[oa] .* (dos|tres) (formas|maneras|veces)\\b"],
+  "the-origin": ["\\btod[oa]s? .* empiezan?\\b", "\\btodo (empezo|empieza|comenzo|comienza)\\b", "\\bla (verdadera |autentica )?(razon|causa)\\b"],
+  "the-deadline": ["\\b(esta semana|este mes|este ano|la semana que viene|el mes que viene|el ano que viene|(la|el) proxim[ao] (semana|mes|ano))\\b", "\\bva a cambiar\\b", "\\bya no\\b", "\\ba partir de(l)?\\b"],
+  "the-direct-address": ["^\\W*si (tu |te |tienes|eres|estas|quieres|haces|vas|crees|alguna vez)", "\\bpara (los|las|todos los|cualquiera) que\\b", "\\bexactamente a ti\\b"]
+ }
+}

@@ -19,6 +19,10 @@ python3 hookscore.py hooks.txt              # rank your hook options
 python3 hookscore.py --hook "one line"      # score a single one
 ```
 
+Spanish hooks are detected and scored with Spanish word lists (`--lang es` forces it). Those lists are
+an adaptation, not calibrated against real views: compare Spanish hooks with each other, never with an
+English score. Write the script in the language the user is working in.
+
 ## Before you write
 
 1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk

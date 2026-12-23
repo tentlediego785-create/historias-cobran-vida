@@ -8,13 +8,18 @@ that leaks at the dead one, and averaging hides that.
     python3 hookscore.py hooks.txt            # one hook per line, ranked
     python3 hookscore.py --hook "one line"    # score a single hook
     python3 hookscore.py --json hooks.txt     # machine-readable
+    python3 hookscore.py --lang es hooks.txt  # force Spanish (es) or English (en)
+
+The language of each hook is detected on its own; --lang overrides it. Spanish uses the same formula
+and weights as English with its own word lists (below) and patterns (hooks_es.json).
 
 WHAT THIS CAN AND CANNOT TELL YOU. Measured against 74 real short-form hooks (first 15 seconds of
 auto-captions, top-8 and bottom-8 by views across five channels): it separates deliberately bad
 hooks from real ones well, and it separates a creator's own hits from their own misses barely at
-all. Treat a low score as a reason to look again, never a high score as a promise.
+all. Treat a low score as a reason to look again, never a high score as a promise. The Spanish lists
+are an adaptation of the English ones: they have NOT been calibrated against real view counts.
 """
-import json, os, re, sys
+import json, os, re, sys, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FORMULAS = json.load(open(os.path.join(HERE, "hooks.json")))["hooks"]
@@ -29,6 +34,76 @@ STAKE = re.compile(r"\b(lose|lost|wasting|waste|quit|fail|broke|cost|risk|before
 CURIOSITY = re.compile(r"\b(why|how|what|which|until|before|but|nobody|almost|except|reason|actually)\b", re.I)
 
 def words(t): return re.findall(r"[a-z0-9'%$.]+", t.lower())
+
+# ---------------------------------------------------------------- Spanish
+# Everything here is matched against plain(t): lower case, no accents. The exception is ES_ASK, which
+# needs the accents, because "que" is everywhere and "qué" is a question.
+MATCH_ES = json.load(open(os.path.join(HERE, "hooks_es.json"), encoding="utf-8"))["match"]
+
+def plain(t):
+    return "".join(c for c in unicodedata.normalize("NFD", t.lower()) if not unicodedata.combining(c))
+
+ES_FILLER = {"basicamente","literalmente","realmente","simplemente","solo","muy","pues","bueno","osea",
+             "tipo","hola","chicos","chicas","amigos","gente","bienvenidos","bienvenidas","bienvenido",
+             "hoy","video","videos","suscribete","suscribanse","suscribiros","canal"}
+ES_VAGUE = {"asombroso","asombrosa","increible","increibles","impresionante","impresionantes","brutal",
+            "loco","loca","locura","enorme","enormes","gigantesco","gigantesca","secreto","secretos",
+            "poderoso","poderosa","definitivo","definitiva","mejor","mejores","revolucionario",
+            "revolucionaria","alucinante","flipante","espectacular","epico","epica"}
+# Scripts for text-to-speech spell their numbers out. A run of number words is ONE number, and a lone
+# un/una/uno is an article, so it never counts.
+_ES_NUM = (r"(?:dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieci\w+|"
+           r"veinte|veinti\w+|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|cien|cientos?|"
+           r"\w+cient[oa]s|quinient[oa]s|mil|miles|millon|millones)")
+ES_CONCRETE = re.compile(r"\b\d[\d,.]*\b|\b" + _ES_NUM + r"(?: (?:y |de )?(?:un[oa]? )?" + _ES_NUM + r")*\b")
+ES_YOU = re.compile(r"\b(tu|tus|te|ti|contigo|tuy[oa]s?|vos|usted|ustedes|vosotr[oa]s|os|vuestr[oa]s?|"
+                    # Spanish drops the pronoun, so the common second-person verbs count as "you"
+                    r"eres|estas(?= \w+[ai]?[ae]ndo)|tienes|sabes|sabias|puedes|podrias|quieres|haces|crees|"
+                    r"creias|piensas|necesitas|deberias|debes|imaginas?te|conoces|conocias|vives|ves|vas|"
+                    r"hiciste|viste|has|imagina|mira|fijate)\b")
+ES_STAKE = re.compile(r"\b(pierd\w+|perd(er|i|io|ieron|ido|ida|iendo|imos|iste)|desperdici\w+|malgast\w+|"
+                      r"abandon\w+|renunci\w+|fracas\w+|fall(a|as|an|o|aron|ar|aste)|arruin\w+|quiebra|quebro|"
+                      r"cuestan?|costo|costar|costaron|riesgos?|arriesg\w+|peligr\w+|antes|deja de|dejar de|"
+                      r"nunca|jamas|mor(ir|ira|ian?)|muer\w+|murio|murieron|rob(o|an?|ar|aron|e|ado|ada))\b")
+ES_ASK = re.compile(r"\b(por qué|porqué|cómo|qué|cuál(es)?|quién(es)?|cuándo|dónde|cuánt[oa]s?)\b", re.I)
+ES_CURIOSITY = re.compile(r"\b(hasta que|antes|pero|sin embargo|nadie|casi|excepto|menos|salvo|motivo|razon|"
+                          r"en realidad|resulta que)\b")
+ES_CLOSED = re.compile(r"\b(porque|para que|asi que|por eso|lo que significa)\b")
+ES_MARK = {"el","la","los","las","un","una","de","del","que","y","en","por","con","para","se","es","lo",
+           "no","su","sus","al","mas","pero","como","te","tu","mi","yo","si","este","esta","esto","fue",
+           "era","le","les","ya","hoy","son","hay","sin","nadie","nunca"}
+EN_MARK = {"the","a","an","of","and","to","in","is","it","that","you","your","for","this","was","with",
+           "on","i","my","are","what","why","how","from","not","but","they","he","she","do","if","at","be"}
+
+def detect(t):
+    if re.search(r"[¿¡ñáéíóú]", unicodedata.normalize("NFC", t.lower())): return "es"
+    w = re.findall(r"[a-z]+", plain(t))
+    return "es" if sum(x in ES_MARK for x in w) > sum(x in EN_MARK for x in w) else "en"
+
+def clamp(v): return max(0, min(100, v))
+
+def es_specificity(t):
+    w = re.findall(r"[a-z0-9]+", plain(t))
+    if not w: return 0
+    s = (34 + len(ES_CONCRETE.findall(plain(t))) * 22 - sum(x in ES_VAGUE for x in w) * 16
+         - sum(x in ES_FILLER for x in w) * 5)
+    # capitals that do not start a sentence are names
+    named = re.findall(r"(?<![.!?…:\n])\s[¿¡\"«]*[A-ZÁÉÍÓÚÑ]\w+", unicodedata.normalize("NFC", t.strip()))
+    return clamp(s + min(18, 6 * len(named)))
+
+def es_address(t):
+    p = plain(t)
+    first = 30 if ES_YOU.search(" ".join(p.split()[:6])) else 0
+    return clamp(26 + len(ES_YOU.findall(p)) * 20 + first)
+
+def es_stakes(t):
+    p = plain(t)
+    return clamp(22 + len(ES_STAKE.findall(p)) * 26 + (14 if ES_CONCRETE.search(p) else 0))
+
+def es_curiosity(t):
+    p = plain(t)
+    n = len(ES_ASK.findall(unicodedata.normalize("NFC", t))) + len(ES_CURIOSITY.findall(p))
+    return clamp(24 + n * 17 + (18 if t.strip().endswith("?") else 0) - (18 if ES_CLOSED.search(p) else 0))
 
 def specificity(t):
     w = words(t)
@@ -68,23 +143,28 @@ def brevity(t):
 PROPS = [("SPECIFICITY", specificity), ("ADDRESS", address), ("STAKES", stakes),
          ("CURIOSITY", curiosity), ("BREVITY", brevity)]
 
-def classify(t):
+PROPS_ES = [("SPECIFICITY", es_specificity), ("ADDRESS", es_address), ("STAKES", es_stakes),
+            ("CURIOSITY", es_curiosity), ("BREVITY", lambda t: brevity(plain(t)))]
+
+def classify(t, lang="en"):
     best, hits = None, 0
+    if lang == "es": t = plain(t).strip()
     for f in FORMULAS:
-        n = sum(1 for p in f["match"] if re.search(p, t, re.I))
+        n = sum(1 for p in (MATCH_ES[f["id"]] if lang == "es" else f["match"]) if re.search(p, t, re.I))
         if n > hits: best, hits = f, n
     return (best["name"] if best else "Unclassified"), hits
 
-def score(t):
-    parts = {n: fn(t) for n, fn in PROPS}
+def score(t, lang=None):
+    lang = lang or detect(t)
+    parts = {n: fn(t) for n, fn in (PROPS_ES if lang == "es" else PROPS)}
     vals = list(parts.values())
     verdict = round(0.6 * (sum(vals) / len(vals)) + 0.4 * min(vals))
-    name, hits = classify(t)
+    name, hits = classify(t, lang)
     return parts, verdict, name, hits
 
 def band(v): return "STRONG" if v >= 72 else "WORKABLE" if v >= 55 else "WEAK"
 
-def report(t, parts, verdict, name, hits):
+def report(t, parts, verdict, name, hits, lang="en"):
     print(f"\n  {t.strip()}")
     print(f"  {'-' * min(72, max(20, len(t.strip())))}")
     for k, v in parts.items():
@@ -92,7 +172,7 @@ def report(t, parts, verdict, name, hits):
     print(f"    {'VERDICT':<12} {verdict:3d}  {band(verdict)}")
     print(f"    formula      {name}" + (f"  ({hits} pattern{'s' if hits != 1 else ''} matched)" if hits else "  (no formula matched - that is usually a summary, not a hook)"))
     low = min(parts, key=parts.get)
-    print(f"    weakest      {low} - {FIX[low]}")
+    print(f"    weakest      {low} - {(FIX_ES if lang == 'es' else FIX)[low]}")
 
 FIX = {
  "SPECIFICITY": "swap one adjective for a number, a name or a date",
@@ -102,26 +182,41 @@ FIX = {
  "BREVITY": "9 to 24 words. Read it out loud and stop where you run out of breath",
 }
 
+FIX_ES = {
+ "SPECIFICITY": "cambia un adjetivo por un número, un nombre o una fecha",
+ "ADDRESS": "háblale de tú en las seis primeras palabras",
+ "STAKES": "di qué se pierde o qué está en juego",
+ "CURIOSITY": "quita la mitad de la frase que ya da la respuesta",
+ "BREVITY": "de 9 a 24 palabras. Léelo en voz alta y corta donde te quedes sin aire",
+}
+
 def main():
     a = sys.argv[1:]
+    lang = None
+    if "--lang" in a:
+        i = a.index("--lang")
+        lang = a[i + 1] if i + 1 < len(a) else None
+        if lang not in ("es", "en"): sys.exit("--lang takes es or en")
+        del a[i:i + 2]
     as_json = "--json" in a
     a = [x for x in a if x != "--json"]
     if "--hook" in a:
         lines = [a[a.index("--hook") + 1]]
     elif a and os.path.exists(a[0]):
-        lines = [l for l in open(a[0]).read().splitlines() if l.strip()]
+        lines = [l for l in open(a[0], encoding="utf-8").read().splitlines() if l.strip()]
     else:
         print(__doc__); sys.exit(1 if not a else 0)
     out = []
     for t in lines:
-        parts, verdict, name, hits = score(t)
+        used = lang or detect(t)
+        parts, verdict, name, hits = score(t, used)
         out.append({"hook": t.strip(), "properties": parts, "verdict": verdict,
-                    "band": band(verdict), "formula": name, "matched": hits})
+                    "band": band(verdict), "formula": name, "matched": hits, "lang": used})
     out.sort(key=lambda r: -r["verdict"])
     if as_json:
         print(json.dumps([{k: v for k, v in r.items() if k != "matched"} for r in out], indent=1)); return
     for r in out:
-        report(r["hook"], r["properties"], r["verdict"], r["formula"], r["matched"])
+        report(r["hook"], r["properties"], r["verdict"], r["formula"], r["matched"], r["lang"])
     if len(out) > 1:
         print(f"\n  winner: {out[0]['hook'].strip()}  ({out[0]['verdict']}, {out[0]['band']})\n")
 
