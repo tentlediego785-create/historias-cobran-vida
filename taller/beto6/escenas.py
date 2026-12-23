@@ -29,7 +29,7 @@ def toma(n,t,u,T_):
     # ================= BETO SOLO
     BETO={'inicio','cien','alpanteon','hola','repente','everywhere','coward','yo','what','stomach','cool','perdon','embarazado','si','flores','biberon','why','mimama','oh','propina','pala','bro','voy','ustedes'}
     if n in BETO:
-        L_=['beto','gorro'];tb={'yo':.012,'everywhere':.016,'bro':.007,'voy':.007,'inicio':.005,'repente':.005}.get(n,0);a,b=temblor(t,tb);x=0;z=0;d=3.2;l=46;mz=1.80;cz=1.72;g=0;k=1.;kw={}
+        L_=['beto','gorro'];tb={'yo':.012,'everywhere':.016,'bro':.007,'voy':.007,'inicio':.005,'repente':.005}.get(n,0);a,b=temblor(t,tb);x=0;z=0;d=3.2;l=46;mz=1.80;cz=1.72;g=0;k=1.;kw={};cx=0
         if n=='inicio':kw=dict(cab=(.04,.05*sin(t*3),.25*sin(t*2.4)),R=(-.22,-.46,1.22),L=(.22,-.46,1.22),mR='puno',mL='puno',cara=car('beto',T_,1.2,'x',br=-.8,bh=.6,gx=.7*sin(t*2.4)))
         if n=='cien':L_+=['torre'];kw=dict(cab=(-.02,.10,.15*sin(t*2)),R=(-.52,-.40,1.45+.05*sin(t*7)),L=(.52,-.40,1.45-.05*sin(t*7)),cara=car('beto',T_,1.,'chueca',br=.1,bh=.6));d=4.3;l=42;mz=1.55;cz=1.6
         if n=='alpanteon':kw=dict(cab=(.06,.0,0),R=(-.35,-.4,1.1),L=(.35,-.4,1.1),cara=car('beto',T_,1.35,'x',br=-1.,bh=.9,gx=.6*sin(t*6)));d=2.95
@@ -50,20 +50,20 @@ def toma(n,t,u,T_):
         if n=='mimama':kw=dict(cab=(-.08,.06*sin(t*6),0),R=(-.47,-.22,1.62),L=(.47,-.22,1.62),cara=car('beto',T_,1.5,'S',br=-1.,bh=1.2));d=2.95
         if n=='oh':q=sv(1.7,2.2,t);kw=dict(cab=(.03+.10*q,.05,0),R=(-.38,-.36,1.0),L=(.38,-.36,1.0),cad=-.04*q,cara=car('beto',T_,1.3-.4*q,'x' if t<1.7 else 'triste',br=-.3-.6*q,bh=.8*(1-q),gy=.3*q));d=2.95
         if n=='propina':kw=dict(cab=(-.04,.10,0),R=(-.22,-.68,1.16+.03*sin(t*9)),L=(.42,-.25,1.0),mL='puno',cara=car('beto',T_,.7,'sonrie',br=.2,bh=.5))
-        if n=='pala':L_+=['pala'];ob('pala',B.r,(-.64,-.40,1.10),(.0,pi-.06,.15*sin(t*2)),1.05);kw=dict(cab=(.03,.12,.14),R=(-.62,-.34,1.10),mR='puno',L=(.45,-.40,1.25),cara=car('beto',T_,1.2,'chueca',br=-.4,bh=.8,gx=-.7));d=3.3
-        if n in('bro','voy','ustedes'):L_+=['pala'];ob('pala',B.r,(.65,-.40,1.08),(.0,pi+.06,0),1.05);kw=dict(L=(.63,-.34,1.08),mL='puno')
+        if n=='pala':L_+=['pala'];ob('pala',B.r,(-.64,-.40,1.10),(.0,pi-.06,.15*sin(t*2)),1.05);kw=dict(cab=(.03,.12,.14),R=(-.62,-.34,1.10),mR='puno',L=(.45,-.40,1.25),cara=car('beto',T_,1.2,'chueca',br=-.4,bh=.8,gx=-.7));d=3.85;cx=-.27
+        if n in('bro','voy','ustedes'):L_+=['pala'];ob('pala',B.r,(.65,-.40,1.08),(.0,pi+.06,0),1.05);kw=dict(L=(.63,-.34,1.08),mL='puno');d=3.7;cx=.25
         if n=='bro':kw.update(cab=(.05+b,.08,0),R=(-.20,-.52,1.42),cara=car('beto',T_,1.35,'x',br=-1.,bh=.9,gx=.6*sin(t*4)))
         if n=='voy':kw.update(cab=(.04,.16*sin(t*6),.0),R=(-.48,-.42,1.30),cara=car('beto',T_,1.2,'x',br=-.8,bh=.5,gx=-.7 if t<.5 else .7))
-        if n=='ustedes':kw.update(cab=(.03*sin(t*7),.07*sin(t*3),0),R=(-.34,-.62,1.42+.04*sin(t*8)),mR='punta',cara=car('beto',T_,1.1,'chueca',br=-.3,bh=.5));d=3.9;l=42;mz=1.75
+        if n=='ustedes':kw.update(cab=(.03*sin(t*7),.07*sin(t*3),0),R=(-.34,-.62,1.42+.04*sin(t*8)),mR='punta',cara=car('beto',T_,1.1,'chueca',br=-.3,bh=.5));d=3.9;l=42;mz=1.75;cx=.12
         ver(*BA,*L_)
         if n=='everywhere':
             for i,(v,z_) in enumerate(A['manos']):v.location.z=.05;v.rotation_euler.y=.2*sin(t*9+i)
         if fi and n not in('perdon','oh','pala'):confeti(t,0,y+.9)
         if n in('stomach','cool','perdon','embarazado','what','propina'):COL['flaca'].hide_render=COL['musico'].hide_render=False;baila('flaca',T_*.9,-1.30,y+2.6,.2,0,car('flaca',T_,1.,'sonrie'));baila('musico',T_*.9,1.30,y+2.8,-.2,1.5,car('musico',T_,1.,'sonrie'))
-        B.pon((x+a,y,z),g,**{'cad':w,**kw});luces('panteon',(x,y,0),0,.9*k,1.);cam((x+.1,y-d,cz),(x,y,mz),l)
+        B.pon((x+a,y,z),g,**{'cad':w,**kw});luces('panteon',(x,y,0),0,.9*k,1.);cam((x+cx+.1,y-d,cz),(x+cx,y,mz),l)
     # ================= LLEGADA
     elif n=='entrada': # Beto de espaldas entrando
-        ver(*BA,'beto','gorro','torre');yb=-.0+t*.5;p_,z_=B.anda(t*8,.20);ver(*BA,'beto','gorro');B.pon((-.66,1.4+t*.55,0),pi,cad=z_,pie=p_,R=(-.42,-.2,.9),L=(.42,-.2,.9),cara=car('beto',T_,1.));luces('panteon',(0,1.4+t*.5,0),pi,.35,1.1);cam((.25,-2.6+.4*u,1.5),(.25,8,2.5),31,.02)
+        ver(*BA,'beto','gorro','torre');yb=-.0+t*.5;p_,z_=B.anda(t*8,.20);ver(*BA,'beto','gorro');B.pon((-.62,1.4+t*.55,0),pi,cad=z_,pie=p_,R=(-.42,-.2,.9),L=(.42,-.2,.9),cara=car('beto',T_,1.));luces('panteon',(0,1.4+t*.5,0),pi,.35,1.1);cam((.12,-2.9+.4*u,1.5),(.22,8,2.5),30,.02)
     elif n=='tierra':
         ver(*BA,'tierra');s=min(1,t*1.5)
         for o,a,q,v in A['tierra']:f=(t*2.2*v+a)%1;o.location=(q*cos(a)*(1+.5*f*s),-1.2+q*sin(a)*(1+.5*f*s),.08+s*v*.9*(f-f*f)*1.6)
@@ -93,7 +93,7 @@ def toma(n,t,u,T_):
         if n=='queembar':q=sv(.0,.4,t);kw=dict(cab=(-.06,.10*sin(t*3),0),R=(-.40,-.44,1.45*q+1.0*(1-q)),L=(.40,-.44,1.45*q+1.0*(1-q)),cara=C_(1.45,'O',br=-1.,bh=1.1));d=3.3-.7*u
         if n=='bebe':q=abs(sin(t*8));z=.18*q;kw=dict(cab=(-.12,.08*sin(t*8),0),R=(-.62,-.22,1.85),L=(.62,-.22,1.85),cara=C_(1.3,'feliz',br=-.6,bh=1.,lag=.6));d=3.8;mz=1.85
         if n=='pastel':L_+=['pastel'];ob('pastel',K['calaca'].r,(0,-.66,.86+w),(.0,0,.08*sin(t*2)),.92);kw=dict(cab=(.12,.10,0),R=(-.34,-.52,.88+w),L=(.34,-.52,.88+w),cara=C_(.95,'triste',br=-1.,bh=.4,lag=.3));d=3.6;mz=1.6
-        if n=='meda':L_+=['pala'];q=sv(.5,1.2,t);ob('pala',K['calaca'].r,(-.66+.10*q,-.30-.25*q,1.02),(.10*q,pi-.05+.03*sin(t*3),0),.95);kw=dict(cab=(.02,-.06,-.12),R=(-.64+.10*q,-.26-.25*q,1.02),mR='puno',L=(.45,-.35,1.1),cara=C_(.9,'sonrie',bh=.4));d=3.5
+        if n=='meda':L_+=['pala'];q=sv(.5,1.2,t);ob('pala',K['calaca'].r,(-.66+.10*q,-.30-.25*q,1.02),(.10*q,pi-.05+.03*sin(t*3),0),.95);kw=dict(cab=(.02,-.06,-.12),R=(-.64+.10*q,-.26-.25*q,1.02),mR='puno',L=(.45,-.35,1.1),cara=C_(.9,'sonrie',bh=.4));d=4.1
         if n=='lugar':fi=False;kw=dict(cab=(.14,.12*sin(t*1.2),0),inc=.10,R=(-.16,-.50,1.30),L=(.16,-.50,1.30),cara=C_(.7,'sonrie',br=1.2));d=3.5-1.0*u;cz=1.15;k=.14;r4=60;BG.inputs[1].default_value=.25
         ver(*BA,*L_)
         if n in('come','cae','bebe','queembar','pastel','meda'):
@@ -103,7 +103,7 @@ def toma(n,t,u,T_):
         if n in('come','bebe'):confeti(t,0,y+.8)
         cal('calaca',0,y,z,0,**{'cad':w,**kw});luces('panteon',(0,y,0),0,k,1.1)
         if r4:A['p4'].location=(0,y-1.1,.35);A['p4'].data.energy=r4;A['p3'].data.color=rgb('7affa0')[:3]
-        cam((.1,y-d,cz),(0,y,mz),l)
+        cx=-.26 if n=='meda' else 0;cam((.1+cx,y-d,cz),(cx,y,mz),l)
     # ================= FIESTA
     elif n in('fiesta','party','guitarra'):
         if n=='guitarra':
