@@ -1,0 +1,17 @@
+[
+["fresa", "[screaming, terrified] ¡Nooo! ¡No la prenda, por favor! ¡Soy muy joven para ser malteada!", 0.4],
+["aguacate", "[annoyed, confused] ¿Eh? ¿Y por qué no prende esta cosa?", 0.4],
+["platano", "[heroic, proud] ¡Porque yo... la desenchufé!", 0.3],
+["fresa", "[in love, sighing] ¡Ay, Plátano! ¡Mi héroe!", 0.35],
+["platano", "[demanding] ¿Por qué nos hace esto, Don Aguacate?", 0.35],
+["aguacate", "[sad, crying] Por despecho. Doña Piña me dejó plantado... ¡en una maceta!", 0.5],
+["pina", "[emotional, crying] ¡Aguacatito! ¡A mí me dijeron que ya eras guacamole!", 0.3],
+["aguacate", "[romantic, tender] Por ti, Piñita... yo me hago hasta ensalada.", 0.35],
+["mango", "[crying, moved] ¡Qué bonito! Se me está despegando el bigote.", 0.4],
+["coco", "[solemn, happy] ¡Entonces hoy hay doble boda! Si alguien se opone... que hable ahora.", 1.0],
+["cereza", "[furious, shouting] ¡Yo me opongo! ¡Ese aguacate es mi marido!", 0.4],
+["pina", "[furious, screaming] ¡¿Casado?! ¡Yo sí te hago guacamole!", 0.35],
+["aguacate", "[nervous] Mi amor... te lo puedo explicar. ¡Fue antes de madurar!", 0.4],
+["fresa", "[in pain, urgent] ¡Ay! ¡Ay! ¡Plátano... ya vienen las frutillas!", 0.35],
+["platano", "[panicked] ¿Ahorita? ¡Pero si todavía no partimos el pastel!", 1.5]
+]

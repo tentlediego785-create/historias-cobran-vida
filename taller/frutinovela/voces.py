@@ -13,6 +13,7 @@ def voz(i):
         r=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{V[q]}/with-timestamps?output_format=mp3_44100_192',data=json.dumps(dict(text=t,model_id='eleven_v4',language_code='es',seed=77,voice_settings=dict(stability=.5,similarity_boost=.85))).encode(),headers={'xi-api-key':'x','Content-Type':'application/json'})
         j=json.load(urllib.request.urlopen(r,timeout=100));open(f+'.mp3','wb').write(base64.b64decode(j['audio_base64']));json.dump(j['alignment'],open(f+'.json','w'))
     return json.load(open(f+'.json'))
+# Don Aguacate y el Padre Coco comparten voz: desde el cap 5 el Aguacate se baja con ffmpeg rubberband=pitch=0.89:formant=preserved (misma duracion)
 with ThreadPoolExecutor(3) as p: R=list(p.map(voz,range(len(L))))
 t=.4;S=[]
 for i,(q,x,p) in enumerate(L):

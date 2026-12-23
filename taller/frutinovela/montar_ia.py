@@ -34,7 +34,7 @@ def parpado(sem,t):
             u=(t-a-d)/.17
             if 0<u<1:k=max(k,math.sin(math.pi*u)**.7)
     return k
-SEM=dict(licua=1,limon=8,cereza=9,kiwi=10,naranja=11,aguacate=12,eco=7,velo=4,fresa=1,novia=1,platano=2,pina=3,boda=3,mango=4,coco=5,manzana=6);QU=dict(licua='fresa',velo='mango',novia='fresa',boda='pina')
+SEM=dict(doble=13,licua=1,limon=8,cereza=9,kiwi=10,naranja=11,aguacate=12,eco=7,velo=4,fresa=1,novia=1,platano=2,pina=3,boda=3,mango=4,coco=5,manzana=6);QU=dict(licua='fresa',velo='mango',novia='fresa',boda='pina')
 def zoom(p,t):
     z=p['z']
     if isinstance(z,list):
