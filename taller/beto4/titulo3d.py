@@ -32,6 +32,6 @@ for q in sys.argv[2].split(','):
     if q=='3':
         for x in(-1,1): # bigotes de gato
             for i in(-1,0,1):tubo([(x*2.2,-.1,-.45+i*.12),(x*2.45,-.2,-.42+i*.22),(x*2.72,-.15,-.42+i*.34)],.018,mat('fff6e6',.4),rs=[1,.8,.2])
-    luz('AREA',(-2.5,-5,4),150,'fff3e2',2.,(0,0,0));luz('AREA',(3,-4,-3),70,e['luz'],2,(0,0,-.3),sombra=False);luz('AREA',(0,3,3.5),380,e['luz'],3,(0,0,0),sombra=False)
-    SC.render.engine='BLENDER_EEVEE';SC.view_settings.view_transform='AgX';SC.view_settings.look='AgX - Punchy';SC.view_settings.exposure=.05;SC.render.film_transparent=True;SC.render.resolution_x=int(1080*K_);SC.render.resolution_y=int(520*K_);SC.eevee.taa_render_samples=48 if K_>.9 else 8;I=SC.render.image_settings;I.file_format='PNG';I.color_mode='RGBA';SC.render.filepath=f'{o}/t{q}.png';bpy.ops.render.render(write_still=True)
+    luz('AREA',(-2.5,-5,4),330,'fff3e2',2.,(0,0,0));luz('AREA',(3,-4,-3),70,e['luz'],2,(0,0,-.3),sombra=False);luz('AREA',(0,3,3.5),380,e['luz'],3,(0,0,0),sombra=False)
+    SC.render.engine='BLENDER_EEVEE';SC.view_settings.view_transform='AgX';SC.view_settings.look='AgX - Punchy';SC.view_settings.exposure=.5;SC.render.film_transparent=True;SC.render.resolution_x=int(1080*K_);SC.render.resolution_y=int(520*K_);SC.eevee.taa_render_samples=48 if K_>.9 else 8;I=SC.render.image_settings;I.file_format='PNG';I.color_mode='RGBA';SC.render.filepath=f'{o}/t{q}.png';bpy.ops.render.render(write_still=True)
 sys.stdout.flush();os._exit(0)
