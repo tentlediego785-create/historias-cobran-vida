@@ -1,0 +1,2 @@
+# con_portada.sh video.mp4 portada.png salida.mp4 : pone la portada en los 4 primeros cuadros (TikTok coge de ahi la portada), sin cambiar la duracion
+ffmpeg -v error -y -i "$1" -i "$2" -filter_complex "[1]scale=1080:1920:out_color_matrix=bt709,format=yuv420p[p];[0][p]overlay=enable='lt(n,4)'" -c:v libx264 -preset veryfast -crf 17 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a copy -movflags +faststart "$3"

@@ -32,3 +32,10 @@ Desde el capítulo 2: `capN.py` empieza con `from base_ia import *` y solo lleva
 Desde el 23-12-2026, por petición del usuario: sin narrador, sin nombres ni títulos en pantalla; solo diálogo, subtítulos de una palabra (`letras_ia.py`) y la música `fondo.mp3` que mandó el usuario (vídeo del grillo con saxofón, para todas las frutinovelas; no se sube aquí porque es de otra persona). Si falta ese archivo, se usa `comedia1` de `sonidos.py`. `cap1c.py` es la boda en este formato.
 
 Dibujos de partida de todas las caras: `estilo_ia/caras/` (se copian a la carpeta de dibujos y se pasan por `nitidez.py`). Los puntos de cada cara están en `R` de `marioneta.py`.
+
+## Portadas
+Estilo póster de película (el que pidió el usuario): marco blanco redondeado, personajes que se salen del marco en una escena graciosa, título grande en 3D con textura y una frase pequeña arriba. Se dibujan con IA (9:16, con los personajes como referencia), y luego:
+1. `poster.py dibujo.png poster.png`: lo ajusta para que el perfil de TikTok (recorte 3:4) no corte el texto.
+2. `con_portada.sh video.mp4 poster.png salida.mp4`: la pone en los 4 primeros cuadros, de donde TikTok coge la portada.
+
+Ejemplos en `estilo_ia/portadas/`. `portada.py` es la versión sencilla sin IA (sin gasto).
