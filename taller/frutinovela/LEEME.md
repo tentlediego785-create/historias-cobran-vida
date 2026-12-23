@@ -26,3 +26,5 @@ El usuario pidió este aspecto para las próximas frutinovelas: cabeza de fruta,
 1. `nitidez.py`: Real-ESRGAN en CPU, dobla el tamaño (unos 2-3 min por dibujo; modelos del paquete de PyPI `realesrgan-ncnn-py`, con `ncnn`).
 2. `marioneta.py`: mueve boca, párpados, cejas, cabeza y lágrimas deformando el dibujo. Los puntos de cada cara están en `R`.
 3. `cap1b.py` (planos), `cap1b_son.py` (sonido) y `cap1b_letras.py` (letreros). `montar_ia.py cap1b carpeta_dibujos salida.mp4 [segundos]`.
+
+Desde el capítulo 2: `capN.py` empieza con `from base_ia import *` y solo lleva los planos; `capN_letras.py` usa `letras_ia.py`; `velo.png` es el Mango con velo.

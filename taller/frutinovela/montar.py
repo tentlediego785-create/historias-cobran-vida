@@ -4,7 +4,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageFilter
 from concurrent.futures import ProcessPoolExecutor
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 C=importlib.import_module(sys.argv[1]);O=os.environ['OBRA'];FPS=24;W,H=1080,1920;FO=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','mont.ttf')
-TIT=json_t=__import__('json').load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),sys.argv[1]+'_letreros.json')))
+_l=os.path.join(os.path.dirname(os.path.abspath(__file__)),sys.argv[1]+'_letreros.json');TIT=__import__('json').load(open(_l)) if os.path.exists(_l) else {}
 def fu(t,w=900):
     f=ImageFont.truetype(FO,t);f.set_variation_by_axes([w]);return f
 G={}
