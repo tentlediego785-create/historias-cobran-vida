@@ -93,3 +93,14 @@ Descripción para publicar:
 Asaltó un avión, saltó de noche con $200.000… y nunca lo encontraron ✈️🪂 Historia real. ¿Crees que sobrevivió? 👇 #historiasreales #accion #misterio #dbcooper #animacion
 
 Diálogos dramatizados. Fuentes: FBI, History, NPR, HistoryNet.
+
+
+## alcatraz
+
+La fuga de Alcatraz (1962). Guion con diálogos en `guerra/dialogo_alcatraz.json`. `lugares_alcatraz.js` se arma con `cat lugares_chapo.js extra_cisne.js extra_alcatraz.js`.
+
+Descripción para publicar:
+
+Escaparon de Alcatraz con cucharas, cabezas falsas y una balsa de impermeables… y nunca los encontraron 🌊 Historia real, diálogos dramatizados. ¿Crees que llegaron a la orilla? 👇 #historiasreales #alcatraz #misterio #accion #animacion
+
+Fuentes: FBI, NPR, History, History Hit.
