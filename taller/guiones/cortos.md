@@ -35,3 +35,25 @@ Sígueme para más historias.
 La guerra más grande de la historia empezó con una mentira. Agosto de mil novecientos treinta y nueve. Alemania y la Unión Soviética eran enemigas. Pero firman un pacto: no se van a atacar. Y en secreto, ¡se reparten Polonia! Una noche, unos nazis fingen ser polacos, y asaltan una radio alemana. ¡Era teatro! A la mañana siguiente, Alemania invade Polonia. Dos días después, Gran Bretaña y Francia le declaran la guerra. Y así empezó la Segunda Guerra Mundial.
 
 Sígueme para más historias.
+
+## chapo
+
+Versión de suspenso. Voz: Murdock (ElevenLabs, eleven_v4). Lo que va entre corchetes son indicaciones de actuación.
+
+[serious, low voice] El preso más famoso de México entra a la ducha… [long pause] y no vuelve a salir.
+
+[tense] Once de julio de dos mil quince. Cárcel de máxima seguridad. Los guardias llegan a la celda… [whispers] y está vacía.
+
+[suspenseful] En el piso, hay un hoyo. Diez metros abajo… un túnel secreto, de kilómetro y medio. Con luz. Con aire. [excited] ¡Y con una moto sobre rieles!
+
+[dramatic] El Chapo Guzmán había escapado. Lo buscan por todo el país. Seis meses después… [shouting] ¡lo atrapan!
+
+[serious, low voice] Hoy cumple cadena perpetua en Estados Unidos. [whispers] Y de ahí… no hay túnel que lo saque.
+
+[normal] Sígueme para más historias.
+
+Descripción para publicar:
+
+Entró a la ducha… y no volvió a salir 🚿🕳️ La fuga real del Chapo Guzmán, en 37 segundos. ¿Sabías lo de la moto? 👇 #historiasreales #elchapo #mexico #suspenso #animacion
+
+Fuentes: elfinanciero.com.mx/nacional/fuga-de-el-chapo-por-tunel-de-kilometros · lapatilla.com/2015/07/12/se-fuga-por-segunda-vez-el-narcotraficante-joaquin-el-chapo-guzman · history.com/this-day-in-history/january-8/el-chapo-drug-lord-captured-by-authorities-in-mexico · dea.gov (17 de julio de 2019)
