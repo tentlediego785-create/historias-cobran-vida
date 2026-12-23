@@ -12,6 +12,7 @@ manzana=dict(ojos=[([(192,422),(205,414),(230,410),(255,414),(280,427),(288,437)
 novia=dict(ojos=[([(229,420),(232,405),(245,396),(265,394),(277,405),(279,420)],[(229,421),(240,430),(260,431),(279,426)]),([(348,417),(352,400),(370,388),(390,388),(410,395),(425,405)],[(348,422),(375,421),(400,420),(417,415),(425,407)])],boca=[(274,510),(295,503),(320,503),(335,505),(350,507)],cej=[(250,350),(375,350)],cab=(380,385,195,215),cue=(392,592),lab=15,bar=70),
 boda=dict(ojos=[([(291,507),(310,509),(335,512),(357,520)],[(291,510),(302,526),(325,534),(345,532),(357,522)]),([(410,520),(425,511),(450,506),(476,503)],[(410,522),(425,531),(445,533),(465,525),(476,507)])],boca=[(340,595),(357,586),(380,584),(405,585),(432,592)],cej=[(325,480),(445,480)],cab=(382,530,150,190),cue=(400,700),lab=14,bar=75))
 R['velo']=dict(ojos=[([(257,665),(267,652),(287,644),(310,641),(329,650)],[(258,668),(272,687),(295,688),(317,680),(329,660)]),([(395,655),(400,646),(420,644),(450,650),(482,669)],[(396,667),(407,682),(430,690),(460,686),(482,673)])],boca=[(277,822),(290,816),(310,814),(335,819),(370,817),(400,822),(422,830)],cej=[(290,592),(445,595)],cab=(408,760,235,315),cue=(400,1070),lab=28,bar=125,arr=0)  # el Mango con el velo de Fresa
+R['eco']=dict(quieto=1,cab=(400,700,300,300))  # la ecografia: dibujo sin cara que mover
 _I={}
 def carga(n,d):
     if n not in _I:
@@ -37,6 +38,7 @@ def dibuja(n,d,W,H,cam,g):
     """cam=(x,y del dibujo en el centro, escala, giro); g=gestos: ab boca abierta 0-1, an anchura, tri tristeza de la boca, par parpado 0-1, cej (subida), ang (angulo: + triste, - furioso), gir,dx,dy cabeza, mir (mirada), lag (tiempo de lagrimas o None)"""
     im,ar,w,h=carga(n,d);r=R[n];G=lambda k,z=0:g.get(k,z);cx,cy,e,gi=cam
     X,Y=np.meshgrid((np.arange(W,dtype=np.float32)-W/2)/e,(np.arange(H,dtype=np.float32)-H/2)/e);c,s=math.cos(gi),math.sin(gi);x=cx+X*c-Y*s;y=cy+X*s+Y*c
+    if r.get('quieto'):return np.clip(cv2.remap(im,(x*2+.5).astype(np.float32),((y+ar)*2+.5).astype(np.float32),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT_101).astype(np.float32),0,255)
     # cabeza: giro alrededor del cuello, con caida suave fuera de ella
     ex,ey,rx,ry=r['cab'];q=np.sqrt(((x-ex)/rx)**2+((y-ey)/ry)**2);p=1-ss((q-.98)/.42);kx,ky=r['cue'];p*=1-ss((y-(ey+ry*.8))/(ry*.45))
     a=G('gir');dx,dy=x-kx,y-ky;c,s=math.cos(a),math.sin(a);x=x+p*(dx*c+dy*s-dx-G('dx'));y=y+p*(-dx*s+dy*c-dy-G('dy'))
@@ -93,7 +95,7 @@ def dibuja(n,d,W,H,cam,g):
 if __name__=='__main__':
     import sys
     d,sal=sys.argv[1:3];Z=[]
-    for n in (sys.argv[3:] or list(R)):
+    for n in (sys.argv[3:] or [k for k in R if 'ojos' in R[k]]):
         ex,ey,rx,ry=R[n]['cab'];f=[]
         for g in (dict(),dict(ab=.45),dict(ab=1,an=.95,cej=1),dict(ab=.5,an=.62),dict(par=1),dict(tri=1,ang=-.6,cej=.6,lag=.9,par=.15),dict(ang=.4,cej=1.8,abr=.4,ab=.8,tri=.6)):
             f.append(dibuja(n,d,420,480,(ex,ey+ry*.05,190/rx*1.0,0),g))

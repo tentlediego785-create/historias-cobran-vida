@@ -1,0 +1,17 @@
+[
+["platano", "[demanding] ¡Hable ya, Padre! ¿Quién cerró el refrigerador?", 0.25],
+["coco", "[nervous] Fue... ¡Doña Piña! La vi con el candado en la mano.", 0.35],
+["pina", "[furious] ¡Sí, fui yo! ¡Quería congelar esa boda para siempre!", 0.25],
+["fresa", "[crying] ¡Casi me convierto en paleta, señora!", 0.2],
+["mango", "[dramatic] ¡Y yo en sorbete! Se me congeló hasta el bigote.", 0.45],
+["pina", "[cold, menacing] Mejor pregúntale al Padre Coco... por qué llora cada vez que te ve.", 0.6],
+["manzana", "[whispering, tense] Coco... no lo digas. ¡Lo juramos!", 0.4],
+["coco", "[trembling] Ya no puedo más. Todos me dicen Padre... pero tú, Plátano, eres el único que tiene razón.", 0.5],
+["platano", "[confused] ¿Eh? No entiendo.", 0.3],
+["coco", "[crying] ¡Que yo soy tu papá!", 0.8],
+["platano", "[screaming] ¡¿Quéééé?! ¿Mi papá es un coco y mi mamá una manzana? ¡Entonces yo soy... una ensalada!", 0.4],
+["fresa", "[nervous] Plátano, mi amor... yo también tengo un secreto. ¡Vamos a tener frutillas!", 0.4],
+["platano", "[overjoyed, crying] ¿Frutillas? ¡Voy a ser papá!", 0.35],
+["pina", "[mocking] Ajá. ¿Y por qué una de ellas... ya tiene bigote?", 1.7],
+["mango", "[nervous] Eh... ¿me creen si les digo que hacía frío?", 0.9]
+]
