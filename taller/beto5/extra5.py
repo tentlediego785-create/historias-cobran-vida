@@ -52,7 +52,7 @@ def hacer5(A,B,J):
     fo=N('ffb055',em=6)
     for x,y in((-1.05,-.2),(1.05,2.),(-1.05,4.3),(1.05,6.6),(-1.05,9.)):cil(.05,.13,(x,y,.07),N('f6ecd2',.6),seg=12);esfera(.035,(x,y,.18),fo,esc=(1,1,1.7))
     A['pl1']=luz('AREA',(4,16,12),2600,'9fb4ff',2,(0,4,0));A['pl2']=luz('AREA',(-6,-4,6),420,'7f8cff',3,(0,4,1),sombra=False);A['pl3']=luz('POINT',(0,5,.8),70,'ffb066',.5,sombra=False);A['pl4']=luz('POINT',(0,13.5,3.4),200,'7affc0',.6,sombra=False)
-    coleccion('ojos5');A['ojos5']=[];oj=N('d8ff5a',em=9)
+    coleccion('ojos5');A['ojos5']=[];oj=N('7dff1e',em=2.6)
     for i,(x,y) in enumerate(A['tum']):
         v=vacio((x+(.0),y+.05,1.26 if i%4!=2 else 1.5));A['ojos5'].append(v)
         for q in(-1,1):esfera(.05,(q*.11,0,0),oj,v,(1.2,.5,1))
