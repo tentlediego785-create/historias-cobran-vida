@@ -20,6 +20,83 @@
       "skillPath": "skills/video-editing/SKILL.md",
       "source": "affaan-m/ecc",
       "sourceType": "github"
+    },
+    "yt-audit": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "c8627bbf32eb51c467473ffd29f57307891b74942eee72b21a0b8954f33c1e8a",
+      "skillPath": "skills/yt-audit/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-chapters": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "06f1fae3421ebe9d8b47271ac7bebb7ee1aef4f7385966b7c6a2c8888c5544a1",
+      "skillPath": "skills/yt-chapters/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-comment": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "01057ac8c25567a6f00e1ab520c1986c3c046e700cabe6547d4fe94b8beeff4a",
+      "skillPath": "skills/yt-comment/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-edit": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "be063a9812425d101f5f5b50273c1300314e0d44aee7d55ad1ec25b5bc416795",
+      "skillPath": "skills/yt-edit/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-package": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "e8218b0026cf97d5e822d2a6f136b228a626773a3525c59cb8a4d000bd63c203",
+      "skillPath": "skills/yt-package/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-plan": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "6dc05f102ccebbc99c36c33c9b632e1334e3b4639fae1cf2924cf2c09627d9e2",
+      "skillPath": "skills/yt-plan/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-retention": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "86753b8ad02e72c47d35cc0d67de767d8359aa21b1a64051f9751ad2548335f5",
+      "skillPath": "skills/yt-retention/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-script": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "fb792e7daad19ba70bb3b7928557a632245ff03da4856544c30b8ca2813f3e14",
+      "skillPath": "skills/yt-script/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-seo": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "1d1ccebaf0a4123268ad1710b87a73d4d3eb2f088da8088458e6b8c79776c54a",
+      "skillPath": "skills/yt-seo/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-shorts": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "1044ba5d898339e80225b86d37a67bab4e8b810ea60f5b5263699c3e6b8bf035",
+      "skillPath": "skills/yt-shorts/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
+    },
+    "yt-viral": {
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "computedHash": "7029e8397452b783348ca179e99a566459dce3aa816fbf973ef088e0843d702a",
+      "skillPath": "skills/yt-viral/SKILL.md",
+      "source": "Jakeschincariol/youtube-agent-skill",
+      "sourceType": "github"
     }
   },
   "version": 2
