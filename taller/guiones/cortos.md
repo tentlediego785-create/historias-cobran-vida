@@ -38,22 +38,22 @@ Sígueme para más historias.
 
 ## chapo
 
-Versión de suspenso. Voz: Murdock (ElevenLabs, eleven_v4). Lo que va entre corchetes son indicaciones de actuación.
+Voz: Alejandro, narrador mexicano (ElevenLabs NWqMOQLlMBaUbjKYdhbW, eleven_v4, estabilidad .55, semilla 21). Preguntas al espectador que se responden enseguida.
 
-[serious, low voice] El preso más famoso de México entra a la ducha… [long pause] y no vuelve a salir.
+¿Sabías que el preso más famoso de México entró a la ducha… y no volvió a salir?
 
-[tense] Once de julio de dos mil quince. Cárcel de máxima seguridad. Los guardias llegan a la celda… [whispers] y está vacía.
+Once de julio de dos mil quince. Cárcel de máxima seguridad. Los guardias llegan a la celda… y está vacía. ¿Sabes por dónde se fue?
 
-[suspenseful] En el piso, hay un hoyo. Diez metros abajo… un túnel secreto, de kilómetro y medio. Con luz. Con aire. [excited] ¡Y con una moto sobre rieles!
+En el piso, hay un hoyo. ¿Y a dónde crees que llevaba? Diez metros abajo… a un túnel secreto, de kilómetro y medio. Con luz. Con aire. ¡Y con una moto sobre rieles!
 
-[dramatic] El Chapo Guzmán había escapado. Lo buscan por todo el país. Seis meses después… [shouting] ¡lo atrapan!
+El Chapo Guzmán había escapado. ¿Cuánto crees que duró libre? Seis meses… y lo atrapan.
 
-[serious, low voice] Hoy cumple cadena perpetua en Estados Unidos. [whispers] Y de ahí… no hay túnel que lo saque.
+Hoy cumple cadena perpetua en Estados Unidos. ¿Y tú, crees que pueda escapar otra vez? Te leo en los comentarios.
 
-[normal] Sígueme para más historias.
+Sígueme para más historias.
 
 Descripción para publicar:
 
-Entró a la ducha… y no volvió a salir 🚿🕳️ La fuga real del Chapo Guzmán, en 37 segundos. ¿Sabías lo de la moto? 👇 #historiasreales #elchapo #mexico #suspenso #animacion
+Entró a la ducha… y no volvió a salir 🚿🕳️ La fuga real del Chapo Guzmán, en menos de 40 segundos. ¿Crees que pueda escapar otra vez? 👇 #historiasreales #elchapo #mexico #suspenso #animacion
 
 Fuentes: elfinanciero.com.mx/nacional/fuga-de-el-chapo-por-tunel-de-kilometros · lapatilla.com/2015/07/12/se-fuga-por-segunda-vez-el-narcotraficante-joaquin-el-chapo-guzman · history.com/this-day-in-history/january-8/el-chapo-drug-lord-captured-by-authorities-in-mexico · dea.gov (17 de julio de 2019)

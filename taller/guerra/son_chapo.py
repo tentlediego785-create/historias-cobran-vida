@@ -17,17 +17,17 @@ def pulso(f,d=.17): t=T(d);return np.tanh(2.5*np.sin(2*np.pi*f*t))*np.exp(-t*15)
 AC=[(33,1),(33,1),(29,1),(28,1)];q=0;i=0
 while q<D-.2:
     r=AC[i%4][0];put(mus,grave(hz(r),min(3.1,D-q)),q,.42);i+=1;q+=2.7
-h0,h1=at('en')-.05,at('y',21.2);p0,p1=at('y',21.2)-.05,at('escapado')-.05
+h0,h1=at('en')-.05,at('y',at('aire'));p0,p1=at('y',at('aire'))-.05,at('escapado')-.05
 q=.1
 while q<at('salir')+.4: put(mus,latido(),q,1.0);q+=.86
-q=at('y',11.5)-.1
+q=at('y',at('celda'))-.1
 while q<at('con')-.2: put(mus,latido(),q,1.0);q+=.7
-q=at('y',32.7)
-while q<at('saque')+.6: put(mus,latido(),q,1.15);q+=.92
+q=at('tú')
+while q<at('vez')+.6: put(mus,latido(),q,1.15);q+=.92
 q=0
 while q<at('con'): put(mus,tic(),q,.2);q+=.43
 # persecución: guardias, moto y búsqueda
-for a,z in((at('los')-.05,at('y',11.5)-.15),(at('con')-.05,p1),(at('lo',25.7)-.05,at('lo',28.9)-.15)):
+for a,z in((at('los')-.05,at('y',at('celda'))-.15),(at('con')-.05,p1),(at('cuánto')-.05,at('y',at('meses'))-.15)):
     q=a;j=0
     while q<z:
         put(mus,pulso(hz([33,33,36,33,40,33,39,36][j%8])),q,.62);put(mus,tic(),q,.3 if j%2 else .16)
@@ -44,22 +44,24 @@ subir(at('vacía'),1.1,.12);put(fx,G_,at('vacía')-.02,.5)
 put(fx,ruido(.7,150,1700)*np.sin(np.pi*T(.7)/.7),at('en')+.32,.09);put(fx,G_,at('hoyo')-.02,.5)
 put(fx,soplo(1.5),at('diez'),.13);subir(at('medio'),1.7,.07);put(fx,G_,at('medio')-.02,.3)
 for z in(0,.1,.2): put(fx,ruido(.05,900,6000)*np.exp(-T(.05)*60),at('con')+z,.16)
-put(fx,tono(110,.5,8)+.4*tono(1760,.5,14),at('luz')-.05,.16);put(fx,ruido(.9,400,4200)*np.sin(np.pi*T(.9)/.9),at('con',20.3),.12)
+put(fx,tono(110,.5,8)+.4*tono(1760,.5,14),at('luz')-.05,.16);put(fx,ruido(.9,400,4200)*np.sin(np.pi*T(.9)/.9),at('con',at('luz')),.12)
 def motor(d):
     t=T(d);f=80+95*np.minimum(1,t/1.0)+6*np.sin(t*9);p=2*np.pi*np.cumsum(f)/SR;return lp(sum(np.sin(p*k)/k**.8 for k in range(1,7)),1500)*np.minimum(1,t/.12)*np.minimum(1,(d-t)/.25)
-put(fx,motor(at('el',23.4)-p0+.15),p0-.05,.075);subir(at('escapado'),1.0,.13);put(fx,G_,at('escapado')-.02,.55)
+put(fx,motor(at('el',at('rieles'))-p0+.15),p0-.05,.075);subir(at('escapado'),1.0,.13);put(fx,G_,at('escapado')-.02,.55)
 def sirena(d):
     t=T(d);f=700+230*np.sign(np.sin(2*np.pi*1.7*t));return lp(np.sin(2*np.pi*np.cumsum(f)/SR),2200)*np.minimum(1,t/.2)*np.minimum(1,(d-t)/.3)
 def alarm(d):
     t=T(d);f=620+260*((t*1.2)%1);return lp(np.sign(np.sin(2*np.pi*np.cumsum(f)/SR)),1800)*np.minimum(1,t/.1)*np.minimum(1,(d-t)/.15)
 def heli(d):
     t=T(d);return lp(rg.normal(size=len(t)),700)*(np.maximum(0,np.sin(2*np.pi*13*t))**3)*np.minimum(1,t/.2)*np.minimum(1,(d-t)/.3)
-put(fx,alarm(at('y',11.5)-at('los')-.05),at('los')-.05,.03);put(fx,heli(1.9),at('lo',25.7)-.05,.55);put(fx,sirena(1.8),at('lo',25.7),.022)
+put(fx,alarm(at('y',at('celda'))-at('los')-.05),at('los')-.05,.03);put(fx,heli(1.9),at('cuánto')-.05,.55);put(fx,sirena(1.8),at('cuánto'),.022)
 for i in range(6): put(fx,prensa,at('seis')+.0+i*.158,.13)
 subir(at('atrapan'),1.0,.15);put(fx,G_,at('atrapan')-.02,.6);put(fx,moneda,at('atrapan')+.06,.12);put(fx,sirena(.8),at('atrapan')+.1,.025)
 put(fx,sello,at('cadena')+.02,.4);put(fx,G_,at('cadena')+.02,.3);put(fx,sum(tono(f,1.4,3.2) for f in(155,233,371,593)),at('hoy'),.05)
-subir(at('saque')+.45,1.5,.09);put(fx,G_,at('saque')+.45,.4)
+subir(at('vez')+.45,1.5,.09);put(fx,G_,at('vez')+.45,.4)
 # silencios antes de los golpes: es lo que da el susto
 s=np.ones(N)
-for a,z in((at('celda')+.55,at('y',11.5)-.1),(at('después')+.42,at('lo',28.9)-.02),(at('hoyo')-.2,at('hoyo')-.03)): s[int(a*SR):int(z*SR)]=.06
+for a,z in((at('celda')+.55,at('y',at('celda'))-.1),(at('meses')+.42,at('y',at('meses'))-.02),(at('hoyo')-.2,at('hoyo')-.03)): s[int(a*SR):int(z*SR)]=.06
 mus*=np.convolve(s,np.ones(1200)/1200,'same')
+
+put(fx,golpeC(),at('sabes')-.03,.25);put(fx,golpeC(),at('cuánto')-.03,.25)

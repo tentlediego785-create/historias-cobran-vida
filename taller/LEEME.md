@@ -29,4 +29,4 @@ Regla del usuario (22 de diciembre de 2026): en la descripción NO se pone «Voz
 
 ### Corto de suspenso (`chapo`)
 
-Igual que los demás cortos, con dos cambios: `voz_drama.py voz.mp3 align.json carpeta 1.08 .62` quita las etiquetas de actuación de los tiempos y recorta silencios (la voz original está en `guerra/voz_chapo/`), y la mezcla se hace con `audio_drama.py son_chapo.py`. En `lugares_chapo.js` están los efectos de tensión: `oscuro`, `rayo`, `alarma`, `flash`, `golpeC` y `tit`.
+Igual que los demás cortos, con dos cambios: `voz_drama.py voz.mp3 align.json carpeta 1.14 .42` quita las etiquetas de actuación de los tiempos y recorta silencios (la voz original está en `guerra/voz_chapo/`), y la mezcla se hace con `audio_drama.py son_chapo.py`. En `lugares_chapo.js` están los efectos de tensión: `oscuro`, `rayo`, `alarma`, `flash`, `golpeC` y `tit`.
