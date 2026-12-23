@@ -4,6 +4,8 @@ from PIL import Image,ImageDraw,ImageFont
 from tomas import *
 cv2.setNumThreads(2);o,sal=sys.argv[1:3];t0,t1=(float(sys.argv[3]),float(sys.argv[4])) if len(sys.argv)>4 else (0,TOT)
 W_,H_=1080,1920;FP=30;SRC=12;yy,xx=np.mgrid[0:H_,0:W_].astype(np.float32);vin=1-.30*np.clip((((xx/W_-.5)/.75)**2+((yy/H_-.5)/.72)**2),0,1.4)[...,None]**1.5
+# menos brillo en las tomas con fantasmas y luz prendida: (resplandor, tono)
+BRI={**{k:(.25,.72) for k in('regresa','tiembla','amor','agacha','comen','hug','gracias')},'brillan':(.45,.78),**{k:(.4,.82) for k in('propio','bajo','grita','veinte','vuela','comete')}}
 F={}
 def fu(n):return F.setdefault(n,ImageFont.truetype('negra.ttf',n))
 def letrero(t,c,n,ancho=960):
@@ -32,7 +34,7 @@ for k in range(int(t0*FP),int(t1*FP)):
     for n_,b_,f_ in(('cerro',.88,1.),('pega',W('a10','me')+.12-W('a10','y')+.05,1.3)): # golpes
         if n==n_ and e>=b_:h=e-b_;dy+=20*f_*math.exp(-h*9)*math.cos(h*70);z+=.02*f_*math.exp(-h*10)
     M=np.float32([[z,0,W_/2-z*W_/2+dx],[0,z,H_*.42-z*H_*.42+dy]]);m=cv2.warpAffine(m,M,(W_,H_),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
-    p=cv2.resize(m,(270,480),interpolation=cv2.INTER_AREA);p=np.clip(p-165,0,None)*1.5;p=cv2.GaussianBlur(p,(0,0),5)*.55+cv2.GaussianBlur(p,(0,0),19)*.5;m=m+cv2.resize(p,(W_,H_))*.62
+    kb,kl=BRI.get(n,(1,1));m=np.clip(255*(np.clip(m,0,255)/255)**(1+(1-kl)*2.2),0,255) if kl<1 else m;p=cv2.resize(m,(270,480),interpolation=cv2.INTER_AREA);p=np.clip(p-165,0,None)*1.5;p=cv2.GaussianBlur(p,(0,0),5)*.55+cv2.GaussianBlur(p,(0,0),19)*.5;m=m+cv2.resize(p,(W_,H_))*.62*kb
     m=np.clip(m,0,None);m=m*vin
     if n=='brillan':m+=255*max(0,(u-.82)/.18)*.8
     if n=='gracias' and e<.25:m+=255*(1-e/.25)*.8
