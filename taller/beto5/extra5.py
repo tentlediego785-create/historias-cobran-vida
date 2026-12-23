@@ -25,10 +25,10 @@ def hacer5(A,B,J):
     for x,z in((-.40,.70),(.41,.62),(-.44,.42),(.45,.33)):g_=torno([(0,-.045),(.028,-.035),(.036,-.012),(.022,.022),(0,.065)],(x,-.43,z),sw,h,seg=16);A['gotas'].append((g_,z))
     # panteon
     coleccion('panteon');r=random.Random(8);pi_=[N('6d7488',.9,tex='ruido',esc=5,h2='555b70',bump=.4),N('7d8296',.9,tex='ruido',esc=4,h2='5f6478',bump=.4)];ti=N('4a3a34',.95,tex='ruido',esc=4,h2='33413a',bump=.6);pa2=N('3d5a48',.9);nc=N('11101a',.8)
-    caja((60,60,.1),(0,10,-.05),N('2f4238',.95,tex='ruido',esc=2,h2='26332f',bump=.4),0);caja((1.5,40,.03),(0,6,.005),N('8a7f78',.9,tex='ruido',esc=3,h2='6d6460',bump=.4),0)
+    caja((60,60,.1),(0,10,-.05),N('2f4238',.95,tex='ruido',esc=2,h2='26332f',bump=.4),0);caja((1.3,40,.03),(0,6,.005),N('8a7f78',.9,tex='ruido',esc=3,h2='6d6460',bump=.4),0)
     N_=['CHUY','LOLA','R.I.P.','AQUÍ YACE','NO MOLESTAR','CON EXTRA QUESO','YA VOY','R.I.P.','EN PAZ','R.I.P.','AL RATO','R.I.P.'];k=0;A['tum']=[]
     for f in range(5):
-        for x in(-4.6,-3.05,-1.6,1.6,3.05,4.6):
+        for x in(-4.3,-2.8,-1.4,1.4,2.8,4.3):
             y=.6+f*2.3+r.uniform(-.25,.25);x_=x+r.uniform(-.15,.15);v=vacio((x_,y,0),None,(r.uniform(-.07,.07),r.uniform(-.09,.09),r.uniform(-.15,.15)));m=pi_[k%2]
             if k%4==2:caja((.20,.16,1.35),(0,0,.67),m,.02,v);caja((.80,.16,.20),(0,0,.95),m,.02,v)
             else:caja((.86,.2,.75),(0,0,.37),m,.02,v);cil(.43,.2,(0,0,.75),m,v,(math.pi/2,0,0),b=.02,seg=40);t=N_[k%len(N_)];texto(t,min(.17,.78/len(t)*1.35),(0,-.105,.72),nc,pa=v,ex=.002)

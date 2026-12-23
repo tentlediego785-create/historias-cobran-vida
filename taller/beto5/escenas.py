@@ -34,11 +34,11 @@ def toma(n,t,u,T_):
     # ================= PANTEON
     if n in PANT:
         ver('panteon','ojos5') if n=='quien' else ver('panteon');BG.inputs[1].default_value=.5
-        if n=='panteon':cam((.35-.2*u,-5.2+1.2*u,1.15),(0,9,2.55),30,.02)
+        if n=='panteon':cam((.30-.2*u,-2.9+1.1*u,1.25),(0,9,2.1),27,.02)
         else:
             for i,v in enumerate(A['ojos5']):
-                q=sv(.15+(i*7%30)*.045,.30+(i*7%30)*.045,t);b_=(t*1.0+i*.41)%2.3;v.scale=(q+.001,)*2+((q+.001)*(.1 if b_<.1 else 1),);v.location.z=(1.26 if i%4!=2 else 1.5)-.25*(1-q)
-            cam((-.25+.3*u,-3.6+.9*u,1.7),(0,7,1.35),31,-.03)
+                q=sv(.15+(i*7%30)*.045,.30+(i*7%30)*.045,t);b_=(t*1.0+i*.41)%2.3;v.scale=((q+.001)*1.7,)*2+((q+.001)*(.15 if b_<.1 else 1.7),);v.location.z=(1.26 if i%4!=2 else 1.5)-.25*(1-q)
+            cam((-.25+.3*u,-1.9+.8*u,1.65),(0,7,1.45),27,-.03)
     # ================= CALLE
     elif n in('dosmil','comi'):
         ver('calle','jefe','caja') if n=='dosmil' else ver('calle','jefe','tajada');y=-5.6
@@ -78,7 +78,7 @@ def toma(n,t,u,T_):
         if n in('boss','easy','medianoche','bro','voy','ustedes'):L_+=['gorro']
         if n=='boss':kw=dict(cab=(-.06,.08*sin(t*2),.1),R=(-.12,-.40,1.22),L=(.12,-.42,1.14),cara=car('beto',T_,.7,'chueca',br=.4,bh=.4));cz=1.6;mz=1.86;d=3.4
         if n=='easy':kw=dict(cab=(-.04,.14,.0),R=(-.42,-.45,1.35),mR='punta',L=(.4,-.35,1.02),cara=car('beto',T_,.65,'chueca',br=.4,bh=.5));mz=1.80;d=3.2
-        if n=='medianoche':L_+=['ticket'];h=A['ticket'];h.parent=B.r;h.location=(.0,-.62,1.20+w);h.rotation_euler=(.35,0,pi);h.scale=(.72,)*3;kw=dict(cab=(.10,b,0),R=(-.22,-.55,1.12+w),L=(.22,-.55,1.12+w),mR='puno',mL='puno',cara=car('beto',T_,1.35,'x',br=-1.,bh=.8,gy=.2));mz=1.78
+        if n=='medianoche':L_+=['ticket'];h=A['ticket'];h.parent=B.r;h.location=(.0,-.64,1.02+w);h.rotation_euler=(.35,0,pi);h.scale=(.60,)*3;kw=dict(cab=(.10,b,0),R=(-.18,-.56,.96+w),L=(.18,-.56,.96+w),mR='puno',mL='puno',cara=car('beto',T_,1.35,'x',br=-1.,bh=.8,gy=.2));mz=1.78
         if n=='bro':kw=dict(cab=(.05+b,.08,0),inc=.07,R=(-.20,-.52,1.42),L=(.4,-.35,1.02),cara=car('beto',T_,1.3,'x',br=-1.,bh=.8,gx=.6*sin(t*4)));mz=1.80;d=2.95
         if n=='voy':kw=dict(cab=(.04,.16*sin(t*6),.0),R=(-.50,-.40,1.25+.18*sv(.0,.2,t)*(t<.38)),L=(.50,-.40,1.25+.18*sv(.38,.6,t)),cara=car('beto',T_,1.15,'x',br=-.8,bh=.5,gx=-.7 if t<.38 else .7));mz=1.80;d=3.1
         if n=='ustedes':kw=dict(cab=(.03*sin(t*7),.07*sin(t*3),0),R=(-.34,-.62,1.42+.04*sin(t*8)),mR='punta',L=(.5,-.3,1.0),cara=car('beto',T_,1.05,'chueca',br=-.2,bh=.5));d=3.9;l=42;mz=1.78
@@ -110,11 +110,11 @@ def toma(n,t,u,T_):
         y=-1.5;c=.11*abs(sin(t*13));ver('sala','mama','michi','baul');A['baul'].location=(.50,y+.05,0);mama(t,-.45,y,0,pi-.1,cab=(.05,.10*sin(t*4),0),R=(-.08-c,-.54,1.30),L=(.08+c,-.54,1.30),cara=car('mama',T_,0,'feliz',bh=.8,lag=.8));michi(t,.50,y+.05,.59,pi+.1,cab=(.0,.08*sin(t*5),0),R=(-.08-c,-.54,1.30),L=(.08+c,-.54,1.30),cara=car('michi',T_,1.,'sonrie',bh=.8));luces('sala',(0,y,.1),pi,.95);cam((0,y+3.4,1.75),(0,y,1.64),36)
     elif n in('doble','corre'):
         if n=='doble':
-            y=-1.4;ver('sala','mama','lola','chancla','chancla2');s_=.05*sin(t*14);mama(t,-.50,y+.05,0,pi-.18,cab=(.06,.05*sin(t*7),0),inc=.06,L=(.50,.0,.98),mL='puno',R=(-.50,-.40,1.62+s_),mR='puno',cara=car('mama',T_,.75,'E',br=1.4));lola(t,.56,y-.05,.14,pi+.18,cab=(.06,-.05*sin(t*7),0),inc=.06,R=(-.50,-.1,1.0),mR='puno',L=(.50,-.40,1.60-s_),mL='puno',cara=car('lola',T_,.75,'E',br=1.4))
-            ch2((-.50,-.48,1.84+s_),(1.35,-.2,.1),O.r);chan((.50,-.48,1.82-s_),(1.35,.2,-.1),L.r,1.25);luces('sala',(0,y,.1),pi,.9,1.);SALA[3].data.energy=50;cam((0,y+3.7,1.6),(0,y,1.72),36)
+            y=-1.4;ver('sala','mama','lola','chancla','chancla2');s_=.05*sin(t*14);mama(t,-.50,y+.05,0,pi-.18,cab=(.06,.05*sin(t*7),0),inc=.06,R=(-.50,.0,.98),mR='puno',L=(.50,-.40,1.62+s_),mL='puno',cara=car('mama',T_,.75,'E',br=1.4));lola(t,.56,y-.05,.14,pi+.18,cab=(.06,-.05*sin(t*7),0),inc=.06,L=(.50,-.1,1.0),mL='puno',R=(-.50,-.40,1.60-s_),mR='puno',cara=car('lola',T_,.75,'E',br=1.4))
+            ch2((.50,-.48,1.84+s_),(1.35,.2,-.1),O.r);chan((-.50,-.48,1.82-s_),(1.35,-.2,.1),L.r,1.25);luces('sala',(0,y,.1),pi,.9,1.);SALA[3].data.energy=50;cam((.05,y+4.2,1.6),(.05,y,1.68),36)
         else:
-            f=t*15;y=-1.0+t*.9;pi_,z_=J.anda(f,.30);s_=sin(f);ver('sala','jefe','mama','lola','chancla','chancla2');jefe(t,0,y,0,pi,cab=(-.08,.08*s_,0),inc=.12,pie=pi_,cad=z_+.03,R=(-.55,-.25,1.72),L=(.55,-.25,1.72),cara=car('jefe',T_,1.45,'S',fija='S',br=-1.,bh=1.));yb=y-1.35;p2,z2=O.anda(f+1,.28)
-            mama(t,-.78,yb,0,pi-.1,pie=p2,cad=z2+.03,inc=.12,R=(-.45,-.40,1.70+.08*s_),mR='puno',L=(.5,-.1,1.05),mL='puno',cara=car('mama',T_,.8,'S',fija='A',br=1.4));lola(t,.84,yb,.25,pi+.1,inc=.12,L=(.45,-.40,1.70-.08*s_),mL='puno',R=(-.5,-.1,1.05),cara=car('lola',T_,.8,'S',fija='A',br=1.4));ch2((-.45,-.48,1.92+.08*s_),(1.35,-.2,.1),O.r);chan((.45,-.48,1.92-.08*s_),(1.35,.2,-.1),L.r,1.25);luces('sala',(0,y,.0),pi,.95,1.);cam((0,y+3.8,1.55),(0,y-.3,1.62),34,.04*s_)
+            f=t*15;y=-1.0+t*.9;pi_,z_=J.anda(f,.30);s_=sin(f);ver('sala','jefe','mama','lola','chancla','chancla2');jefe(t,0,y,0,pi,cab=(-.08,.08*s_,0),inc=.12,pie=pi_,cad=z_+.03,R=(-.55,-.25,1.72),L=(.55,-.25,1.72),cara=car('jefe',T_,1.45,'S',fija='S',br=-1.,bh=1.));visible(J.rod,False);yb=y-1.35;p2,z2=O.anda(f+1,.28)
+            mama(t,-.78,yb,0,pi-.1,pie=p2,cad=z2+.03,inc=.12,L=(.45,-.40,1.70+.08*s_),mL='puno',R=(-.5,-.1,1.05),mR='puno',cara=car('mama',T_,.8,'S',fija='A',br=1.4));lola(t,.84,yb,.25,pi+.1,inc=.12,R=(-.45,-.40,1.70-.08*s_),mR='puno',L=(.5,-.1,1.05),cara=car('lola',T_,.8,'S',fija='A',br=1.4));ch2((.45,-.48,1.92+.08*s_),(1.35,.2,-.1),O.r);chan((-.45,-.48,1.92-.08*s_),(1.35,-.2,.1),L.r,1.25);luces('sala',(0,y,.0),pi,.95,1.);cam((0,y+4.2,1.6),(0,y-.3,1.66),35,.04*s_)
     # ================= SALA: Bruno
     elif n in('grita','noche','risa','nada','nothing','este','nosabo','estabien','hambre','pedido'):
         y=-1.6;d=2.95;l=46;mz=1.68;cz=1.75;L_=['sala','jefe'];kw={};g=False;ja=lambda ab=1.,q='x',**k:car('jefe',T_,ab,q,**k)
@@ -141,7 +141,7 @@ def toma(n,t,u,T_):
         ver(*L_);fant(t,0,y,z,**kw);luces('sala',(0,y,.35),pi,.75,1.,kc='cfe4ff' if n=='toma1' else 'ffd8cc');SALA[3].data.energy=e if n=='toma1' else 130;SALA[3].data.color=rgb('7fc4ff' if n=='toma1' else 'ff3a22')[:3];cam((-.1,y+d,1.95),(0,y,2.08),45)
     elif n in('veinte','lolachan'):
         y=-1.4;L_=['sala','lola'];d=2.7
-        if n=='veinte':a,b=temblor(t,.010);kw=dict(cab=(.05,b,0),inc=.10,R=(-.52,-.35,1.55),mR='puno',L=(.52,-.35,1.55),mL='puno',cara=car('lola',T_,.95,'x',br=1.4))
+        if n=='veinte':a,b=temblor(t,.010);kw=dict(cab=(.05,b,0),inc=.10,R=(-.52,-.35,1.55),mR='puno',L=(.52,-.35,1.55),mL='puno',cara=car('lola',T_,.72,'x',br=1.8))
         else:L_+=['chancla'];q=sv(.3,.7,t);p=V((.42,-.46,.95+.65*q));kw=dict(cab=(.03,.06*sin(t*4),0),L=tuple(p),mL='puno',R=(-.5,-.05,1.0),mR='puno',cara=car('lola',T_,.75,'chueca',br=1.2));chan((p.x,p.y-.08,p.z+.22),(1.35,.2,-.1),L.r,1.25);d=3.1
         ver(*L_);lola(t,0,y,.33,pi,**kw);k_=SALA[3].data.energy;luces('sala',(0,y,.33),pi,.75,1.);SALA[3].data.energy=k_;cam((.1,y+d,1.95),(0,y,2.02),45)
     elif n in('orgullo','mamachan'):
