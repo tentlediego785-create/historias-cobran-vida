@@ -148,3 +148,25 @@ Descripción para publicar:
 Robaron un tren lleno de dinero… y los delató un juego de Monopoly 🚂🎲 Historia real, diálogos dramatizados. ¿Habrías visto la trampa? 👇 #historiasreales #robos #tren #accion #animacion
 
 Fuentes: British Transport Police, The National Archives, Mental Floss, History, Wikipedia.
+
+
+## eiffel
+
+El hombre que vendió la Torre Eiffel (Victor Lustig, París, 1925). Guion con diálogos en `guerra/dialogo_eiffel.json`. `lugares_eiffel.js` se arma con `cat lugares_chapo.js extra_cisne.js extra_robos.js extra_golpes.js extra_estafa.js`. Portada: `portada_fugas.js`.
+
+Descripción para publicar:
+
+Vendió la Torre Eiffel como chatarra… ¡y quiso venderla otra vez! 🗼💸 Historia real, diálogos dramatizados. ¿Tú le habrías creído? 👇 #historiasreales #estafas #torreeiffel #paris #animacion
+
+Fuentes: Smithsonian Magazine, Mental Floss, All That's Interesting, The Mob Museum. La cantidad pagada varía según la fuente: por eso «una fortuna». La segunda venta no se completó: decir «quiso venderla otra vez».
+
+
+## helicoptero
+
+Las fugas en helicóptero de Pascal Payet, Francia (2001, 2003 y 2007). Guion con diálogos en `guerra/dialogo_helicoptero.json`. `lugares_helicoptero.js` se arma igual que `lugares_eiffel.js`. Portada: `portada_fugas.js`.
+
+Descripción para publicar:
+
+Escapó de la cárcel en helicóptero… ¡dos veces! 🚁⛓️ Historia real, diálogos dramatizados. ¿Dónde lo habrías encerrado tú? 👇 #historiasreales #fugas #francia #accion #animacion
+
+Fuentes: Wikipedia, ABC News, Gulf News. No está confirmado cómo ni cuándo lo atraparon tras la primera fuga, ni que se operara la cara: no decirlo.
