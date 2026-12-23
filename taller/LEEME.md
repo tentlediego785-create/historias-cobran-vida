@@ -24,3 +24,5 @@ Muñecos de cabeza redonda en escenarios con profundidad, cámara siempre en mov
 
 El 22 de diciembre de 2026 el usuario pidió videos cortos para conseguir seguidores. El texto va en `guiones/cortos.md`.
 Pasos, con NOMBRE = el título del corto: `voz_corto.py NOMBRE`, un `mapa.js` con `const MAPA={};`, `prep2.py`, escribir `lugares_NOMBRE.js`, `esc_NOMBRE.js` y `son_NOMBRE.py`, `armar_corto.sh NOMBRE`, `audio3.py son_NOMBRE.py`, `render.js` y `unir.sh`.
+
+Regla del usuario (22 de diciembre de 2026): en la descripción NO se pone «Voz creada con inteligencia artificial. Dibujos y música propios.» La etiqueta de IA de cada red se deja encendida, y los créditos de música, mapas o fotos de otras personas sí se ponen.
