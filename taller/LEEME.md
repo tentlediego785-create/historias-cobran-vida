@@ -34,3 +34,7 @@ Igual que los demás cortos, con dos cambios: `voz_drama.py voz.mp3 align.json c
 ### Cortos con voces de personajes
 
 `voz_dialogo.py dialogo.json carpeta_obra carpeta_tomas` graba cada línea con la voz de su personaje, une todo y deja en `mapa.js` quién habla en cada momento (`QUIEN`). En las escenas, `habla('nombre')` mueve la boca solo a ese personaje y `colSub` da color a sus subtítulos.
+
+### Portadas
+
+`portada.js` saca la portada de cada corto de una escena sin rótulos (las imágenes están en `portadas/`). Va en los 4 primeros cuadros del vídeo, porque TikTok coge de ahí la portada.
