@@ -1,0 +1,17 @@
+[
+["limon", "[solemn] Este es el testamento de Don Aguacate... que en paz madure.", 0.25],
+["cereza", "[fake crying] ¡Ay, mi viejito! ¡Tan verde que se me fue! [greedy] ¿Y cuánto dejó?", 0.25],
+["kiwi", "[smug] Tranquilos. Papá siempre dijo que la mansión era para mí.", 0.35],
+["limon", "[reading aloud, serious] A mi esposa Cereza, que se casó conmigo por mi dinero... le dejo... el hueso.", 0.6],
+["cereza", "[screaming, furious] ¡¿El hueso?!", 0.3],
+["limon", "[serious] A mi hijo Kiwi, que nunca ha trabajado... le dejo una rasuradora.", 0.9],
+["limon", "[solemn] Y toda mi fortuna es para Naranja... la que limpia la casa.", 0.6],
+["naranja", "[shocked] ¿Para mí? ¡Pero si yo solo le hacía el jugo!", 0.3],
+["cereza", "[furious] ¡Exijo una explicación! ¿Quién era ella para mi marido?", 0.35],
+["limon", "[tense, slow] Aquí dice que era... su media naranja.", 0.8],
+["naranja", "[nervous] ¡Ay, no! ¡Les juro que yo soy entera!", 0.6],
+["aguacate", "[grumpy, yawning] ¡Ya cállense! ¡Que no me dejan dormir!", 0.7],
+["cereza", "[screaming in terror] ¡Aaaah! ¡Está vivo!", 0.3],
+["aguacate", "[annoyed] ¡Claro que estoy vivo! ¡Estaba madurando! Tres días en el frutero... ¡y nadie me apretó!", 0.5],
+["aguacate", "[menacing, slow] Y ahora sí me van a decir... ¿quién de ustedes quiso hacerme guacamole?", 0.9]
+]
