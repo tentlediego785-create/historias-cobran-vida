@@ -9,6 +9,7 @@ def P(c,w=None,a=255,blur=0):
 EST={'beto':dict(pelo='1c1210',iris='6b3d1e',labio='9c4a3a',rubor='e0563a'),
      'jefe':dict(pelo='2a1a12',iris='3b2a1c',labio='a34a3c',rubor='e2452e'),
      'pizza':dict(pelo='3a1a08',iris='3a1a08',labio='7a1d12',rubor='e0563a'),
+     'lola':dict(pelo='8a5a9c',iris='7a3f8c',labio='d12f5f',rubor='ff5a9a'),
      'chuy':dict(pelo='dfeaf5',iris='3f7fb0',labio='5f86b0',rubor='7fb7ff')}
 def cara(q,br=0,bh=0,ab=1.,gx=0,gy=0,boca='x',lag=0,N=1024):
     """br: enojo(+)/tristeza(-)  bh: cejas arriba  ab: ojos abiertos  g: mirada"""
@@ -28,6 +29,10 @@ def cara(q,br=0,bh=0,ab=1.,gx=0,gy=0,boca='x',lag=0,N=1024):
             c.drawRect(skia.Rect.MakeXYWH(X-W,Y-H*1.1,2*W,H*.35),P('000000',a=70,blur=14));c.restore()
             p=skia.Path();p.moveTo(X-W,Y+6);p.cubicTo(X-W*.7,Y-H*1.25,X+W*.7,Y-H*1.25,X+W,Y+6);c.drawPath(p,P('140c0a',17))
             p=skia.Path();p.moveTo(X-W*.6,Y+H*.62+10);p.quadTo(X,Y+H*.8+14,X+W*.6,Y+H*.62+10);c.drawPath(p,P('5a2c1c',5,a=120))
+        if q=='lola': # pestanas y lunar
+            for k in(0,1,2):
+                x0=X+sx*(W-6-k*30);y0=Y+2-H*(.0,.42,.66)[k]*.95;c.drawLine(x0,y0,x0+sx*(34-k*8),y0-30-k*5,P('140c0a',13))
+            if sx>0:c.drawCircle(512+150,700,11,P('4a1f33'))
         if lag:
             p=skia.Path();x0=X+sx*20;p.moveTo(x0,Y+70);p.cubicTo(x0-14,Y+150,x0+16,Y+200,x0,Y+270+lag*60);c.drawPath(p,P('9fe3ff',26,a=210));c.drawCircle(x0,Y+280+lag*60,20,P('c9f1ff',a=235))
         # cejas gruesas
