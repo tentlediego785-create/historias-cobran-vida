@@ -19,8 +19,8 @@ for q in sys.argv[2].split(','):
     if q=='2':vor(m,'b85f00',2.6)
     bo=mat(e['borde'],.3,.2,coat=.6);y=0
     for k,(t,W_,zc) in enumerate(((li[0],3.75 if len(li[0])>8 else 3.1,.62),(li[1],5.1 if len(li[1])>5 else 4.5,-.45))):
-        ob=texto(t,1,(0,0,0),m,ex=.11);d=ob.data;d.bevel_depth=.028;d.bevel_resolution=4;d.space_character=.98;bpy.context.view_layer.update();s=min(W_/ob.dimensions.x,(.98 if k else .62)/ob.dimensions.y*1.05)
-        ob.scale=(s,s*(1.06),s);ob.location=(0,-.16*k,zc);b2=texto(t,1,(0,.12,zc),bo,ex=.12);b2.data.offset=.05;b2.data.bevel_depth=.02;b2.data.space_character=.98;b2.scale=ob.scale;b2.location=(0,.12-.16*k,zc-.02)
+        ob=texto(t,1,(0,0,0),m,ex=.11);d=ob.data;d.bevel_depth=.028;d.bevel_resolution=4;d.space_character=(1.1 if q=='5' else .98);bpy.context.view_layer.update();s=min(W_/ob.dimensions.x,(.98 if k else .62)/ob.dimensions.y*1.05)
+        ob.scale=(s,s*(1.06),s);ob.location=(0,-.16*k,zc);b2=texto(t,1,(0,.12,zc),bo,ex=.12);b2.data.offset=.05;b2.data.bevel_depth=.02;b2.data.space_character=(1.1 if q=='5' else .98);b2.scale=ob.scale;b2.location=(0,.12-.16*k,zc-.02)
         if q in'125': # chorritos
             bpy.context.view_layer.update();ev=ob.evaluated_get(bpy.context.evaluated_depsgraph_get());me=ev.to_mesh();P=[ob.matrix_world@v.co for v in me.vertices];z0=min(p.z for p in P if p.z>zc-.6);xs=sorted({round(p.x,2) for p in P if p.z<z0+.05});ev.to_mesh_clear();ult=-9
             for x in xs:
