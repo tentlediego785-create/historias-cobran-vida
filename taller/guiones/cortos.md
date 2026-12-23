@@ -57,3 +57,28 @@ Descripción para publicar:
 Entró a la ducha… y no volvió a salir 🚿🕳️ La fuga real del Chapo Guzmán, en menos de 40 segundos. ¿Crees que pueda escapar otra vez? 👇 #historiasreales #elchapo #mexico #suspenso #animacion
 
 Fuentes: elfinanciero.com.mx/nacional/fuga-de-el-chapo-por-tunel-de-kilometros · lapatilla.com/2015/07/12/se-fuga-por-segunda-vez-el-narcotraficante-joaquin-el-chapo-guzman · history.com/this-day-in-history/january-8/el-chapo-drug-lord-captured-by-authorities-in-mexico · dea.gov (17 de julio de 2019)
+
+
+## cisne
+
+Operación Cisne Negro. Misma voz y ajustes que `chapo`. `lugares_cisne.js` se arma con `cat lugares_chapo.js extra_cisne.js`.
+
+¿Sabías que al Chapo Guzmán lo atraparon… por un auto robado?
+
+Ocho de enero de dos mil dieciséis. Los Mochis, Sinaloa. En plena madrugada, la Marina rodea una casa. Es la Operación Cisne Negro.
+
+Entran… y él no está. ¿Dónde crees que se escondió? Detrás de un espejo. Había una puerta secreta… y un túnel, directo al drenaje.
+
+¿Y por dónde salió? Por una alcantarilla, lleno de lodo. Roba un auto… y luego otro.
+
+¿Crees que escapó? Casi. Dos policías detienen el auto robado… ¡y era él! Les ofrece dinero. ¿Lo aceptaron? No. Se lo entregan a la Marina.
+
+¿Y tú, qué habrías hecho? Te leo en los comentarios.
+
+Sígueme para más historias.
+
+Descripción para publicar:
+
+Se escapó de la Marina… pero no de un reporte de auto robado 🚗🚨 Así cayó el Chapo en la Operación Cisne Negro. ¿Tú qué habrías hecho? 👇 #historiasreales #elchapo #cisnenegro #mexico #animacion
+
+Fuentes: Expansión Política, Vice, Zeta Tijuana, El Imparcial, Milenio.

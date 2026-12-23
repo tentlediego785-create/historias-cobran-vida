@@ -1,0 +1,41 @@
+// ===== Operación Cisne Negro: lugares y cosas (dibujo propio; se une después de lugares_chapo.js)
+const lodo=o=>chapo({ropa:'#7a5a3c',manga:'#7a5a3c',pant:'#5e4630',piel:'#b98a62',det(){for(let i=0;i<9;i++)C(-74+rnd(i)*148,-250+rnd(i+4)*130,12+14*rnd(i+2),9+10*rnd(i+3),'#4a3424',0)},...o});
+// auto de lado mirando a la derecha; ruedas en y=0
+function autoR(col,gente,o={}){const g=t*(o.v==null?22:o.v);C(0,6,400,26,'rgba(5,5,18,.45)',0);
+ P('M-390 -78V-190Q-388 -232 -330 -242L-236 -254L-140 -432Q-126 -450 -100 -450H104Q130 -450 148 -430L246 -254L346 -232Q392 -222 394 -176V-78Z',col,14);
+ X.save();const w=new Path2D('M-196 -256L-114 -414H110L200 -256Z');X.fillStyle='#1b2440';X.fill(w);X.clip(w);if(gente)gente();X.fillStyle='rgba(190,215,255,.12)';X.fillRect(-220,-430,130,190);X.restore();P(w,null,11);L([-52,-414,-52,-256],INK,16);
+ P('M-384 -170H388',null,6,'rgba(0,0,0,.25)');L([0,-250,0,-84],INK,7);L([-60,-210,-24,-210],INK,11);L([70,-210,106,-210],INK,11);
+ C(372,-186,20,24,'#fff6cf',9);R(-396,-208,28,44,6,'#ff3b30',8);for(const x of[-226,226]){C(x,-78,92,92,INK,0);C(x,-70,72,72,'#17131c',12);C(x,-70,40,40,'#b7c0c8',8);for(let i=0;i<3;i++)L([x-36*Math.cos(g+i*TAU/6),-70-36*Math.sin(g+i*TAU/6),x+36*Math.cos(g+i*TAU/6),-70+36*Math.sin(g+i*TAU/6)],INK,6)}}
+function patrulla(gente,o={}){autoR('#26345c',gente,o);P('M-384 -152H388V-100H-384Z','#eef2f6',8);T('POLICÍA',-8,-126,42,'#26345c','#fff',0);R(-84,-482,168,34,8,'#22252e',9);const a=Math.sin(t*16)>0;R(-76,-478,72,26,6,a?'#ff3b30':'#6b1512',5);R(4,-478,72,26,6,a?'#173a8a':'#3f7dff',5);glow(a?-40:40,-468,420,a?'#ff2b2b':'#2b5cff',.75)}
+const luces=(y=900,a=.45)=>{if(Math.sin(t*16)>0)glow(0,y,900,'#ff2b2b',a);else glow(1080,y,900,'#2b5cff',a)};
+// carretera de noche que corre
+function carretera(v){fondo('#0e1434','#262a5c','#5a3f66');capa(.1,()=>{estrellas(60,800);C(800,330,66,66,'#fff4d6',0);glow(800,330,260,'#fff2c8',.5)});const s=t*v;
+ capa(.4,()=>{for(let i=0;i<10;i++){const x=((i*230-s*.12)%2300+2300)%2300-500,h=170+190*rnd(i);R(x,1140-h,190,h+60,4,'#1a2046',8);for(let r=0;r<Math.floor(h/80);r++)for(let c=0;c<2;c++)if(rnd(i*7+r*3+c)>.5)R(x+34+c*74,1160-h+r*78,38,40,2,'#ffd98a',0)}});
+ capa(.7,()=>{for(let i=0;i<5;i++){const x=((i*480-s*.5)%2400+2400)%2400-600;L([x,1230,x,640],INK,30);L([x,1230,x,640],'#465067',14);L([x,650,x+130,620],INK,26);L([x,650,x+130,620],'#465067',12);C(x+140,632,34,18,'#ffe9a8',8);glow(x+140,680,300,'#ffcf73',.6)}});
+ capa(1,()=>{X.fillStyle=lin(1200,1920,'#30344e','#15172a');X.fillRect(-600,1215,2400,1300);R(-600,1206,2400,30,0,'#8a8fa6',9);for(let i=0;i<9;i++){const x=((i*300-s)%2700+2700)%2700-700;R(x,1745,160,20,4,'#e9d27a',0)}})}
+// barrio de noche con la casa
+function barrio(){fondo('#0d1230','#262a58','#4c3a62');capa(.1,()=>{estrellas(60,800);C(210,300,58,58,'#fff4d6',0);glow(210,300,230,'#fff2c8',.5)});
+ capa(.4,()=>{for(let i=0;i<7;i++)R(i*230-400,790+70*rnd(i),210,480,4,'#1a2048',8);for(const x of[-60,1080]){L([x,1220,x+20,560],INK,44);L([x,1220,x+20,560],'#4a3a34',26);for(let i=0;i<7;i++)P(`M${x+20} 560Q${x+20+Math.cos(i*.9)*130} ${470+Math.sin(i*.9)*60} ${x+20+Math.cos(i*.9)*230} ${600+Math.sin(i*.9)*70}`,null,26,'#1f4538')}});
+ capa(.75,()=>{R(150,640,780,590,6,lin(640,1230,'#cfc6b6','#8f8798'),14);R(120,600,840,60,6,'#8a4a3c',13);R(230,740,200,150,6,'#20264a',12);R(650,740,200,150,6,'#20264a',12);L([330,740,330,890],INK,9);L([750,740,750,890],INK,9);R(460,930,170,300,6,'#4b2e22',13);C(600,1085,11,11,'#e9bd52',6);R(700,960,200,270,4,'#5c6480',12);for(let i=1;i<5;i++)L([704,960+i*54,896,960+i*54],INK,6);R(210,980,190,130,6,'#20264a',12)});
+ capa(.9,()=>{X.fillStyle=lin(1225,1900,'#3a3d58','#171930');X.fillRect(-600,1228,2400,1300);L([-600,1228,1800,1228],INK,10)})}
+// cisne negro sobre el agua
+function cisne(){fondo('#080c22','#1b2150','#4a2f5c');capa(.1,()=>{estrellas(70,900);glow(540,720,620,'#ffe9b8',.6);C(540,720,260,260,'#fff1cf',0)});
+ capa(.6,()=>{X.fillStyle=lin(1120,1900,'#1d2656','#080b1e');X.fillRect(-600,1120,2400,1300);for(let i=0;i<26;i++){const w=60+150*rnd(i),y=1140+i*26;L([540-w+90*Math.sin(t*1.5+i),y,540+w+90*Math.sin(t*1.5+i),y],`rgba(255,236,190,${.4*(1-i/28)})`,7)}});
+ capa(1,()=>G(500,1180+10*Math.sin(t*2),1.28,()=>{P('M-190 -40Q-250 -130 -300 -150Q-250 40 -90 60H90Q190 50 200 -40Q190 -110 90 -120Q-60 -170 -190 -40Z','#0a0a12',12,'#33385e');P('M150 -60C230 -120 120 -230 130 -320C138 -390 220 -400 236 -340',null,62,'#33385e');P('M150 -60C230 -120 120 -230 130 -320C138 -390 220 -400 236 -340',null,46,'#0a0a12');P('M232 -366Q300 -340 306 -306Q260 -300 226 -318Z','#d8372c',9,'#33385e');C(206,-366,8,8,'#fff',0);P('M-150 -50Q-40 -130 90 -70Q0 0 -150 -50Z','#191a2c',8,'#33385e')}))}
+// clóset con espejo; q = cuánto se abre
+function closet(q,ref){fondo('#2c2438','#4a3a4a','#1c1622');capa(.8,()=>{X.fillStyle=lin(-200,1500,'#5a4a58','#6d5a5c');X.fillRect(-600,-600,2400,2020);
+  for(const x of[-150,870]){R(x,330,360,1000,6,'#4a2f26',13);L([x+10,430,x+350,430],'#c9d2d8',12);for(let i=0;i<5;i++){const a=x+52+i*64;P(`M${a-30} 520L${a} 440L${a+30} 520V${800+60*rnd(i)}H${a-30}Z`,['#7a3b46','#3b5a7a','#8a7a4a','#3f6a55','#6a4a7a'][i],9)}}});
+ capa(1,()=>{R(290,380,500,1020,6,'#050409',14);if(q>0){glow(540,1150,420,'#c88a4a',.4*q);for(let i=0;i<6;i++){const w=330-i*34,y=1330-i*70;R(540-w/2,y,w,34,3,`rgb(${120-i*18},${88-i*13},${62-i*9})`,8)}}
+  X.save();X.translate(290,0);const c=Math.cos(q*1.25);X.transform(c,-.10*q,0,1,0,0);R(0,380,500,1020,6,'#b98a4a',14);R(34,416,432,948,4,lin(416,1364,'#aebfd0','#6f8299'),9);X.save();X.beginPath();X.rect(38,420,424,940);X.clip();if(ref)ref();P('M60 700L330 420H420L60 800Z','rgba(255,255,255,.22)',0);X.restore();X.restore();
+  L([540,-600,540,190],INK,9);C(540,215,34,42,'#fff6cf',9);glow(540,215,430,'#ffd98a',.6)});
+ capa(1,()=>{X.fillStyle=lin(1400,1920,'#4a3230','#1c1214');X.fillRect(-600,1402,2400,1300);L([-600,1402,1800,1402],INK,10)})}
+// tubo de drenaje de lado
+function drenaje(v){fondo('#0e1518','#24343a','#0a1012');const s=t*v;capa(.8,()=>{X.fillStyle=lin(300,1500,'#3f5258','#5d7278','#33454b');X.fillRect(-600,330,2400,1300);for(let i=0;i<6;i++){const x=((i*400-s)%2400+2400)%2400-500;P(`M${x} 330Q${x+70} 900 ${x} 1560`,null,30);P(`M${x} 330Q${x+70} 900 ${x} 1560`,null,14,'#8fa3a8')}for(let i=0;i<16;i++){const x=((rnd(i)*2300-s)%2300+2300)%2300-500,h=70+170*rnd(i+3);P(`M${x} 330q14 ${h} 0 ${h+30}`,null,17,'rgba(60,110,70,.6)')}});
+ capa(.95,()=>{P('M-600 -600H1800V330H-600Z','#1a262a',14);X.fillStyle=lin(1560,1920,'#3d6a62','#132824');X.fillRect(-600,1590,2400,1300);for(let k=0;k<5;k++){const p=new Path2D();for(let x=-600;x<1800;x+=30)p[x==-600?'moveTo':'lineTo'](x,1592+k*58+9*Math.sin(x*.02+t*8+k*2));P(p,null,8-k,k?'rgba(170,220,205,.35)':'#a8d8cb')}})}
+const splash=(x,y,n=14)=>{for(let i=0;i<n;i++){const q=(t*2.6+i/n)%1,a=-Math.PI*(.15+.7*rnd(i));C(x+Math.cos(a)*q*260,y+Math.sin(a)*q*210+q*q*220,13*(1-q)+3,13*(1-q)+3,'#bfe6da',0)}};
+// calle vista a ras con alcantarilla; q = tapa abierta
+function tapa(q){C(540,1560,250,74,'#12141c',14);C(540,1566,214,58,'#050509',0)}
+const tapaM=(q,j)=>G(540+q*330,1536-j-120*Math.sin(Math.PI*Math.min(1,q)),1,()=>{C(0,0,226,66,'#6a717e',13);C(0,-8,226,66,'#8b93a0',11);for(let i=-2;i<3;i++)L([-150+Math.abs(i)*26,i*22-8,150-Math.abs(i)*26,i*22-8],INK,7)},q*.35);
+const billetes=(s=1)=>G(0,0,s,()=>{for(let i=0;i<5;i++)G(0,-i*13,1,()=>{R(-92,-44,184,88,8,i%2?'#7fae6c':'#94c47e',9);C(0,0,26,26,'#dff0cf',6);T('$',0,3,42,'#3f6a35',INK,0)},-.22+i*.1)});
+function motel(){fondo('#120c2a','#3a1f4c','#6a2f56');capa(.1,()=>estrellas(50,800));capa(.7,()=>{R(-300,760,1700,470,4,lin(760,1230,'#a9785e','#6a4450'),14);R(-320,716,1740,58,4,'#3f2a3c',12);for(let i=0;i<5;i++){const x=-140+i*300;R(x,880,130,350,4,'#5a2430',11);C(x+108,1065,9,9,'#e9bd52',5);T(''+(i+1),x+65,940,50,'#ffe2a0',INK,.15);R(x+150,900,110,130,4,i==2?'#ffd98a':'#20264a',10)}
+  L([860,1230,860,470],INK,44);L([860,1230,860,470],'#5c6480',24);R(640,260,440,230,24,'#1c1230',14);const n=Math.sin(t*23)>-.9;R(658,278,404,194,16,null,9,n?'#ff5aa8':'#5a2444');T('MOTEL',860,380,112,n?'#ffd3ea':'#6a3a55','#ff2e8f',n?.12:0);if(n)glow(860,375,460,'#ff3f9a',.7)});capa(.9,()=>{X.fillStyle=lin(1225,1900,'#41304c','#171226');X.fillRect(-600,1228,2400,1300);L([-600,1228,1800,1228],INK,10)})}
