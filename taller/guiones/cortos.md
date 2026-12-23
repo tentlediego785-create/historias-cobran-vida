@@ -82,3 +82,14 @@ Descripción para publicar:
 Se escapó de la Marina… pero no de un reporte de auto robado 🚗🚨 Así cayó el Chapo en la Operación Cisne Negro. ¿Tú qué habrías hecho? 👇 #historiasreales #elchapo #cisnenegro #mexico #animacion
 
 Fuentes: Expansión Política, Vice, Zeta Tijuana, El Imparcial, Milenio.
+
+
+## cooper
+
+El hombre que saltó del avión (D. B. Cooper, 1971). Guion con diálogos en `guerra/dialogo_cooper.json`; cada personaje tiene su voz. `lugares_cooper.js` se arma con `cat lugares_chapo.js extra_cisne.js extra_cooper.js`.
+
+Descripción para publicar:
+
+Asaltó un avión, saltó de noche con $200.000… y nunca lo encontraron ✈️🪂 Historia real. ¿Crees que sobrevivió? 👇 #historiasreales #accion #misterio #dbcooper #animacion
+
+Diálogos dramatizados. Fuentes: FBI, History, NPR, HistoryNet.

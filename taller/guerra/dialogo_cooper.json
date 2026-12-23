@@ -1,0 +1,16 @@
+{"voces":{"nar":["NWqMOQLlMBaUbjKYdhbW",1.15,0.55],"cooper":["HIkzxzvsigFIynXHHKhU",1.05,0.45],"azafata":["ewn5JTa3lNPY8QVuZJi6",1.08,0.35],"radio":["qRUgOhnxGASxirG4fKjv",1.12,0.35],"nino":["1tDEBGOo8EqEPApM49eJ",1.05,0.4]},
+"lineas":[
+["nar","¿Saltarías de un avión, de noche y con lluvia… con doscientos mil dólares encima? Este hombre lo hizo.",0.25],
+["nar","Noviembre de mil novecientos setenta y uno. Un pasajero le pasa una nota a la azafata.",0.2],
+["cooper","[calm] Señorita… lea la nota.",0.25],
+["azafata","[scared] ¿Una… bomba?",0.25],
+["cooper","[serious] Quiero doscientos mil dólares… y cuatro paracaídas.",0.25],
+["nar","El avión aterriza. Le entregan todo, y él suelta a los pasajeros. ¿Y ahora qué hace?",0.2],
+["cooper","[angry] ¡Despeguen! ¡Ahora!",0.2],
+["nar","Aviones militares lo siguen. Pero él abre la escalera trasera… ¡y salta!",0.3],
+["radio","[urgent] ¡No lo veo! ¡No lo veo!",0.3],
+["nar","¿Lo atraparon? Nunca. Buscaron por todo el bosque… y nada.",0.2],
+["nar","¿Y el dinero? Nueve años después, junto a un río, un niño encuentra algo.",0.2],
+["nino","[excited] ¡Papá, mira! ¡Es dinero!",0.2],
+["nar","Era una parte del botín. ¿Y tú, crees que sobrevivió? Te leo en los comentarios.",0.25],
+["nar","Sígueme para más historias.",0.1]]}
