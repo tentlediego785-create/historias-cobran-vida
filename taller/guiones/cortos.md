@@ -29,3 +29,9 @@ Sígueme para más historias.
 ¡Los espaguetis crecen en los árboles! Eso dijo la tele. ¡Y mucha gente lo creyó! Inglaterra, mil novecientos cincuenta y siete. En un programa muy serio, una familia recoge espaguetis de las ramas. Luego, los secan al sol. Al día siguiente, cientos de personas llaman. ¡Algunos quieren plantar su propio árbol! ¿Y qué les responden? Mete un espagueti en una lata de tomate, y espera. ¡Todo era una broma! Era el día de los inocentes.
 
 Sígueme para más historias.
+
+## guerra5
+
+La guerra más grande de la historia empezó con una mentira. Agosto de mil novecientos treinta y nueve. Alemania y la Unión Soviética eran enemigas. Pero firman un pacto: no se van a atacar. Y en secreto, ¡se reparten Polonia! Una noche, unos nazis fingen ser polacos, y asaltan una radio alemana. ¡Era teatro! A la mañana siguiente, Alemania invade Polonia. Dos días después, Gran Bretaña y Francia le declaran la guerra. Y así empezó la Segunda Guerra Mundial.
+
+Sígueme para más historias.
