@@ -11,8 +11,41 @@ EST={'beto':dict(pelo='1c1210',iris='6b3d1e',labio='9c4a3a',rubor='e0563a'),
      'pizza':dict(pelo='3a1a08',iris='3a1a08',labio='7a1d12',rubor='e0563a'),
      'lola':dict(pelo='8a5a9c',iris='7a3f8c',labio='d12f5f',rubor='ff5a9a'),
      'chuy':dict(pelo='dfeaf5',iris='3f7fb0',labio='5f86b0',rubor='7fb7ff')}
+def gato(br=0,bh=0,ab=1.,gx=0,gy=0,boca='x',lag=0,N=1024):
+    "don Michi: ojos verdes de gato, hocico blanco y rayas"
+    s=skia.Surface(N,N);c=s.getCanvas();c.clear(0)
+    for k,(x,l) in enumerate(((512,190),(430,140),(594,140))):
+        p=skia.Path();p.moveTo(x-24,0);p.lineTo(x+24,0);p.lineTo(x+(512-x)*.12,l);p.close();c.drawPath(p,P('a8480f'))
+    for sx in(-1,1):
+        for k in(0,1,2):
+            y=560+k*85;p=skia.Path();p.moveTo(512+sx*512,y-20);p.lineTo(512+sx*512,y+20);p.lineTo(512+sx*(395+k*12),y+6);p.close();c.drawPath(p,P('a8480f'))
+    for sx in(-1,1):c.drawOval(skia.Rect.MakeXYWH(512+sx*105-150,600,300,260),P('fff4e2'))
+    c.drawOval(skia.Rect.MakeXYWH(382,760,260,170),P('fff4e2'))
+    for sx in(-1,1):
+        X=512+sx*205;Y=430;W=112;H=104*max(ab,.02)
+        if ab<.12:
+            p=skia.Path();p.moveTo(X-W,Y+4);p.quadTo(X,Y+50,X+W,Y+4);c.drawPath(p,P('2a1208',19))
+        else:
+            o=skia.Path();o.moveTo(X-sx*W*.95,Y+26);o.cubicTo(X-sx*W*.6,Y-H*1.05,X+sx*W*.5,Y-H*1.35,X+sx*W,Y-16);o.cubicTo(X+sx*W*.7,Y+H*.95,X-sx*W*.5,Y+H*1.05,X-sx*W*.95,Y+26);o.close()
+            c.save();c.clipPath(o,True);c.drawPath(o,P('d9f25a'));ix=X+gx*40;iy=Y-2+gy*28;c.drawCircle(ix,iy,88,P('8fd12e'));c.drawCircle(ix,iy,88,P('4d8a12',9))
+            w=30 if ab<1.15 else 52;c.drawOval(skia.Rect.MakeXYWH(ix-w,iy-74,2*w,148),P('0c0706'));c.drawCircle(ix-24,iy-30,17,P('ffffff'));c.drawCircle(ix+20,iy+26,8,P('ffffff',a=190))
+            c.drawRect(skia.Rect.MakeXYWH(X-W,Y-H*1.25,2*W,H*.4),P('000000',a=70,blur=14));c.restore();c.drawPath(o,P('2a1208',15))
+        by=Y-150-bh*44-(ab-1)*20;ii=X-sx*85;oo=X+sx*95;p=skia.Path();p.moveTo(ii,by+br*44);p.quadTo(X+sx*15,by-34,oo,by-br*22+10);c.drawPath(p,P('7a300a',26))
+    Mx,My=512,735
+    def w_(k=1.):
+        p=skia.Path();p.moveTo(Mx,My-45);p.lineTo(Mx,My);c.drawPath(p,P('5a2413',12))
+        for sx in(-1,1):p=skia.Path();p.moveTo(Mx,My);p.cubicTo(Mx+sx*22,My+48*k,Mx+sx*88,My+48*k,Mx+sx*112,My-22*k);c.drawPath(p,P('5a2413',14))
+    def ab_(w,h):
+        p=skia.Path();p.moveTo(Mx-w,My+8);p.quadTo(Mx,My+34,Mx+w,My+8);p.cubicTo(Mx+w*.8,My+h*1.35,Mx-w*.8,My+h*1.35,Mx-w,My+8);p.close();c.save();c.clipPath(p,True);c.drawPath(p,P('4a0f14'));c.drawOval(skia.Rect.MakeXYWH(Mx-w*.6,My+h*.55,w*1.2,h*.8),P('ee7f86'))
+        for sx in(-1,1):q=skia.Path();q.moveTo(Mx+sx*w*.72,My+4);q.lineTo(Mx+sx*w*.38,My+10);q.lineTo(Mx+sx*w*.52,My+20+h*.45);q.close();c.drawPath(q,P('ffffff'))
+        c.restore();c.drawPath(p,P('5a2413',11));w_()
+    {'x':lambda:w_(.7),'m':lambda:w_(.5),'sonrie':lambda:w_(1.6),'triste':lambda:w_(-.7),'chueca':lambda:w_(.25),'A':lambda:ab_(82,110),'E':lambda:ab_(88,62),'O':lambda:ab_(52,88),'c':lambda:ab_(66,38),'S':lambda:ab_(100,150),'feliz':lambda:ab_(100,100)}[boca]()
+    for sx in(-1,1):
+        for k in(0,1,2):c.drawCircle(512+sx*(95+k*38),672+((k+1)%2)*22,7,P('c98a5a'))
+    return s.makeImageSnapshot()
 def cara(q,br=0,bh=0,ab=1.,gx=0,gy=0,boca='x',lag=0,N=1024):
     """br: enojo(+)/tristeza(-)  bh: cejas arriba  ab: ojos abiertos  g: mirada"""
+    if q=='michi':return gato(br,bh,ab,gx,gy,boca,lag,N)
     e=EST[q];s=skia.Surface(N,N);c=s.getCanvas();c.clear(0)
     for sx in(-1,1):
         X=512+sx*205;Y=430
