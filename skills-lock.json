@@ -6,6 +6,20 @@
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github"
+    },
+    "hyperframes": {
+      "commit": "420e6d5096a1b97f5a5118c4501034f54455672b",
+      "computedHash": "3c409dfae5864638aba0aadf4ab6fc4ce1556d398f7aaf9795129a19e96cd7e4",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "video-editing": {
+      "commit": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
+      "computedHash": "b1a66c7e9337e7030cfef7c5a8b2a519123e63c8fef710105118eab89641e505",
+      "skillPath": "skills/video-editing/SKILL.md",
+      "source": "affaan-m/ecc",
+      "sourceType": "github"
     }
   },
   "version": 2
