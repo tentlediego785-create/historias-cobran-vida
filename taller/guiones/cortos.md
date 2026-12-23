@@ -104,3 +104,25 @@ Descripción para publicar:
 Escaparon de Alcatraz con cucharas, cabezas falsas y una balsa de impermeables… y nunca los encontraron 🌊 Historia real, diálogos dramatizados. ¿Crees que llegaron a la orilla? 👇 #historiasreales #alcatraz #misterio #accion #animacion
 
 Fuentes: FBI, NPR, History, History Hit.
+
+
+## fortaleza
+
+El robo al Banco Central de Fortaleza, Brasil (2005). Guion con diálogos en `guerra/dialogo_fortaleza.json`. `lugares_fortaleza.js` se arma con `cat lugares_chapo.js extra_cisne.js extra_robos.js`.
+
+Descripción para publicar:
+
+Abrieron un negocio de pasto artificial… pero cavaban un túnel hasta el banco 💰🕳️ Historia real, diálogos dramatizados. ¿Dónde crees que está el dinero? 👇 #historiasreales #robos #brasil #accion #animacion
+
+Fuentes: Wikipedia, InfoMoney, Diário do Nordeste, Infobae. No está confirmado que la alarma no sonara: no decirlo.
+
+
+## amberes
+
+El robo de diamantes de Amberes, Bélgica (2003). Guion con diálogos en `guerra/dialogo_amberes.json`. `lugares_amberes.js` se arma con `cat lugares_chapo.js extra_cisne.js extra_robos.js`.
+
+Descripción para publicar:
+
+Robó unos 100 millones de dólares en diamantes… y lo delató un sándwich 💎🥪 Historia real, diálogos dramatizados. ¿Dónde crees que están los diamantes? 👇 #historiasreales #robos #diamantes #accion #animacion
+
+Fuentes: Wikipedia, National Geographic, History, All That's Interesting. Cajas abiertas: 109 de 189 o 123 de 160 según la fuente; por eso se dice «más de cien».

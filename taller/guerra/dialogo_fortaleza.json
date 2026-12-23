@@ -1,0 +1,17 @@
+{"voces":{"nar":["NWqMOQLlMBaUbjKYdhbW",1.15,0.55],"jefe":["k8cFOyAg7B9qwBlDDNTC",1.1,0.4],"topo":["tomkxGQGz4b1kE0EM722",1.1,0.35],"vecina":["2rigMbVWLdqtBSCahJFX",1.1,0.4],"banco":["htFfPSZGJwjBv1CL0aMD",1.12,0.35]},
+"lineas":[
+["nar","¿Cavarías un túnel de ochenta metros… para robar un banco? Esta banda lo hizo.",0.25],
+["nar","Fortaleza, Brasil, dos mil cinco. Abren un negocio de pasto artificial. Pero no venden pasto.",0.2],
+["vecina","[curious] ¡Vecino! ¿Y tanta tierra?",0.2],
+["jefe","[friendly] Es para el jardín, señora.",0.25],
+["nar","¿Qué escondían? Un túnel. Tres meses cavando bajo la calle.",0.2],
+["topo","[nervous] Jefe… ¡aquí hay concreto!",0.2],
+["jefe","[excited] Es el banco. ¡Rómpelo!",0.25],
+["nar","Es fin de semana. No hay nadie. Rompen el piso… y entran a la bóveda.",0.2],
+["topo","[shouting] ¡Somos ricos!",0.2],
+["nar","¿Cuánto se llevaron? ¡Más de ciento sesenta millones de reales!",0.2],
+["nar","El lunes, abren la bóveda…",0.15],
+["banco","[shouting] ¡El dinero! ¡No está!",0.25],
+["nar","¿Los atraparon? A muchos. ¿Y el dinero? La mayor parte… nunca apareció.",0.25],
+["nar","¿Y tú, dónde crees que está? Te leo en los comentarios.",0.25],
+["nar","Sígueme para más historias.",0.1]]}
