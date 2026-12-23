@@ -1,0 +1,17 @@
+[
+["platano", "[calling out, worried] ¡Fresa! ¿Dónde estás, mi amor? ¡Se nos enfría la boda!", 0.3],
+["mango", "[panicked] ¡Se la llevaron! ¡Y solo dejaron esta corona de hojas!", 0.35],
+["platano", "[suspicious, then furious] Hojas verdes... puntiagudas... ¡Doña Piña!", 0.3],
+["pina", "[offended] ¿Yo? ¡Por favor! ¿Y esta que traigo puesta qué es? ¿Una peluca?", 0.35],
+["manzana", "[mysterious] Esa corona es falsa. Está pegada... con pegamento.", 0.6],
+["fresa", "[screaming, crying] ¡Auxilio! ¡Estoy en una licuadora! ¡Y ya le echaron la leche!", 0.25],
+["platano", "[screaming] ¡Nooo! ¡Van a hacer un batido con mi familia!", 0.3],
+["fresa", "[crying] ¡Corre, Plátano! ¡Que tú también estás en la receta!", 0.35],
+["platano", "[dreamy] ¿Fresa con plátano? Mmm... ¡mi favorito!", 0.2],
+["coco", "[scolding] ¡Hijo, por favor!", 0.45],
+["manzana", "[cold, menacing] Mango... ¿por qué tienes pegamento en el bigote?", 0.5],
+["mango", "[nervous] Es que... el bigote... ¡también es falso!", 0.5],
+["pina", "[screaming, shocked] ¡¿Quéééé?! ¡Si yo me enamoré de ese bigote!", 0.5],
+["fresa", "[whispering, terrified] Alguien viene... ¡No puede ser! ¿Usted? ¡Pero si usted estaba muerto!", 0.7],
+["aguacate", "[low, sinister] No, mijita... estaba madurando.", 1.6]
+]
