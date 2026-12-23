@@ -3,7 +3,7 @@ import sys,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageChops,ImageEnhance
 o,sal=sys.argv[1:3];W,H=1080,1920;AN=__file__.rsplit('/',1)[0] if '/' in __file__ else '.'
 F=lambda n:ImageFont.truetype(AN+'/negra.ttf',n)
-D={'5':('VEINTE AÑOS ESPERANDO… ALGUIEN SE LA COMIÓ.',(54,10,12),(255,150,90)),'1':('UN PEDIDO. UNA CASA. AHÍ NO VIVE NADIE.',(18,14,58),(150,220,255)),'2':('VEINTE AÑOS ENCERRADA… Y TIENE CHANCLA.',(52,18,10),(255,190,80)),'3':('NO ERA EL DIABLO. ERA EL DUEÑO.',(12,20,52),(255,170,80)),'4':('49 LLAMADAS PERDIDAS. UNA CHANCLA.',(6,44,48),(255,150,195))}
+D={'6':('DIJO “EMBARAZADO”… Y LE CREYERON.',(30,12,56),(190,255,120)),'5':('VEINTE AÑOS ESPERANDO… ALGUIEN SE LA COMIÓ.',(54,10,12),(255,150,90)),'1':('UN PEDIDO. UNA CASA. AHÍ NO VIVE NADIE.',(18,14,58),(150,220,255)),'2':('VEINTE AÑOS ENCERRADA… Y TIENE CHANCLA.',(52,18,10),(255,190,80)),'3':('NO ERA EL DIABLO. ERA EL DUEÑO.',(12,20,52),(255,170,80)),'4':('49 LLAMADAS PERDIDAS. UNA CHANCLA.',(6,44,48),(255,150,195))}
 X0,Y0,X1,Y1,R=62,336,1018,1390,46
 def rr(w=None,f=255):
     m=Image.new('L',(W*2,H*2));ImageDraw.Draw(m).rounded_rectangle((X0*2,Y0*2,X1*2,Y1*2),R*2,fill=f if w is None else None,outline=None if w is None else 255,width=0 if w is None else w*2);return m.resize((W,H),Image.LANCZOS)
@@ -18,7 +18,7 @@ for q in sys.argv[3].split(','):
     m=rr(6);gl=Image.new('RGB',(W,H),ac);im=ImageChops.screen(im,Image.composite(gl,Image.new('RGB',(W,H)),m.filter(ImageFilter.GaussianBlur(14)).point(lambda v:min(255,int(v*1.3)))));im.paste((246,238,222),(0,0),m)
     # personajes por encima del marco; abajo se funden con el fondo
     g=np.clip((1560-yy)/170,0,1);a=Image.fromarray((np.asarray(al).astype(float)*g).astype('uint8'));so=ImageChops.offset(a,10,16).filter(ImageFilter.GaussianBlur(18)).point(lambda v:int(v*.55));fuera=ImageChops.invert(rr());im.paste((0,0,0),(0,0),ImageChops.multiply(so,fuera));im.paste(ft,(0,0),a)
-    tp=ti.split()[3];tc=ImageEnhance.Color(ImageEnhance.Brightness(ti.convert('RGB')).enhance({'1':1.25,'2':1.4,'3':1.65,'4':1.4,'5':1.35}[q])).enhance(1.2);ti=tc.copy();ti.putalpha(tp)
+    tp=ti.split()[3];tc=ImageEnhance.Color(ImageEnhance.Brightness(ti.convert('RGB')).enhance({'1':1.25,'2':1.4,'3':1.65,'4':1.4,'5':1.35,'6':1.3}[q])).enhance(1.2);ti=tc.copy();ti.putalpha(tp)
     # base oscura del titulo y titulo
     k=np.clip((yy-1150)/330,0,1)**1.3*.86;z=np.asarray(im).astype(float)*(1-k[...,None])+np.array(base)*.45*k[...,None];im=Image.fromarray(z.astype('uint8'));ty=1165
     ta=Image.new('L',(W,H));ta.paste(ti.split()[3],(0,ty));im=ImageChops.screen(im,Image.composite(gl,Image.new('RGB',(W,H)),ta.filter(ImageFilter.GaussianBlur(26)).point(lambda v:int(v*.55))));im.paste((0,0,0),(0,0),ImageChops.offset(ta,0,14).filter(ImageFilter.GaussianBlur(9)).point(lambda v:int(v*.8)));im.paste((255,246,226),(0,0),ta.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(.8)));im.paste(ti.convert('RGB'),(0,ty),ti.split()[3])
