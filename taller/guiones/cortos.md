@@ -126,3 +126,25 @@ Descripción para publicar:
 Robó unos 100 millones de dólares en diamantes… y lo delató un sándwich 💎🥪 Historia real, diálogos dramatizados. ¿Dónde crees que están los diamantes? 👇 #historiasreales #robos #diamantes #accion #animacion
 
 Fuentes: Wikipedia, National Geographic, History, All That's Interesting. Cajas abiertas: 109 de 189 o 123 de 160 según la fuente; por eso se dice «más de cien».
+
+
+## bancorio
+
+El robo del Banco Río, Acassuso, Argentina (13 de enero de 2006). Guion con diálogos en `guerra/dialogo_bancorio.json`. `lugares_bancorio.js` se arma con `cat lugares_chapo.js extra_cisne.js extra_robos.js extra_golpes.js`. Portada: `portada_golpes.js`.
+
+Descripción para publicar:
+
+Robaron un banco con pistolas de juguete, rodeados por la policía… y escaparon en bote 🔫🍕🚤 Historia real, diálogos dramatizados. ¿Los habrías descubierto? 👇 #historiasreales #robodelsiglo #argentina #accion #animacion
+
+Fuentes: La Nación, La Capital, El Financiero, Tiempo Argentino. Las cajas vaciadas varían (145 a 147): por eso «más de ciento cuarenta».
+
+
+## tren
+
+El gran robo del tren, Inglaterra (8 de agosto de 1963). Guion con diálogos en `guerra/dialogo_tren.json`. `lugares_tren.js` se arma igual que `lugares_bancorio.js`.
+
+Descripción para publicar:
+
+Robaron un tren lleno de dinero… y los delató un juego de Monopoly 🚂🎲 Historia real, diálogos dramatizados. ¿Habrías visto la trampa? 👇 #historiasreales #robos #tren #accion #animacion
+
+Fuentes: British Transport Police, The National Archives, Mental Floss, History, Wikipedia.
