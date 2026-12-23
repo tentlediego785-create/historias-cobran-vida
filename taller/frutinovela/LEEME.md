@@ -18,3 +18,11 @@ El usuario pidió este aspecto para las próximas frutinovelas: cabeza de fruta,
 - Vídeo: MiniMax-H3 2k, 13 créditos por segundo, hasta 15 s por toma; acepta imágenes y audios de referencia. Un minuto: 780.
 - Las voces, la música y la mezcla de este taller se siguen usando.
 - El API de imagen y vídeo de ElevenLabs pide plan Pro.
+
+### Capítulo hecho con dibujos de IA animados aquí (sin pagar vídeo)
+
+`estilo_ia/reparto.png` trae a los 6 personajes de frente con la boca cerrada; se recorta en `fresa, platano, pina, mango, coco, manzana.png` (más `novia.png` = `fresa.png` de esa carpeta y `boda.png`).
+
+1. `nitidez.py`: Real-ESRGAN en CPU, dobla el tamaño (unos 2-3 min por dibujo; modelos del paquete de PyPI `realesrgan-ncnn-py`, con `ncnn`).
+2. `marioneta.py`: mueve boca, párpados, cejas, cabeza y lágrimas deformando el dibujo. Los puntos de cada cara están en `R`.
+3. `cap1b.py` (planos), `cap1b_son.py` (sonido) y `cap1b_letras.py` (letreros). `montar_ia.py cap1b carpeta_dibujos salida.mp4 [segundos]`.
