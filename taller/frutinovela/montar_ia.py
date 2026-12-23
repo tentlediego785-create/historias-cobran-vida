@@ -57,7 +57,7 @@ def cuadro(n):
         G.update(ab=min(1,ab*(1.1 if go>1.3 else .95)),an=an,gir=ampl*(.016*v*math.sin(t*1.05+s)+.014*go*math.sin(t*3.3+s*2)*(1 if h else .3)),dx=ampl*(5*v*math.sin(t*.8+s*2)),dy=ampl*(-ab*5*go+3*math.sin(t*1.9+s)+(2.5*math.sin(t*5.1+s) if h else 0)),res=2.2*math.sin(t*1.7+s))
         G['cej']=G.get('cej',0)+(.55*max(0,math.sin(t*2.3+s*4)) if h else .15*math.sin(t*.9+s))
         G['mir']=G.get('mir',0)+(.9*math.sin(tm*7) if g.get('mira') else .22*math.sin(t*.7+s*3)*(1 if math.sin(t*.37+s)>0 else .3))
-        pb=parpado(SEM[nm],t);G['par']=pb*(0 if g.get('cej',0)>=1.6 else 1)
+        pb=parpado(SEM[nm],t);G['par']=pb*(0 if g.get('cej',0)>=1.6 or nm=='coco' else 1)  # el coco no parpadea: se le doblarian las gafas
         if 'guino' in p:
             u=(t-p['guino'])/.45
             if 0<u<1:G['par2']=max(pb,min(1,math.sin(math.pi*u)*1.5));G['cej']+=.6
