@@ -28,3 +28,5 @@ El usuario pidió este aspecto para las próximas frutinovelas: cabeza de fruta,
 3. `cap1b.py` (planos), `cap1b_son.py` (sonido) y `cap1b_letras.py` (letreros). `montar_ia.py cap1b carpeta_dibujos salida.mp4 [segundos]`.
 
 Desde el capítulo 2: `capN.py` empieza con `from base_ia import *` y solo lleva los planos; `capN_letras.py` usa `letras_ia.py`; `velo.png` es el Mango con velo.
+
+Desde el 23-12-2026, por petición del usuario: sin narrador, sin nombres ni títulos en pantalla; solo diálogo, subtítulos de una palabra (`letras_ia.py`) y música cómica propia (`comedia1`, en `sonidos.py`). `cap1c.py` es la boda en este formato.

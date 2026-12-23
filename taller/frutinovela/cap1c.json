@@ -1,0 +1,17 @@
+[
+["coco", "[solemn] Fresa, ¿aceptas a Plátano como tu esposo?", 0.2],
+["fresa", "[in love] ¡Sí, acepto! Desde que lo vi, me hice mermelada.", 0.25],
+["platano", "[in love] Y yo por ti... ¡me pelo todito!", 0.35],
+["coco", "Si alguien se opone, que hable ahora... o que se pudra para siempre.", 0.8],
+["pina", "[shouting] ¡Yo me opongo!", 0.5],
+["platano", "[shocked] ¡Mamá! ¿Qué haces aquí?", 0.2],
+["pina", "[furious] ¡Esa fresa te engaña, hijo mío! La vi anoche en el refrigerador... ¡con el Mango!", 0.7],
+["fresa", "[crying] ¡Mentira! ¡Yo solo fui por hielo!", 0.25],
+["platano", "[heartbroken] ¿Con el Mango? ¿Mi mejor amigo?", 0.3],
+["mango", "[seductive] Perdóname, hermano. Es que una fresa así... le sube el azúcar a cualquiera.", 0.4],
+["platano", "[crying] ¡Ay! ¡Se me resbala la vida!", 0.3],
+["pina", "[cold, menacing] Y eso no es lo peor. Plátano... tú no eres mi hijo.", 0.9],
+["platano", "[screaming] ¡¿Quéééé?! ¿Entonces, quién es mi madre?", 0.8],
+["manzana", "[mysterious] Yo... soy tu madre.", 0.8],
+["pina", "[terrified] ¡Tú! ¡No puede ser! ¡Si yo te vendí para hacer sidra!", 0.9]
+]

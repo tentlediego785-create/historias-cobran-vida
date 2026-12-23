@@ -3,6 +3,7 @@ import json,urllib.request,sys,os
 from concurrent.futures import ThreadPoolExecutor
 O=sys.argv[1];os.makedirs(O,exist_ok=True)
 X=dict(
+comedia1=('music',dict(prompt='Original instrumental background music for a funny animated short-form comedy skit: playful pizzicato strings, tiptoeing bouncy bass, light marimba and clarinet, finger snaps, small quirky percussion, mischievous cheeky mood, B flat major, 129 BPM, steady loop, sparse so dialogue sits on top, no vocals',music_length_ms=72000)),
 amor=('music',dict(prompt='Instrumental score for a Latin American telenovela wedding scene: romantic nylon guitar, warm strings, soft church organ, tender, slightly comedic, no vocals',music_length_ms=24000)),
 drama=('music',dict(prompt='Instrumental score for an over-the-top Latin American telenovela confrontation: tense tremolo strings, dramatic piano, timpani, passionate violin melody, slightly comedic, no vocals',music_length_ms=52000)),
 portazo=('sound-generation',dict(text='Heavy wooden church doors bursting open violently, reverb',duration_seconds=2)),

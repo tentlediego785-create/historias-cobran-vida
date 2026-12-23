@@ -3,7 +3,7 @@ import sys,os,math,importlib,subprocess;A=sys.argv[:];cap,DI,SAL=A[1:4];sys.argv
 import numpy as np,cv2;import montar as M,marioneta as Q
 from PIL import Image,ImageDraw
 from concurrent.futures import ProcessPoolExecutor
-C=importlib.import_module(cap);W,H,FPS,O=1080,1920,24,os.environ['OBRA'];LET=importlib.import_module(cap+'_letras')
+C=importlib.import_module(cap);W,H,FPS,O=1080,1920,24,os.environ['OBRA'];LET=importlib.import_module(cap+'_letras' if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),cap+'_letras.py')) else 'letras_ia')
 VOC=dict(a=(1,1),á=(1,1),e=(.62,1.06),é=(.66,1.06),i=(.36,1.1),í=(.4,1.1),o=(.74,.8),ó=(.8,.8),u=(.36,.74),ú=(.4,.74),m=(0,1),b=(.02,1),p=(0,1),v=(.1,1),f=(.12,1),s=(.2,1.05),r=(.32,1),l=(.36,1),n=(.26,1),t=(.22,1),d=(.26,1),c=(.24,1),q=(.3,.8),g=(.3,.95),j=(.36,1),h=None,z=(.2,1.04),ñ=(.24,1),y=(.26,1.05))
 def boca(q,t):
     a=w=0
