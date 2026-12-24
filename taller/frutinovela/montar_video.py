@@ -4,7 +4,7 @@ import numpy as np,montar as M,letras_ia as L
 from PIL import Image
 C=M.C;W,H,FPS=1080,1920,24;V=os.environ['ESC'];O=os.environ['OBRA'];N=int(C.DUR*FPS)
 def cuadros(k):
-    p=subprocess.Popen(['ffmpeg','-v','error','-i',f'{V}/t{k}.mp4','-vf',f'fps={FPS},hqdn3d=1:1:2:2,scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},unsharp=9:9:.8,eq=saturation=1.05:contrast=1.03','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE);u=None
+    p=subprocess.Popen(['ffmpeg','-v','error','-i',f'{V}/t{k}.mp4','-vf',f'fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},unsharp=5:5:.35,eq=saturation=1.05:contrast=1.03','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE);u=None
     while True:
         b=p.stdout.read(W*H*3)
         if len(b)<W*H*3:break
