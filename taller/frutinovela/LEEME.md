@@ -39,3 +39,14 @@ Estilo póster de película (el que pidió el usuario): marco blanco redondeado,
 2. `con_portada.sh video.mp4 poster.png salida.mp4`: la pone en los 4 primeros cuadros, de donde TikTok coge la portada.
 
 Ejemplos en `estilo_ia/portadas/`. `portada.py` es la versión sencilla sin IA (sin gasto).
+
+## Estilo con movimiento real (desde el capítulo 6)
+
+El usuario pidió «Para q se can asi» con un vídeo de muestra: personajes de cuerpo entero que se mueven, un lugar distinto en cada escena, luz de día y objetos con los que hacen cosas. Personajes nuevos en `estilo_ia/caras_v2/`.
+
+Vídeo: Buzzy, Seedance 2.0 Mini (`dreamina-seedance-2-0-mini-260615`) a 480p, 3 créditos por segundo (unos 180 por minuto), de 4 a 15 s por escena; mueve los labios con el audio que se le pasa. Tarda unos 10-15 min.
+
+1. `capN.json` y `voces.py`, como siempre. `capN_escenas.json`: qué frases van en cada escena.
+2. `voces_escena.py capN voces escenas`: un audio por escena (`aK.mp3`) y `esc.json`. Se suben los audios y se genera cada escena con las imágenes de los personajes y el audio.
+3. Guardar cada escena como `tK.mp4`. `capN.py` es solo `from base_video import *`; el sonido va en `capN_son.py`.
+4. Con `OBRA=voces ESC=escenas`: `mezcla.py capN sonidos` y `montar_video.py capN salida.mp4`; después `con_portada.sh`. La voz es la nuestra, no la que trae el vídeo.
