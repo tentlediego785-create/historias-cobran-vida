@@ -1,0 +1,14 @@
+[
+["aguacate", "[menacing, shouting] ¡Nadie sale de esta mansión hasta que confiese el culpable!", 0.2],
+["naranja", "[scared, screaming] ¡Señor, mire! ¡Encontré un molcajete debajo de la cama!", 0.3],
+["aguacate", "[furious] ¡Cereza! ¿Dónde estabas anoche?", 0.2],
+["cereza", "[dramatic, offended] ¡En el spa, mi amor! ¡Quitándome las arrugas, que ya parecía pasa!", 0.3],
+["aguacate", "[suspicious] ¿Y tú, Kiwi? ¿Por qué compraste totopos?", 0.2],
+["kiwi", "[nervous] ¡Son para el partido, papá! ¡Te lo juro por mis pelos!", 0.3],
+["naranja", "[whispering, suspicious] Señor... al guacamole le falta un ingrediente.", 0.2],
+["aguacate", "[slow, realizing] Claro... sin limón... no hay guacamole.", 0.5],
+["limon", "[nervous, panicking] ¡Yo solo soy el abogado! ¡Lo ácido es de nacimiento!", 0.2],
+["cereza", "[screaming] ¡Se escapa! ¡Agárrenlo, que lleva el cilantro!", 0.4],
+["limon", "[crying, confessing] ¡Está bien, confieso! ¡Pero la idea no fue mía! ¡Me mandó el Jitomate!", 0.3],
+["aguacate", "[terrified, whispering] ¿El Jitomate? No puede ser... ese es mi hermano.", 0.8]
+]
