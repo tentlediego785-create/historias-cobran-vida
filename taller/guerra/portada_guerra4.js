@@ -1,0 +1,2 @@
+const PORTADA=()=>{X.save();aeropuerto();capa(1,()=>{G(430,1980,2.1,()=>chamber({cara:'feliz',m:.5,lx:.5,b1:[-110,-160],b2:[150,-430]}));G(850,1040,1.05,()=>papel(1,'',1),.1)});X.restore();
+const g=X.createLinearGradient(0,0,0,800);g.addColorStop(0,'rgba(20,12,34,.8)');g.addColorStop(1,'rgba(20,12,34,0)');X.fillStyle=g;X.fillRect(0,0,1080,800);tituloP('EL PAPEL QUE','MINTIÓ');etiquetaP('CAPÍTULO 4')};

@@ -26,3 +26,5 @@ El 22 de diciembre de 2026 el usuario pidió videos cortos para conseguir seguid
 Pasos, con NOMBRE = el título del corto: `voz_corto.py NOMBRE`, un `mapa.js` con `const MAPA={};`, `prep2.py`, escribir `lugares_NOMBRE.js`, `esc_NOMBRE.js` y `son_NOMBRE.py`, `armar_corto.sh NOMBRE`, `audio3.py son_NOMBRE.py`, `render.js` y `unir.sh`.
 
 Regla del usuario (22 de diciembre de 2026): en la descripción NO se pone «Voz creada con inteligencia artificial. Dibujos y música propios.» La etiqueta de IA de cada red se deja encendida, y los créditos de música, mapas o fotos de otras personas sí se ponen.
+
+Regla del usuario (23 de diciembre de 2026): todos los videos, en TikTok y en YouTube, llevan portada. Se hace en `obra` con `node portada.js dibujo.js portada.jpg` (ejemplo: `guerra/portada_guerra4.js`). La portada se pone en los 3 primeros cuadros del video, sin mover la voz (`overlay=enable='lt(n,3)'`), y además se manda en Metricool como `videoThumbnailUrl`.
