@@ -1,0 +1,14 @@
+[
+["platano", "[panicked, shouting] ¡Abran paso! ¡Que mi esposa ya viene madura!", 0.2],
+["fresa", "[in pain, shouting] ¡Más rápido, Plátano! ¡Que se me salen las semillas!", 0.3],
+["limon", "[serious doctor] Señora, puje como si le hubieran subido la renta.", 0.2],
+["fresa", "[screaming with effort] ¡Aaaaay! ¡Quinientos dólares más!", 0.4],
+["platano", "[nervous, crying] ¿Y? ¿Son niñas? ¿Son niños?", 0.2],
+["limon", "[confused] Son dos frutillas... y un señor con bigote.", 0.4],
+["platano", "[furious] ¡Mango! ¡Explícame ese bigote!", 0.2],
+["mango", "[nervous] ¡Te lo juro, compadre! ¡El mío es falso, pero el de él es de verdad!", 0.3],
+["pina", "[elegant, gossipy] A ver, no peleen. Hagamos una prueba de jugo.", 0.3],
+["limon", "[solemn] Según los resultados... el bigote viene por parte del abuelo.", 0.3],
+["coco", "[ashamed] Hijo... yo me rasuro tres veces al día.", 0.4],
+["platano", "[overjoyed, crying] ¡Entonces sí es mío! ¡Ven con papá, bigotón!", 0.5]
+]
