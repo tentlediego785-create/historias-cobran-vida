@@ -10,5 +10,8 @@
 ["pina", "[elegant, gossipy] A ver, no peleen. Hagamos una prueba de jugo.", 0.3],
 ["limon", "[solemn] Según los resultados... el bigote viene por parte del abuelo.", 0.3],
 ["coco", "[ashamed] Hijo... yo me rasuro tres veces al día.", 0.4],
-["platano", "[overjoyed, crying] ¡Entonces sí es mío! ¡Ven con papá, bigotón!", 0.5]
+["platano", "[overjoyed, crying] ¡Entonces sí es mío! ¡Ven con papá, bigotón!", 0.5],
+["fresa", "[alarmed] Oigan... ¿y las otras dos frutillas? ¡La cuna está vacía!", 0.3],
+["manzana", "[wicked, elegant] ¡Las niñas se vienen con su abuela... a la frutería!", 0.3],
+["platano", "[desperate, screaming] ¡Mamá! ¡Devuélveme mis semillitas!", 0.6]
 ]

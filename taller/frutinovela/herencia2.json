@@ -10,5 +10,8 @@
 ["limon", "[nervous, panicking] ¡Yo solo soy el abogado! ¡Lo ácido es de nacimiento!", 0.2],
 ["cereza", "[screaming] ¡Se escapa! ¡Agárrenlo, que lleva el cilantro!", 0.4],
 ["limon", "[crying, confessing] ¡Está bien, confieso! ¡Pero la idea no fue mía! ¡Me mandó el Jitomate!", 0.3],
-["aguacate", "[terrified, whispering] ¿El Jitomate? No puede ser... ese es mi hermano.", 0.8]
+["aguacate", "[terrified, whispering] ¿El Jitomate? No puede ser... ese es mi hermano.", 0.8],
+["jitomate", "[evil, slow, smiling] Hola, hermanito. Vengo por mi mitad... de la tostada.", 0.3],
+["aguacate", "[furious] ¡Jamás! ¡Esta mansión es mía!", 0.3],
+["jitomate", "[menacing, calm] Entonces nos vemos el martes... de tacos.", 0.7]
 ]

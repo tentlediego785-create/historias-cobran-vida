@@ -46,7 +46,7 @@ El usuario pidió «Para q se can asi» con un vídeo de muestra: personajes de 
 
 Vídeo: Buzzy, Seedance 2.0 Mini (`dreamina-seedance-2-0-mini-260615`) a 480p, 3 créditos por segundo (unos 180 por minuto), de 4 a 15 s por escena; mueve los labios con el audio que se le pasa. Tarda unos 10-15 min.
 
-1. `capN.json` y `voces.py`, como siempre. `capN_escenas.json`: qué frases van en cada escena.
+1. `capN.json` y `voces.py`, como siempre. El vídeo final tiene que pasar de 60 s (lo pide el usuario): unos 65-70 s sumando las escenas. `capN_escenas.json`: qué frases van en cada escena.
 2. `voces_escena.py capN voces escenas`: un audio por escena (`aK.mp3`) y `esc.json`. Se suben los audios y se genera cada escena con las imágenes de los personajes y el audio.
 3. Pasar cada escena por `nitidez_video.py` (limpia y duplica el tamaño, unos 2-5 min) y guardarla como `tK.mp4`. `capN.py` es solo `from base_video import *`; el sonido va en `capN_son.py`.
 4. El modelo cambia algo el ritmo: transcribir el audio de cada escena, escribir `capN_acople.json` y pasar `acopla.py` (mueve nuestras frases y corta o alarga tramos).
