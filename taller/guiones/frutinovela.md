@@ -9,4 +9,4 @@ Personajes: Fresa (novia), Plátano (novio), Doña Piña (suegra), Mango (mejor 
 3. **El secreto del Padre Coco** (hecho). Doña Piña cerró el refrigerador. Padre Coco es el papá de Plátano (con Manzana). Fresa espera frutillas y, en la ecografía, una tiene bigote como el Mango.
 4. **La licuadora** (hecho). Fresa está en una licuadora. La corona de hojas que deja el culpable es falsa, y el bigote del Mango también. El secuestrador es Don Aguacate, el de la otra frutinovela.
 5. **La segunda boda** (hecho). Plátano desenchufa la licuadora. Don Aguacate lo hizo por despecho: Doña Piña lo dejó plantado. Doble boda, pero Cereza se opone: es su marido. Y a Fresa le vienen las frutillas.
-6. **Las frutillas** (idea). Nacen las frutillas y se sabe de quién es el bigote.
+6. **Las frutillas** (hecho). Nacen dos frutillas y un señor con bigote. El del Mango es falso; el del bebé viene del abuelo, Padre Coco, que se rasura tres veces al día. Al final la cuna está vacía: Manzana se lleva a las dos niñas en una canasta.
