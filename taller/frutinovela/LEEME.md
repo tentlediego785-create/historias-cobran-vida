@@ -49,4 +49,5 @@ Vídeo: Buzzy, Seedance 2.0 Mini (`dreamina-seedance-2-0-mini-260615`) a 480p, 3
 1. `capN.json` y `voces.py`, como siempre. `capN_escenas.json`: qué frases van en cada escena.
 2. `voces_escena.py capN voces escenas`: un audio por escena (`aK.mp3`) y `esc.json`. Se suben los audios y se genera cada escena con las imágenes de los personajes y el audio.
 3. Pasar cada escena por `nitidez_video.py` (limpia y duplica el tamaño, unos 2-5 min) y guardarla como `tK.mp4`. `capN.py` es solo `from base_video import *`; el sonido va en `capN_son.py`.
-4. Con `OBRA=voces ESC=escenas`: `mezcla.py capN sonidos` y `montar_video.py capN salida.mp4`; después `con_portada.sh`. La voz es la nuestra, no la que trae el vídeo.
+4. El modelo cambia algo el ritmo: transcribir el audio de cada escena, escribir `capN_acople.json` y pasar `acopla.py` (mueve nuestras frases y corta o alarga tramos).
+5. Con `OBRA=voces ESC=escenas_acopladas`: `mezcla.py capN sonidos` y `montar_video.py capN salida.mp4`; después `con_portada.sh`. La voz es la nuestra, no la que trae el vídeo.
