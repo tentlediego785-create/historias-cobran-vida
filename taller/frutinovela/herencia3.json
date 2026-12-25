@@ -1,0 +1,16 @@
+[
+["aguacate", "[grave, dramatic] Hoy es martes. Mi hermano me espera... en la taquería.", 0.3],
+["naranja", "[terrified] ¡No vaya, señor! ¡Ahí entran enteros y salen en salsa!", 0.4],
+["jitomate", "[evil, slow, smiling] Bienvenido, hermanito. ¿Con todo... o sin testigos?", 0.3],
+["aguacate", "[firm, nervous] Vengo a negociar. Te doy el jardín.", 0.3],
+["jitomate", "[angry] ¿El jardín? ¡Quiero la mansión, la alberca y el aire acondicionado!", 0.3],
+["cereza", "[flirty, wicked] ¡Sorpresa, mi amor! Ahora yo soy... su salsa.", 0.3],
+["aguacate", "[heartbroken, shouting] ¡Cereza! ¿Me cambiaste por un jitomate?", 0.2],
+["cereza", "[proud] ¡Él sí tiene jugo! ¡Tú solo tienes hueso!", 0.4],
+["kiwi", "[heroic, then distracted] ¡Papá, vengo a salvarte! Oiga... ¿me regala otra salsita?", 0.4],
+["limon", "[shouting, dramatic] ¡Alto todos! Traigo los análisis. El Jitomate no es verdura... ¡es fruta!", 0.4],
+["jitomate", "[sobbing] ¡Toda mi vida... viviendo en el cajón equivocado!", 0.3],
+["aguacate", "[tender, crying] Ven acá, hermano. Yo también soy fruta... y me ponen sal.", 0.4],
+["naranja", "[alarmed] ¡Señor, no se abracen tan fuerte! ¡Que eso ya es guacamole!", 0.4],
+["cebolla", "[menacing, elegant old lady] Hola, mis hijos. Llegó su madre... ¡a llorar todos!", 0.8]
+]

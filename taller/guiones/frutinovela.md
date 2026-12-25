@@ -10,3 +10,4 @@ Personajes: Fresa (novia), Plátano (novio), Doña Piña (suegra), Mango (mejor 
 4. **La licuadora** (hecho). Fresa está en una licuadora. La corona de hojas que deja el culpable es falsa, y el bigote del Mango también. El secuestrador es Don Aguacate, el de la otra frutinovela.
 5. **La segunda boda** (hecho). Plátano desenchufa la licuadora. Don Aguacate lo hizo por despecho: Doña Piña lo dejó plantado. Doble boda, pero Cereza se opone: es su marido. Y a Fresa le vienen las frutillas.
 6. **Las frutillas** (hecho). Nacen dos frutillas y un señor con bigote. El del Mango es falso; el del bebé viene del abuelo, Padre Coco, que se rasura tres veces al día. Al final la cuna está vacía: Manzana se lleva a las dos niñas en una canasta.
+7. **La frutería** (en producción). Rescatan a las niñas disfrazados de clientes. Manzana solo quería arrullar al hijo que le cambiaron. El bebé del bigote habla con voz de señor: sabe dónde está el tesoro del abuelo.

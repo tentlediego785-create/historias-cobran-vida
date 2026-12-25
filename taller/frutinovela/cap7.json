@@ -1,0 +1,16 @@
+[
+["manzana", "[sweet, elegant] ¡Bienvenidas a mi frutería, mis reinas! Aquí nadie las hace licuado.", 0.4],
+["platano", "[whispering, excited] ¡Ahí están mis semillitas! ¡Entremos disfrazados de clientes!", 0.2],
+["fresa", "[exasperated] ¿Clientes? ¡Plátano, somos fruta!", 0.3],
+["mango", "[nervous, faking a deep voice] Buenas tardes, señora. Soy una sandía... muy delgada.", 0.3],
+["manzana", "[suspicious] ¿Una sandía con bigote? ¡Se te está despegando!", 0.3],
+["pina", "[furious, elegant] ¡Suelta a mis nietas, manzana podrida!", 0.2],
+["manzana", "[offended] ¿Podrida yo? ¡Tú llevas corona y ni a reina llegas!", 0.3],
+["coco", "[solemn, loud] ¡Ya basta! Manzana, ¿por qué te las llevaste?", 0.3],
+["manzana", "[crying, dramatic] Porque a mi hijo me lo cambiaron de racimo... ¡y nunca lo pude arrullar!", 0.4],
+["platano", "[crying, touched] Mamá... ¡pues arrúllame a mí!", 0.3],
+["fresa", "[deadpan, annoyed] Ay, no. Ese bebé ya paga renta.", 0.4],
+["bebe", "[deep, calm, mysterious] Silencio todos. Yo sé dónde está el tesoro del abuelo.", 0.4],
+["platano", "[shocked, screaming] ¿El bebé habla?", 0.2],
+["bebe", "[deep, very serious] Y también... quiero mi leche.", 0.7]
+]

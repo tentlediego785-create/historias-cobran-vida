@@ -5,7 +5,9 @@ N=sys.argv[1];A=os.path.dirname(os.path.abspath(__file__));O=sys.argv[2];os.make
 # Reparto latino (voces publicas de ElevenLabs): Murdock, Lalo, Natalia, Emma, Isaak, Odran, Soraya
 V=dict(narrador='OLmSqlYzB06EIKJRy5b0',coco='w1rsvPqUG3rlqfR8qlTU',fresa='zJtOCbdQjTZt7YZtkRDP',pina='tbfu7H6JPPlpF9clW89V',platano='JIfdwGbJNfJKbPNRYqP2',mango='HnC0hwQkrsAhaQN1Y2HD',manzana='TNI5EQSCUrYwvhb2wpzt',
 # La herencia de Don Aguacate
-limon='OLmSqlYzB06EIKJRy5b0',cereza='TNI5EQSCUrYwvhb2wpzt',kiwi='JIfdwGbJNfJKbPNRYqP2',naranja='zJtOCbdQjTZt7YZtkRDP',aguacate='w1rsvPqUG3rlqfR8qlTU',jitomate='HIkzxzvsigFIynXHHKhU')
+limon='OLmSqlYzB06EIKJRy5b0',cereza='TNI5EQSCUrYwvhb2wpzt',kiwi='JIfdwGbJNfJKbPNRYqP2',naranja='zJtOCbdQjTZt7YZtkRDP',aguacate='w1rsvPqUG3rlqfR8qlTU',jitomate='HIkzxzvsigFIynXHHKhU',cebolla='tbfu7H6JPPlpF9clW89V',
+# El bebe del bigote (Pasion Madura) habla como un senor
+bebe='HIkzxzvsigFIynXHHKhU')
 L=json.load(open(f'{A}/{N}.json'))
 def voz(i):
     q,t,_=L[i];f=f'{O}/v{i:02}'
