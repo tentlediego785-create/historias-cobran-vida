@@ -11,4 +11,4 @@ Personajes: Fresa (novia), Plátano (novio), Doña Piña (suegra), Mango (mejor 
 5. **La segunda boda** (hecho). Plátano desenchufa la licuadora. Don Aguacate lo hizo por despecho: Doña Piña lo dejó plantado. Doble boda, pero Cereza se opone: es su marido. Y a Fresa le vienen las frutillas.
 6. **Las frutillas** (hecho). Nacen dos frutillas y un señor con bigote. El del Mango es falso; el del bebé viene del abuelo, Padre Coco, que se rasura tres veces al día. Al final la cuna está vacía: Manzana se lleva a las dos niñas en una canasta.
 7. **La frutería** (hecho). Rescatan a las niñas disfrazados de clientes. Manzana solo quería arrullar al hijo que le cambiaron. El bebé del bigote habla con voz de señor: sabe dónde está el tesoro del abuelo.
-8. **El tesoro** (en producción). El bebé del bigote dice dónde está el tesoro del abuelo. En el cofre solo hay rasuradoras: es la vergüenza peluda del Padre Coco. Debajo hay un mapa a la mansión de Don Aguacate.
+8. **El tesoro** (hecho). El bebé del bigote dice dónde está el tesoro del abuelo. En el cofre solo hay rasuradoras: es la vergüenza peluda del Padre Coco. Debajo hay un mapa a la mansión de Don Aguacate.
