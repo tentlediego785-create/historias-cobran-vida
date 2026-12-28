@@ -1,0 +1,16 @@
+[
+["platano", "[sweet, nervous] A ver, hijo... ¿dónde está el tesoro del abuelo?", 0.3],
+["bebe", "[deep, calm, bossy] Primero mi leche. Y sin grumos.", 0.4],
+["coco", "[panicked] ¡No le hagan caso! ¡Ese bebé toma demasiada leche!", 0.3],
+["pina", "[suspicious, elegant] Padre... ¿por qué está sudando agua de coco?", 0.3],
+["bebe", "[deep, mysterious] Está enterrado en la playa... debajo de la palmera más vieja.", 0.3],
+["manzana", "[ecstatic] ¡Un tesoro! ¡Por fin voy a ser una manzana de oro!", 0.4],
+["mango", "[excited, tired] ¡Compadre! ¡La pala pegó con algo!", 0.2],
+["fresa", "[thrilled, shouting] ¡Es un cofre! ¡Adiós renta, hola mansión!", 0.4],
+["platano", "[confused, then disappointed] ¿Qué? ¡Está lleno... de rasuradoras!", 0.4],
+["coco", "[sobbing, confessing] ¡Es mi vergüenza! ¡Cuarenta años escondiendo mi pelo!", 0.3],
+["pina", "[tender, flirty] Ay, Padre... peludo se ve más guapo.", 0.4],
+["mango", "[surprised] Un momento... ¡aquí abajo hay un mapa!", 0.3],
+["fresa", "[shocked] ¡Lleva a la mansión... de Don Aguacate!", 0.4],
+["bebe", "[deep, bored, proud] Se los dije. Nadie le hace caso al bebé.", 0.8]
+]
