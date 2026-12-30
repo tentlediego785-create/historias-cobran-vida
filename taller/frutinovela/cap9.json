@@ -1,0 +1,17 @@
+[
+["mango", "[whispering, excited] ¡Compadre! El mapa dice que el tesoro está en la cocina del Aguacate.", 0.3],
+["platano", "[whispering, nervous] Hay que entrar sin hacer ruido.", 0.3],
+["bebe", "[deep, calm, bossy] Entonces que el abuelo no camine. Suena a coco con agua.", 0.3],
+["coco", "[offended, then embarrassed] ¡Yo no sueno! Bueno... un poquito.", 0.4],
+["pina", "[nostalgic, elegant] Aquí lo dejé plantado... y mire qué alto creció.", 0.4],
+["aguacate", "[shocked, in love] ¿Piña? ¡Volviste! ¡Me estaba madurando sin ti!", 0.3],
+["pina", "[cold, elegant] Vine por un tesoro. Y no eres tú.", 0.4],
+["fresa", "[thrilled] ¡Aquí está la cruz! ¡Detrás del refrigerador!", 0.3],
+["platano", "[worried] Mi amor... la última vez que abrimos uno, salió Mango.", 0.4],
+["manzana", "[greedy, ecstatic] ¡Quítense! ¡Ese oro combina conmigo!", 0.3],
+["mango", "[disappointed] Es una caja fuerte... ¡y pide contraseña!", 0.3],
+["bebe", "[deep, mysterious] Escriban: guacamole. Es la palabra que más miedo les da.", 0.4],
+["fresa", "[shocked] ¡Se abrió! Es una foto... ¡del bebé, de hace cien años!", 0.3],
+["aguacate", "[terrified, crying] ¡Ese no es un bebé! ¡Es mi papá!", 0.4],
+["bebe", "[deep, calm, disappointed] Hola, hijo. Sigues verde.", 0.9]
+]
