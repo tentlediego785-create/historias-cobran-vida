@@ -23,5 +23,5 @@ def poster(im,frase,titulo,c1,c2,borde,sal,encima=None):  # im: PIL 9:16
 if __name__=='__main__':
     a=lambda p,t:Image.open(__import__('io').BytesIO(__import__('subprocess').run(['ffmpeg','-v','error','-ss',str(t),'-i',p,'-frames:v','1','-f','image2pipe','-c:v','png','-'],capture_output=True).stdout))
     V9,V5=sys.argv[1:3];T9,T5,FT=map(float,sys.argv[3:6])
-    ph=a(V9,FT).convert('RGBA').rotate(0).crop((100,190,1010,1500)).resize((390,561),Image.LANCZOS);poster(a(V9,T9),'¿QUIÉN ES ESE BEBÉ?',['LA MANSIÓN'],(255,236,130),(245,140,20),(70,20,60),A+'/estilo_ia/portadas/cap9.png',(Image.composite(ph,Image.new('RGBA',ph.size),Image.new('L',ph.size,255)).rotate(-6,expand=True,resample=Image.BICUBIC),(590,760)))
+    ph=a(V9,FT).convert('RGBA').rotate(-1.4,resample=Image.BICUBIC).crop((185,310,895,1380)).resize((350,527),Image.LANCZOS);mk=Image.new('RGBA',(390,567),(236,222,196,255));mk.paste(ph,(20,20));ph=mk;poster(a(V9,T9),'¿QUIÉN ES ESE BEBÉ?',['LA MANSIÓN'],(255,236,130),(245,140,20),(70,20,60),A+'/estilo_ia/portadas/cap9.png',(Image.composite(ph,Image.new('RGBA',ph.size),Image.new('L',ph.size,255)).rotate(-6,expand=True,resample=Image.BICUBIC),(610,740)))
     poster(a(V5,T5),'NADIE LO VA A NOTAR...',['LA NOVIA','NARANJA'],(255,225,110),(255,120,10),(110,10,30),A+'/estilo_ia/portadas/herencia5.png')

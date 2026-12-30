@@ -51,3 +51,11 @@ Vídeo: Buzzy, Seedance 2.0 Mini (`dreamina-seedance-2-0-mini-260615`) a 480p, 3
 3. Pasar cada escena por `nitidez_video.py` (limpia y duplica el tamaño, unos 2-5 min) y guardarla como `tK.mp4`. `capN.py` es solo `from base_video import *`; el sonido va en `capN_son.py`.
 4. El modelo cambia algo el ritmo: transcribir el audio de cada escena, escribir `capN_acople.json` y pasar `acopla.py` (mueve nuestras frases y corta o alarga tramos).
 5. Con `OBRA=voces ESC=escenas_acopladas`: `mezcla.py capN sonidos` y `montar_video.py capN salida.mp4`; después `con_portada.sh`. La voz es la nuestra, no la que trae el vídeo.
+
+## Capítulos con escenas ya hechas (sin gastar créditos)
+
+Así se hicieron «La mansión» y «La novia naranja», con Buzzy desconectado: diálogos nuevos sobre tomas de capítulos anteriores.
+
+1. `capN_tomas.json`: qué toma va con cada frase (`f` frase, `t` escena, `de`/`a` segundos; `ze`, `cx`, `cy` encuadre; `noche`, `naranja`, `foto` efectos). La toma necesita al menos la mitad de cuadros que la frase.
+2. `OBRA=voces python redobla.py capN escenas salida [segundos…]`: ajusta la boca a la voz nueva. Con segundos hace solo una hoja de muestra; sin ellos, el vídeo.
+3. `mezcla.py`, `montar_video.py` y `con_portada.sh`, como siempre. La portada sale de un cuadro con `poster_tomas.py`.
