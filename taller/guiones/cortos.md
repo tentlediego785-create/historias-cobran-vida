@@ -170,3 +170,30 @@ Descripción para publicar:
 Escapó de la cárcel en helicóptero… ¡dos veces! 🚁⛓️ Historia real, diálogos dramatizados. ¿Dónde lo habrías encerrado tú? 👇 #historiasreales #fugas #francia #accion #animacion
 
 Fuentes: Wikipedia, ABC News, Gulf News. No está confirmado cómo ni cuándo lo atraparon tras la primera fuga, ni que se operara la cara: no decirlo.
+
+
+## globo
+
+La familia que huyó en un globo hecho en casa (Alemania Oriental, 1979). Guion con diálogos en `guerra/dialogo_globo.json`. `lugares_globo.js` se arma con `cat lugares_chapo.js extra_cisne.js extra_robos.js extra_golpes.js extra_estafa.js extra_noche.js`. Portada: `portada_noche.js`.
+
+Descripción para publicar:
+
+Cosieron un globo en casa para cruzar la frontera más vigilada del mundo 🎈🌙 Historia real, diálogos dramatizados. ¿Tú te habrías subido? 👇 #historiasreales #fugas #alemania #accion #animacion
+
+Fuentes: Wikipedia, Wall Museum, War History Online, Utterly Interesting. El vuelo duró 25 o 28 minutos según la fuente: por eso «casi media hora».
+
+
+## museo
+
+El robo del museo Gardner, Boston (18 de marzo de 1990). Guion con diálogos en `guerra/dialogo_museo.json`. `lugares_museo.js` se arma igual que `lugares_globo.js`. Portada: `portada_noche.js`.
+
+Descripción para publicar:
+
+Se disfrazaron de policías, el guardia les abrió… y robaron 500 millones en arte 🖼️🚔 Historia real, diálogos dramatizados. ¿Dónde crees que están los cuadros? 👇 #historiasreales #robos #misterio #arte #animacion
+
+Fuentes: Museo Gardner, FBI, PBS, CNN. No decir por qué siguen los marcos vacíos por testamento: no está confirmado; el museo dice que esperan su regreso.
+
+
+## Publicación en YouTube
+
+A las 16:00 (Los Ángeles) varias subidas fallaron porque Metricool agotó su cupo diario de YouTube. Programar YouTube a las 8:00, con el cupo recién renovado.
