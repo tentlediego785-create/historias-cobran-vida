@@ -11,7 +11,8 @@ RELOJ={'reloj','dos'}
 def ch(p,rot,pa=None,e=1.3):ob('chancla2',pa,p,rot,e)
 def humo(p,s):
     COL['humo'].hide_render=False
-    for o,d,k in A['humo']:
+    for i,(o,d,k) in enumerate(A['humo']):
+        d=d*(.12,.62,1.)[i%3]
         g=min(1,s/.22)**.6;f=max(0,1-max(0,s-.35)/(.85*k));o.location=V(p)+d*(.35+.75*g+.25*s)+V((0,0,.35*s*k));o.scale=(max(.001,g*f*k),)*3
 def toma(n,t,u,T_):
     for i in range(4):A[f's{i+1}']=NOC[i]
